@@ -1,6 +1,6 @@
 ---
 lang: en
-living-book-data-fingerprint: "sha256:0b2250647f2577cdb4f7e63f92149c6c0f63c5b3550eb331c444db203b3205a5"
+living-book-data-fingerprint: "sha256:720c81ddcef3580288d176232c3426bfc5f37324079eabeb05268ebf86866960"
 title: "AI in Education: A Living Book — Edition 125"
 viewport: width=device-width, initial-scale=1
 ---
@@ -9,9 +9,9 @@ viewport: width=device-width, initial-scale=1
 
 # Living Book — Monograph
 
-Generated 2026-11-27T22:35:33.729Z · Latest edition 125 (2026-11-27T22:31:45Z) · Total editions 125 · Questions in monograph 359
+Generated 2026-11-28T23:11:41.807Z · Latest edition 125 (2026-11-27T22:36:00Z) · Total editions 125 · Questions in monograph 359
 
-Edition 125 · 31 chapters · 359 questions · 3,272 print pages (full-text PDF)
+Edition 125 · 31 chapters · 359 questions · 3,381 print pages (full-text PDF)
 
 31 chapters · 359 questions · 5667 citations · 3608 unique sources · 1696 cross-references
 
@@ -29,7 +29,7 @@ Conventional scholarly publishing faces a structural dilemma in rapidly advancin
 
 #### II. Scale and Epistemic Foundation: A Scientific Approach to Knowledge
 
-Spanning 31 thematic chapters, 359 active research investigations, 5,667 inline citations, 3,608 unique verified sources, and 1,696 cross-references across 3,272 pages in Edition 125, this work stands among the largest and most comprehensive scholarly syntheses ever assembled on artificial intelligence in human learning.
+Spanning 31 thematic chapters, 359 active research investigations, 5,667 inline citations, 3,608 unique verified sources, and 1,696 cross-references across 3,381 pages in Edition 125, this work stands among the largest and most comprehensive scholarly syntheses ever assembled on artificial intelligence in human learning.
 
 Volume alone, however, is secondary to epistemic care. Every answer in this book is constructed through a strictly scientific approach to evidence curation and synthesis, drawing selectively from the highest tiers of global knowledge production across nine languages:
 
@@ -48,7 +48,7 @@ To guarantee permanent citation integrity across editions, every question receiv
 
 #### IV. Method Statement, Quality Gates, and Transparency
 
-[Q101](#q101) asks whether disclosure of AI use should be required. The same principle applies here: every answer in this volume is openly labeled as AI-generated and revised by large language models working under human editorial governance, a strict Voice Charter, and five quality gates (*source verification, factual accuracy, scholarly integrity, consistency, and freshness*), alongside six architectural guardrails (*provenance tracking, versioned claim nodes, append-only numbering, contradiction detection, quarantine controls, and frozen monthly archives*). Existing answers are systematically deepened and refreshed under a strict growth gate before new questions are added, and each edition records what changed. The edition history, changelog and migration log are kept in [the source repository](https://github.com/AntonioAlfaiate1959xx/living-book).
+[Q101](#q101) asks whether disclosure of AI use should be required. The same principle applies here: every answer in this volume is openly labeled as AI-generated and revised by large language models working under human editorial governance, a strict Voice Charter, and five quality gates (*source verification, factual accuracy, scholarly integrity, consistency, and freshness*), alongside six architectural guardrails (*provenance tracking, versioned claim nodes, append-only numbering, contradiction detection, quarantine controls, and frozen monthly archives*). Existing answers are systematically deepened and refreshed under a strict growth gate before new questions are added, and each edition records what changed. The edition history, changelog and migration log are kept in the source repository.
 
 From Edition 125 the book also shows how far each answer can be trusted. Where the text of a cited work could be retrieved, its bibliography entry carries a short verbatim quotation, checked character for character against that text; where it could not, or where no sentence matched the claim, the book abstains from quoting rather than paraphrasing. Every claim section and every answer carries a credibility-weighted confidence score, and the closing section, [Reliability, Corrections & Dissent](#corrections), records every correction, every contradiction examined and how it was decided, every open dispute and every revision the quality gates refused.
 
@@ -63,6 +63,8 @@ Each answer lists the sources it draws on, and the [Publication Statistics](#pub
 17 questions · 270 citations · 249 unique sources · 84 cross-references
 
 ### [Q001](#q001 "Link to this question") What is the purpose of education in a world where machines can know, reason, and create? {#q001}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -104,9 +106,17 @@ Sources: [\[SRC-042\]](#src-042) [\[SRC-024\]](#src-024) [\[SRC-153\]](#src-153)
 
 **Related questions:** [Q004](#q004), [Q006](#q006), [Q104](#q104), [Q105](#q105), [Q002](#q002)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent empirical tests of whether reflective AI architectures close the insight-understanding gap; longitudinal studies of how delegating cognitive tasks affects student judgment; independent labour-market research replacing vendor claims about AI fluency; and policy outcomes from the US executive order on AI education would all bear on these conclusions.
+-   *Indicators to monitor:* independent replications of the discourse analysis across other technology commentators; published evaluations of reflective agent prototypes; vendor-independent labour-demand data on AI fluency; comparative studies of the three human-AI relationships in classrooms; reported outcomes of the US federal AI education and workforce initiatives
+-   *Related questions:* [Q007](#q007), [Q258](#q258), [Q009](#q009), [Q010](#q010), [Q103](#q103).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, adding critical, reflective-AI, hybrid-intelligence, creativity and research-agency perspectives from 2024-2025 works, flagging vendor and normative claims, stating disagreements explicitly, and adding cross-references to [Q007](#q007), [Q009](#q009), [Q010](#q010), [Q103](#q103), [Q258](#q258). [(789 → 2,095 words · 6 new sources)]{.small}
 
 ### [Q002](#q002 "Link to this question") If AI can answer any question, what does it mean to "learn" something? {#q002}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -158,9 +168,17 @@ Sources: [\[SRC-454\]](#src-454) [\[SRC-425\]](#src-425) [\[SRC-1369\]](#src-136
 
 **Related questions:** [Q103](#q103), [Q003](#q003), [Q258](#q258), [Q005](#q005), [Q009](#q009)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the correlational finding on frequent AI use and critical thinking, longitudinal studies able to settle the direction of influence, further studies beyond the single clinician tumour-detection case, and research on young learners could change these conclusions, as could policy decisions on how AI is used in schooling.
+-   *Indicators to monitor:* longitudinal tracking of critical-thinking measures against frequency of AI use; replication of the correlational finding in new samples; further reports of unaided skill decline after AI support is introduced; evidence on whether uncritical acceptance of AI output, rather than use itself, drives the risk; policy changes on AI use in assessment and classroom practice
+-   *Related questions:* [Q009](#q009), [Q261](#q261), [Q010](#q010), [Q103](#q103).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured into seven sections; added Kalota, Johnson et al., Cukurova, Lewis and Sarkadi, and Davidson; flagged correlational and single-study limits; separated inference from evidence on children; added cross-references to [Q009](#q009), [Q010](#q010), [Q103](#q103), [Q261](#q261). [(674 → 2,104 words · 5 new sources)]{.small}
 
 ### [Q003](#q003 "Link to this question") Does human knowledge lose or change its value when it is no longer scarce? {#q003}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -208,9 +226,17 @@ Sources: [\[SRC-667\]](#src-667) [\[SRC-672\]](#src-672) [\[SRC-1366\]](#src-136
 
 **Related questions:** [Q104](#q104), [Q005](#q005), [Q002](#q002), [Q004](#q004), [Q006](#q006)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of AMIE-style studies in real clinical encounters, longitudinal or multi-country studies of how abundance affects schooling, empirical tests of Gardiner's conditional claim about governing knowledge, and changes in intellectual property law that alter knowledge's artificial scarcity would all bear on this answer's conclusions.
+-   *Indicators to monitor:* independent non-simulated clinical replications of AMIE-style diagnostic systems; empirical tests of whether wealth depends on how knowledge is governed; changes to patent and copyright regimes that create artificial scarcity; evidence that value is migrating toward curation, verification and accountable authority; shifts in how schools define teaching once transmission no longer rests on scarcity
+-   *Related questions:* [Q005](#q005), [Q004](#q004), [Q009](#q009), [Q103](#q103).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds a pragmatist account of schooling built on knowledge scarcity, a framework on learner autonomy and a review of human–AI complementarity, and links the answer to questions on intellectual struggle. [(1,958 → 2,320 words · 3 new sources)]{.small}
 
 ### [Q004](#q004 "Link to this question") What is the difference between knowledge, understanding, and wisdom — and which of these can AI possess or transmit? {#q004}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -250,9 +276,17 @@ Sources: [\[SRC-1217\]](#src-1217) [\[SRC-1401\]](#src-1401) [\[SRC-430\]](#src-
 
 **Related questions:** [Q001](#q001), [Q003](#q003), [Q010](#q010), [Q104](#q104), [Q002](#q002)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would alter these conclusions includes independent replications of the epistemic-deference and error-reduction claims, studies settling whether AI systems hold justified beliefs and communicative intentions, philosophical resolution of whether understanding reduces to knowledge, and longitudinal or multi-site studies of whether AI use fosters wisdom in learners.
+-   *Indicators to monitor:* independent replications of reduced false positives and negatives in AI outputs; new work on whether AI systems meet justified-belief and communicative-intention criteria; follow-up to the 2026 analysis of grounding and understanding; embodied tacit-knowledge studies; policy decisions on AI in craft, clinical and laboratory education
+-   *Related questions:* [Q106](#q106), [Q258](#q258), [Q010](#q010).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections; added Strate's media-ecology challenge, Kurun on tacit knowledge, Pothos and Widdows, DIKWP, relational and decolonial critiques; attributed all claims and added cross-references to [Q106](#q106), [Q258](#q258) and [Q010](#q010). [(865 → 2,126 words · 7 new sources)]{.small}
 
 ### [Q005](#q005 "Link to this question") How does the human relationship with truth change when answers are generated rather than discovered? {#q005}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -294,9 +328,17 @@ Sources: [\[SRC-352\]](#src-352) [\[SRC-518\]](#src-518) [\[SRC-970\]](#src-970)
 
 **Related questions:** [Q003](#q003), [Q006](#q006), [Q103](#q103), [Q104](#q104), [Q002](#q002)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of hallucination benchmarks across models, prompts and domains, empirical tests of the MIRA model's mechanisms, and longitudinal or multi-country studies of user trust would change these conclusions, as would policy decisions on legal duties to tell the truth and publisher-led verification.
+-   *Indicators to monitor:* hallucination rates reported for GPT-4o and Claude 3.7 on factual citation tasks; rates in medical and legal domains; trust formed on fluency and tone when no corrections are offered; empirical testing of MIRA's mechanisms; uptake of abstention and calibrated confidence in systems.
+-   *Related questions:* [Q104](#q104), [Q009](#q009), [Q003](#q003).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections with explicit attribution for every claim and statistic. Added evidence on relational trust, platform power, positive alignment, autonomous research and AI literacy, flagged disputed points, and added three cross-references. [(659 → 2,051 words · 7 new sources)]{.small}
 
 ### [Q006](#q006 "Link to this question") What is irreducibly human in the act of teaching, and what is irreducibly human in the act of learning? {#q006}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -344,9 +386,17 @@ Sources: [\[SRC-334\]](#src-334) [\[SRC-1181\]](#src-1181) [\[SRC-641\]](#src-64
 
 **Related questions:** [Q005](#q005), [Q104](#q104), [Q001](#q001), [Q003](#q003), [Q010](#q010)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new empirical studies that test the conclusions directly, such as replications of the trust correlations outside the single national context, longitudinal or multi-country studies of student subjectification, empirical tests of Rolla's embodiment challenge, and policy decisions on human-in-the-loop assessment in teaching.
+-   *Indicators to monitor:* replication of the Foggia and Bergamo trust correlations (ρ = 0.36 and ρ = 0.57) in other national contexts; longitudinal measures of student subjectification versus nocebo-style withdrawal; empirical tests of whether artificial systems can meet the embodiment challenge; institutional policies on human oversight of AI assessment; empirical work testing the placebo–nocebo–treatment framework beyond conceptual argument
+-   *Related questions:* [Q106](#q106), [Q010](#q010), [Q009](#q009), [Q003](#q003).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections integrating Rolla, Tishenina, Aboodi, Vinci et al., Choi et al., Brailas, Kim, Tao and Lazaros; flagged disputes over embodiment and synergy; added cross-references to [Q106](#q106), [Q010](#q010), [Q009](#q009) and [Q003](#q003). [(762 → 2,119 words · 9 new sources)]{.small}
 
 ### [Q007](#q007 "Link to this question") Should education aim to make humans complementary to AI, resistant to it, or independent of it? {#q007}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -392,9 +442,17 @@ Sources: [\[SRC-665\]](#src-665) [\[SRC-894\]](#src-894) [\[SRC-1042\]](#src-104
 
 **Related questions:** [Q001](#q001), [Q002](#q002), [Q003](#q003), [Q004](#q004), [Q005](#q005)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that would change this answer's conclusions includes longitudinal studies that decide between the dependence and partnership findings, independent replications of the 2026 Frontiers studies, multi-country evidence on whether the three orientations hold across domains, and policy decisions such as revisions to UNESCO's competency frameworks.
+-   *Indicators to monitor:* longitudinal measures of critical thinking and agency under AI assistance; replications of the 2026 Frontiers findings on dependence and partnership; revisions to the 2024 UNESCO competency frameworks; observed rather than projected job displacement figures; whether deployed systems favour collaboration or automation.
+-   *Related questions:* [Q103](#q103), [Q006](#q006), [Q105](#q105), [Q009](#q009), [Q010](#q010), [Q104](#q104), [Q258](#q258).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds evidence from epilepsy research, antibiotic discovery, safety engineering and workforce analytics on when AI extends expert judgement. It also links to related questions on curiosity and unheld knowledge, and tightens the structure. [(1,985 → 2,300 words · 4 new sources)]{.small}
 
 ### [Q008](#q008 "Link to this question") How does AI reshape our concept of intelligence itself — and the way schools measure and reward it? {#q008}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -468,9 +526,17 @@ Sources: [\[SRC-1380\]](#src-1380) [\[SRC-643\]](#src-643) [\[SRC-286\]](#src-28
 
 **Related questions:** [Q102](#q102), [Q106](#q106), [Q258](#q258), [Q001](#q001), [Q002](#q002)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal studies that establish the direction of the offloading and critical-thinking link, replications of the three-group essay EEG design, empirical tests of the MIRA and interactional-intelligence frameworks, and formal assessment-policy decisions that redesign how examinations allocate credentials would change these conclusions.
+-   *Indicators to monitor:* longitudinal or multi-country studies testing whether frequent AI use precedes lower critical thinking; new EEG or behavioural replications of AI-assisted essay writing; empirical uptake of interactional-intelligence or ACCEL-based curricula; institutional changes to examination design and credentialling; revisions to the USERN review's definitions of intelligence and consciousness
+-   *Related questions:* [Q007](#q007), [Q009](#q009), [Q103](#q103), [Q105](#q105).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, adding Olier's genealogy of intelligence measurement, Preiss and Sternberg's adaptive-intelligence critique, Konstantinidis's mirror metaphor and the MIRA model, with clearer evidential hedging and cross-references. [(813 → 2,312 words · 6 new sources)]{.small}
 
 ### [Q009](#q009 "Link to this question") What happens to intellectual struggle, effort, and "productive failure" when friction can always be removed? {#q009}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -560,9 +626,17 @@ Sources: [\[SRC-500\]](#src-500) [\[SRC-501\]](#src-501) [\[SRC-1031\]](#src-103
 
 **Related questions:** [Q002](#q002), [Q103](#q103), [Q258](#q258), [Q001](#q001), [Q003](#q003)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes independent replications of the high-school field experiment, longitudinal studies following learners across years rather than weeks, multi-country or cross-domain productive-failure trials, and institutional decisions on assessment design and guarded tutor configurations.
+-   *Indicators to monitor:* replications of the 17 percent exam gap and the doubled-learning tutor result; transfer tests on the 151-student programming study; retention measured across years; productive-failure replications in biology and Python; assessments that capture explanation, not only the polished artefact
+-   *Related questions:* [Q003](#q003), [Q005](#q005), [Q258](#q258).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds evidence on how people use AI as stakes rise, arguments that delegation erodes scholarly judgement, and analysis of gradual slides into dependence, and it flags where experts disagree. The two numbered lists are now written as running prose. [(1,977 → 2,402 words · 3 new sources)]{.small}
 
 ### [Q010](#q010 "Link to this question") Is there a moral difference between learning with AI, learning from AI, and outsourcing learning to AI? {#q010}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -638,9 +712,17 @@ Sources: [\[SRC-988\]](#src-988) [\[SRC-1152\]](#src-1152) [\[SRC-046\]](#src-04
 
 **Related questions:** [Q004](#q004), [Q006](#q006), [Q103](#q103), [Q258](#q258), [Q001](#q001)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Peer-reviewed publication and independent replication of the 'Faster Completion, Less Learning' preprint, plus longitudinal or multi-country studies that separate AI use from critical thinking, since current correlational designs cannot settle the direction of influence, could change the conclusions. Policy decisions on access to well-designed systems would matter too.
+-   *Indicators to monitor:* peer review and replication of the 'Faster Completion, Less Learning' preprint; longitudinal data on whether frequent AI use precedes or follows declines in critical thinking; evidence on whether cognitive offloading mediates that relationship; adoption of metacognitive, reasoning-reflecting designs over oracle-style AI tutors; evidence on the digital divide in access to well-designed systems
+-   *Related questions:* [Q004](#q004), [Q102](#q102), [Q009](#q009), [Q258](#q258).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections with explicit attribution of all existing sources, new arguments from Aboodi, Melgaard, Lim, Collins, Kulkarni et al., Capraro et al., Boyd and Markowitz, and Höfer, sharper correlational caveats, and cross-references. [(816 → 2,237 words · 8 new sources)]{.small}
 
 ### [Q102](#q102 "Link to this question") If a machine can produce an original-seeming idea, what remains of the concept of authorship in student work? {#q102}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -704,9 +786,17 @@ Sources: [\[SRC-1368\]](#src-1368) [\[SRC-719\]](#src-719) [\[SRC-615\]](#src-61
 
 **Related questions:** [Q008](#q008), [Q005](#q005), [Q105](#q105), [Q106](#q106), [Q001](#q001)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of stylometric attribution across other genres, language-learner populations and model versions, plus tests on student-edited or blended machine text; multi-institution studies of student authorship beyond one Cyprus course; larger faculty samples; and institutional policy decisions on disclosure and integrity processes.
+-   *Indicators to monitor:* independent replications of stylometric classifiers beyond a single genre, population and model version; detection accuracy on student-edited or paraphrased machine text; multi-institution studies of student authorship negotiation; faculty judgments across the four-mode collaboration typology; adoption of disclosure and acknowledgment requirements in integrity policy
+-   *Related questions:* [Q106](#q106), [Q002](#q002), [Q147](#q147).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Converted the two bulleted lists (the four-mode faculty typology and the three educative commitments) into running prose to remove list formatting; all other content, wording and sources unchanged. [(1,067 → 2,193 words · 6 new sources)]{.small}
 
 ### [Q103](#q103 "Link to this question") Does AI change what it means to be educated, as distinct from being skilled or informed? {#q103}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -750,9 +840,17 @@ Sources: [\[SRC-104\]](#src-104) [\[SRC-099\]](#src-099) [\[SRC-533\]](#src-533)
 
 **Related questions:** [Q002](#q002), [Q005](#q005), [Q003](#q003), [Q006](#q006), [Q009](#q009)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new longitudinal studies tracking how sustained student AI use affects judgment and metacognition, outcome evaluations of redesigned clinical reasoning curricula, independent replications of cognitive offloading findings, and developed frameworks for protecting foundational competence could alter the conclusions.
+-   *Indicators to monitor:* longitudinal measures of actual student chatgpt usage over time; changes in reported offloading and metacognitive outcomes; outcome results from redesigned clinical reasoning education; curricular and governance frameworks guarding core competence against never-skilling; revisions to UNESCO's analyses of AI and the futures of education
+-   *Related questions:* [Q003](#q003), [Q258](#q258), [Q005](#q005).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the essay, adding recent evidence on clinical reasoning redesign, never-skilling, student well-being, longitudinal adoption and faculty AI literacy, with explicit limits and cross-references to [Q003](#q003), [Q005](#q005) and [Q258](#q258). [(1,017 → 2,090 words · 5 new sources)]{.small}
 
 ### [Q104](#q104 "Link to this question") What obligations does a society have toward knowledge that no human any longer holds unaided? {#q104}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -822,9 +920,17 @@ Sources: [\[SRC-2101\]](#src-2101) [\[SRC-2102\]](#src-2102) [\[SRC-1123\]](#src
 
 **Related questions:** [Q003](#q003), [Q005](#q005), [Q006](#q006), [Q001](#q001), [Q004](#q004)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Google effect and longitudinal studies separating AI offloading from overload; multi-country teacher-readiness surveys; evidence on whether provenance, watermarking and credential standards are actually enforced; and policy decisions on accountability for system outputs.
+-   *Indicators to monitor:* replication results for the Google effect; studies distinguishing offloading from overload in AI use; learning outcomes of metacognitive and open-but-verify training; enforcement of provenance and watermarking standards; teacher TPACK readiness and AI integration rates in schools.
+-   *Related questions:* [Q003](#q003), [Q005](#q005), [Q006](#q006), [Q020](#q020), [Q004](#q004).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision trims the essay to meet the length limit. It condenses study descriptions and caveats, removes the closing restatement of the six obligations, and keeps all sources, arguments and cross-references. [(1,956 → 2,319 words · 7 new sources)]{.small}
 
 ### [Q105](#q105 "Link to this question") Is curiosity a trainable capacity, and what does current evidence say about whether answer-on-demand technology weakens or strengthens it? {#q105}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -898,9 +1004,17 @@ Sources: [\[SRC-472\]](#src-472) [\[SRC-471\]](#src-471) [\[SRC-1305\]](#src-130
 
 **Related questions:** [Q001](#q001), [Q002](#q002), [Q005](#q005), [Q102](#q102), [Q104](#q104)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the primary-school metacognitive training and the classroom 'social chain of curiosity' across age groups and cultures; longitudinal studies that separate answer-engine use from prior motivation, workload or expertise; and replicated mindful-searching trials with school-age learners would change these conclusions.
+-   *Indicators to monitor:* replication of the primary-school metacognitive training result; school-age studies of generative answer engines testing the illusion-of-knowing and memory findings; mindful-searching outcomes on curiosity and recall; uptake of curiosity as a competency in OECD Learning Compass 2030 policy
+-   *Related questions:* [Q377](#q377), [Q059](#q059), [Q249](#q249), [Q242](#q242), [Q265](#q265), [Q051](#q051).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Trimmed redundant sentences across all sections to bring the answer under the word limit, keeping all sources, voice and arguments intact. [(2,215 → 2,443 words · 3 new sources)]{.small}
 
 ### [Q106](#q106 "Link to this question") Can a machine participate in a tradition of inquiry, or only imitate its outputs? {#q106}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -978,9 +1092,17 @@ Sources: [\[SRC-639\]](#src-639) [\[SRC-118\]](#src-118) [\[SRC-284\]](#src-284)
 
 **Related questions:** [Q008](#q008), [Q102](#q102), [Q375](#q375), [Q001](#q001), [Q002](#q002)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Socratic-dialogue and AI-scientist evaluations; longitudinal or multi-site studies showing whether machine tutoring cultivates reasoning rather than mimicking it; philosophical work on whether explanation and tacit knowledge are accessible to machines; policy decisions on how machine contributions are credited and held accountable.
+-   *Indicators to monitor:* independent multi-site trials of LLM Socratic tutoring in medical education; evidence that reasoning outcomes, not only Socratic-sounding exchanges, improve; published evaluations of AI Scientist hypotheses, experiments and write-ups; changes in how credit and accountability are assigned to machine contributions; replications of Brailas-style synergy claims beyond a single reflexive account.
+-   *Related questions:* [Q010](#q010), [Q102](#q102), [Q104](#q104).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, adding the mimicry-trap analysis (Sánchez 2026), reflexive human-AI inquiry (Brailas 2024), curricular and teacher-literacy studies, nursing and governance parallels, evidence-strength caveats, and cross-references to [Q010](#q010), [Q102](#q102), [Q104](#q104). [(965 → 2,168 words · 7 new sources)]{.small}
 
 ### [Q258](#q258 "Link to this question") What does classical virtue ethics contribute to the question of how much AI assistance is compatible with the intellectual and moral development education is meant to cultivate? {#q258}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -1022,9 +1144,17 @@ Sources: [\[SRC-1409\]](#src-1409) [\[SRC-1410\]](#src-1410) [\[SRC-1411\]](#src
 
 **Related questions:** [Q002](#q002), [Q006](#q006), [Q008](#q008), [Q009](#q009), [Q010](#q010)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Fan and Bastani findings, longitudinal studies tracking whether learners keep their capacities once assistance is withdrawn, multi-country studies of how education systems adopt AI tools, and new policy decisions in those systems would change these conclusions.
+-   *Indicators to monitor:* unassisted performance after AI-supported practice; metacognitive monitoring such as evaluating and checking one's own work; knowledge gain and transfer versus essay scores; whether hint-based designs continue to avoid the harm seen with unrestricted access; disclosure of AI assistance as an honesty practice; outcomes differing across beginner and advanced learners
+-   *Related questions:* [Q002](#q002), [Q006](#q006), [Q008](#q008), [Q009](#q009), [Q010](#q010).
+
 **What changed in this edition:** This answer is unchanged in Edition 125.
 
 ### [Q375](#q375 "Link to this question") Which pedagogical philosophies outside the European Enlightenment tradition, such as Ubuntu, Confucian, Islamic and Buddhist traditions, would redesign an AI tutor differently? {#q375}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -1077,6 +1207,8 @@ Disputed aspects
 17 questions · 308 citations · 295 unique sources · 81 cross-references
 
 ### [Q011](#q011 "Link to this question") Who is responsible when an AI teaches something false, biased, or harmful to a student? {#q011}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -1138,9 +1270,17 @@ Sources: [\[SRC-670\]](#src-670) [\[SRC-046\]](#src-046) [\[SRC-1751\]](#src-175
 
 **Related questions:** [Q018](#q018), [Q012](#q012), [Q013](#q013), [Q014](#q014), [Q016](#q016)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the detector and automated-scoring bias findings, longitudinal studies of how often hallucinations mislead students and with what lasting effect on learning, multi-country studies, and later court rulings testing whether disclaimers discharge developer duties toward minors would change these conclusions.
+-   *Indicators to monitor:* follow-up studies replicating the false-positive rates for non-native writers and the downward scoring bias; longitudinal data on how often hallucinations mislead students; court rulings on whether warnings protect developers when readers are minors; regulation requiring pre-deployment human rights impact assessments; institutional policies that assign accountability for deployed assessment tools.
+-   *Related questions:* [Q019](#q019), [Q246](#q246), [Q364](#q364), [Q259](#q259), [Q374](#q374).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: The answer now discusses teacher preparation through one course study and one perspective article, while its account of shared responsibility for AI harms to students is otherwise unchanged. [(2,034 → 2,357 words · 4 new sources)]{.small}
 
 ### [Q012](#q012 "Link to this question") How should student data collected by AI systems be governed, and who owns the learning profile of a child? {#q012}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -1210,9 +1350,17 @@ Sources: [\[SRC-811\]](#src-811) [\[SRC-1141\]](#src-1141) [\[SRC-182\]](#src-18
 
 **Related questions:** [Q016](#q016), [Q018](#q018), [Q020](#q020), [Q101](#q101), [Q109](#q109)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the 2024 predictive-bias finding in K-12 settings; longitudinal evidence on whether early learning profiles persist and inform later placement, admissions or hiring; court or regulatory decisions on whether AI-generated data falls within FERPA's 'education records' definition; and FTC enforcement of the 2025 COPPA amendments.
+-   *Indicators to monitor:* independent audits of vendor no-training pledges; district contracts that specify data ownership, deletion and audit rights; FTC enforcement actions under amended COPPA consent rules; any amendment to FERPA's education-records definition; documented cases of early AI labels shaping later decisions about a child.
+-   *Related questions:* [Q072](#q072), [Q020](#q020), [Q093](#q093), [Q229](#q229), [Q259](#q259).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, attributed every claim to named sources, added children's-rights, complex-systems, child-perception and biometric-inference evidence, distinguished ownership from rights framings, and added cross-references to related questions. [(1,040 → 2,058 words · 4 new sources)]{.small}
 
 ### [Q013](#q013 "Link to this question") Does personalized AI tutoring risk creating algorithmic determinism — locking students into predicted trajectories? {#q013}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -1260,9 +1408,17 @@ Sources: [\[SRC-789\]](#src-789) [\[SRC-184\]](#src-184) [\[SRC-278\]](#src-278)
 
 **Related questions:** [Q374](#q374), [Q011](#q011), [Q012](#q012), [Q014](#q014), [Q016](#q016)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* longitudinal studies that follow learners long enough to show whether early algorithmic routing hardens into lasting placement; controlled comparisons of choice-based and silently routing systems; independent evaluations beyond the single medical-education study; and policy decisions on data governance and explainability requirements.
+-   *Indicators to monitor:* longitudinal tracking of whether early routing becomes lasting placement; controlled comparisons of choice-based versus silently routing designs; rates of unexplained path adjustments in disciplines beyond medical education; durability of autonomy gains for underserved students; adoption of explainability tools and data-governance requirements in tutoring platforms
+-   *Related questions:* [Q019](#q019), [Q049](#q049), [Q235](#q235), [Q018](#q018).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, adding Chick's equity review, Moganadas's triadic mediator model, Petrova's simulated-Delphi framework, Wiener-workshop agency arguments, and Jandrić's critique of solutionism, with explicit evidential limits, attributed statistics, and cross-references. [(678 → 2,066 words · 5 new sources)]{.small}
 
 ### [Q014](#q014 "Link to this question") How do we prevent AI from amplifying existing inequalities of class, language, geography, and disability in education? {#q014}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 5 cross-references
 
@@ -1310,9 +1466,17 @@ Sources: [\[SRC-762\]](#src-762) [\[SRC-241\]](#src-241) [\[SRC-661\]](#src-661)
 
 **Related questions:** [Q019](#q019), [Q011](#q011), [Q012](#q012), [Q013](#q013), [Q016](#q016)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of detector-bias findings across languages and institutions; longitudinal or multi-country studies of whether tutoring programmes reach the weakest-prepared students; and policy decisions on infrastructure, language coverage, and detection use discussed in the answer could change its conclusions.
+-   *Indicators to monitor:* tutoring-programme reach to the weakest-prepared students; national broadband and electricity coverage in low- and middle-income countries; false-positive gaps for non-native English writers in detector audits; languages with online or fully accessible content; financing-gap estimates for digitalizing education; national rules on generative AI tool availability
+-   *Related questions:* [Q019](#q019), [Q017](#q017), [Q259](#q259).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured into seven unheaded sections, integrating Capraro et al., Farahani and Ghasemi, Foley and Melese, López-Gazpio, Arora, Laukkonen et al. and van Kessel et al., with cross-references, caveats, and attributed statistics. [(903 → 2,073 words · 7 new sources)]{.small}
 
 ### [Q016](#q016 "Link to this question") What consent can a minor meaningfully give to AI-mediated education? {#q016}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -1358,9 +1522,17 @@ Sources: [\[SRC-087\]](#src-087) [\[SRC-583\]](#src-583) [\[SRC-710\]](#src-710)
 
 **Related questions:** [Q012](#q012), [Q259](#q259), [Q011](#q011), [Q013](#q013), [Q014](#q014)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change this answer's conclusions includes child-specific replications of the adult poetry co-creation findings, longitudinal studies of cumulative algorithmic shaping in schools, developmental research on adolescent AI literacy and consent capacity, and enforcement or evaluation of the EU AI Act, COPPA amendments and California's AB 1159.
+-   *Indicators to monitor:* age-threshold changes in member-state consent laws; reclassification of educational AI systems under the AI Act's high-risk categories; enforcement of the 2025 COPPA amendments on retention and deletion; state bills restricting student data used to train AI; child-specific replications of co-creation findings
+-   *Related questions:* [Q354](#q354), [Q015](#q015), [Q109](#q109), [Q259](#q259).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds recent work on learner agency, institutional AI governance in Central Asia and critical AI literacy, and flags that these sources concern adults and higher education. It also adds a cross-reference on attachment risks and describes the French source more accurately. [(1,990 → 2,261 words · 4 new sources)]{.small}
 
 ### [Q017](#q017 "Link to this question") How do we preserve academic integrity when the boundary between assistance and authorship dissolves? {#q017}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -1402,9 +1574,17 @@ Sources: [\[SRC-217\]](#src-217) [\[SRC-079\]](#src-079) [\[SRC-056\]](#src-056)
 
 **Related questions:** [Q111](#q111), [Q365](#q365), [Q011](#q011), [Q012](#q012), [Q013](#q013)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the arXiv finding that AI-generated content rose in academic writing after 2023, larger multi-country or longitudinal studies of whether disclosure policies change researcher behaviour, a validation of the AIR framework beyond its 15-rater pilot, and independent tests of detector accuracy could all change these conclusions, as could revisions to publisher or COPE policy.
+-   *Indicators to monitor:* revisions to publisher and COPE guidance on AI authorship and disclosure; changes in the share of journals with AI usage guidelines beyond the roughly 70% figure; inter-rater agreement for the AIR framework in larger samples beyond κ = 0.72; independent detector accuracy assessments compared with vendor claims; false-positive rates for non-native English writers; outcomes of misconduct proceedings that rely on detection scores
+-   *Related questions:* [Q083](#q083), [Q014](#q014), [Q028](#q028).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded into six headingless sections, attributed all statistics to named sources, added philosophical, disclosure-framework, discourse and qualitative evidence from new 2025–2026 works, flagged disputes over authorship and detection, and added cross-references. [(736 → 2,188 words · 11 new sources)]{.small}
 
 ### [Q018](#q018 "Link to this question") Should there be a "right to a human teacher," analogous to a right to human medical care? {#q018}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -1448,9 +1628,17 @@ Sources: [\[SRC-1381\]](#src-1381) [\[SRC-581\]](#src-581) [\[SRC-799\]](#src-79
 
 **Related questions:** [Q011](#q011), [Q012](#q012), [Q109](#q109), [Q374](#q374), [Q013](#q013)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes independent replications of the Krichevsky comparison across newer models and other domains, longitudinal studies of children's long-term effects, multi-country empirical work on classroom outcomes, and formal policy decisions on delegating teaching or assessment to AI.
+-   *Indicators to monitor:* replications of blinded physician-versus-chatbot comparisons in other specialties; longitudinal findings on children's outcomes from AI tutoring; uptake of UNESCO's human-teacher position in national education policy; legal tests of a right to refuse AI-graded assessment; survey updates on teachers' concerns beyond the Greek religious education sample
+-   *Related questions:* [Q374](#q374), [Q015](#q015), [Q016](#q016), [Q109](#q109), [Q366](#q366), [Q361](#q361), [Q020](#q020), [Q111](#q111).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds early classroom evidence, including a comparison of AI-supported and instructor-led teacher training, alongside medical and military-medicine arguments; links the superintelligence discussion to capability scenarios; and adds cross-references on grading appeals and human dimensions. [(2,066 → 2,300 words · 4 new sources)]{.small}
 
 ### [Q019](#q019 "Link to this question") How do we address the cultural and ideological biases embedded in models trained predominantly on certain languages and worldviews? {#q019}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -1506,9 +1694,17 @@ Sources: [\[SRC-1299\]](#src-1299) [\[SRC-365\]](#src-365) [\[SRC-492\]](#src-49
 
 **Related questions:** [Q014](#q014), [Q243](#q243), [Q011](#q011), [Q012](#q012), [Q013](#q013)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of the Arabic and bilingual sovereignty benchmark findings; longitudinal studies of whether learners internalise model biases; multi-country audits of target-language rather than English-language cultural competence; and policy decisions on who holds legitimacy over model values would change these conclusions.
+-   *Indicators to monitor:* revised benchmark results across languages for cultural and ideological consistency; changes in coverage of cultural and ideological norms by standard benchmarks; shifts in language-dependent answers on contested sovereignty questions; evaluator diversity reported in model evaluations; persistence of learner bias after tool use
+-   *Related questions:* [Q243](#q243), [Q014](#q014), [Q020](#q020).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured into six sections. Added evidence on LLM cultural self-perception, benchmark inadequacies, African ethical values, indigenous co-creation, intersectionality, contested fairness and classroom ethics, plus cross-references and explicit limits of evidence. [(763 → 2,039 words · 8 new sources)]{.small}
 
 ### [Q020](#q020 "Link to this question") What ethical obligations do AI companies have toward education systems they disrupt but do not serve? {#q020}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -1560,9 +1756,17 @@ Sources: [\[SRC-1179\]](#src-1179) [\[SRC-670\]](#src-670) [\[SRC-961\]](#src-96
 
 **Related questions:** [Q111](#q111), [Q259](#q259), [Q012](#q012), [Q101](#q101), [Q011](#q011)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications and longitudinal studies of AI-induced cognitive dependence and digital equity in schools; multi-country studies of how firms' pricing and licensing decisions affect access; and outcomes of policy decisions such as the Australian and US commitments discussed would change the conclusions.
+-   *Indicators to monitor:* uneven adoption between urban and rural districts; uptake of subsidised academic-use models or revised pricing by generative AI firms; published accountability disclosures naming decision-makers, escalation paths and remediation routes; bias audits of education models; longer-term evidence on cognitive dependence beyond short-term studies.
+-   *Related questions:* [Q075](#q075), [Q264](#q264), [Q259](#q259), [Q111](#q111).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, with recent scholarship on AI-in-education risk taxonomies, comparative ethics policy, accountability gaps, workplace insecurity and governance practice. Vendor pledges are now separated from research, and three cross-references have been added. [(790 → 2,089 words · 9 new sources)]{.small}
 
 ### [Q109](#q109 "Link to this question") Is it defensible for a school to require AI use when families object on religious or philosophical grounds? {#q109}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -1614,9 +1818,17 @@ Sources: [\[SRC-919\]](#src-919) [\[SRC-918\]](#src-918) [\[SRC-917\]](#src-917)
 
 **Related questions:** [Q012](#q012), [Q018](#q018), [Q373](#q373), [Q011](#q011), [Q013](#q013)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New court rulings testing whether Mahmoud v. Taylor reaches compelled AI use, independent replications of the small Christian-dominated literature, and empirical studies of non-Christian traditions would alter these conclusions, as would revised AASA or district opt-out policies.
+-   *Indicators to monitor:* court decisions extending Mahmoud v. Taylor to compelled AI use; growth beyond the 23-publication Chrostowski corpus; studies of Jewish, Muslim, Hindu, Sikh, Buddhist or Indigenous approaches; district opt-out policies separating learning about AI, using AI and AI-driven assessment.
+-   *Related questions:* [Q017](#q017), [Q101](#q101), [Q373](#q373), [Q111](#q111).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This revision adds the student's own voice and appeal routes, notes that evidence on non-Christian traditions is missing, and draws on new studies of religious-education teachers, primary teachers' low trust and school leaders. [(2,144 → 2,536 words · 5 new sources)]{.small}
 
 ### [Q111](#q111 "Link to this question") What duties do educators have toward students who cannot or will not use AI? {#q111}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -1676,9 +1888,17 @@ Sources: [\[SRC-1377\]](#src-1377) [\[SRC-090\]](#src-090) [\[SRC-1263\]](#src-1
 
 **Related questions:** [Q020](#q020), [Q017](#q017), [Q259](#q259), [Q011](#q011), [Q012](#q012)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent multi-country studies that measure refusal directly rather than as a side variable, longitudinal designs testing whether taught AI literacy reduces anxiety, and policy decisions such as assessment rules that reward AI-assisted products would change these conclusions.
+-   *Indicators to monitor:* prevalence estimates of conscientious refusal from samples beyond single countries; longitudinal shifts in AI anxiety after literacy teaching; institutional adoption of published outcome criteria applied regardless of how work was produced; evidence that non-AI pathways are equivalent in educational value.
+-   *Related questions:* [Q248](#q248), [Q224](#q224), [Q020](#q020), [Q109](#q109), [Q373](#q373).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This answer now draws on a slightly narrower set of studies of student attitudes, while its account of educators' duties toward students who cannot or will not use AI is unchanged. [(2,327 → 2,423 words · 3 new sources)]{.small}
 
 ### [Q101](#q101 "Link to this question") Should teachers be required to disclose their own classroom use of AI, as the EU AI Act requires of AI systems, even when disclosure weakens the exercise? {#q101}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -1762,9 +1982,17 @@ Sources: [\[SRC-1308\]](#src-1308) [\[SRC-310\]](#src-310) [\[SRC-422\]](#src-42
 
 **Related questions:** [Q012](#q012), [Q020](#q020), [Q365](#q365), [Q011](#q011), [Q013](#q013)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal studies of how classroom AI disclosure affects trust and learning; multi-country studies testing whether the Article 50 exceptions cover teacher-designed materials; Commission guidance clarifying deployer duties in education; evidence on what students and parents want disclosed.
+-   *Indicators to monitor:* commission guidelines and voluntary code of practice on ai-generated content; august 2026 applicability and first article 50 enforcement; practitioner analyses of deployer duties; follow-up findings from kellam et al. (2025), day (2026) and jia (2025) on learning and student–teacher relations
+-   *Related questions:* [Q373](#q373), [Q083](#q083), [Q217](#q217), [Q260](#q260).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds professional-ethics and student-participation arguments for disclosure, plus new evidence on teachers' AI literacy and competence, AI as a classroom mentor, and source provenance in history teaching; the graduated disclosure standard is unchanged. [(2,092 → 2,395 words · 4 new sources)]{.small}
 
 ### [Q259](#q259 "Link to this question") What obligations do AI developers and companies owe specifically to the education sector, and what regulatory or market mechanisms might enforce those obligations? {#q259}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -1812,9 +2040,17 @@ Sources: [\[SRC-1421\]](#src-1421) [\[SRC-1422\]](#src-1422) [\[SRC-1423\]](#src
 
 **Related questions:** [Q020](#q020), [Q012](#q012), [Q016](#q016), [Q111](#q111), [Q011](#q011)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal evaluations of educational AI effectiveness claims; ratification and national implementation of the Council of Europe convention; enforcement of the EU AI Act's high-risk education provisions; further FTC COPPA actions and Ofcom rulings on generative AI chatbots; tests of whether SOPIPA-style duties extend to AI training on student data.
+-   *Indicators to monitor:* ratification status of the Council of Europe framework convention; uptake of Digital Promise's Responsibly Designed AI certification by schools and districts; FTC enforcement under the amended COPPA rule; Ofcom guidance on generative AI chatbots under the Online Safety Act; state bills extending SOPIPA-style duties to AI training on student data.
+-   *Related questions:* [Q020](#q020), [Q012](#q012), [Q016](#q016), [Q111](#q111), [Q011](#q011).
+
 **What changed in this edition:** This answer is unchanged in Edition 125.
 
 ### [Q365](#q365 "Link to this question") Who owns, and who may erase, a learner's decades-long AI-held memory of them? {#q365}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 4 cross-references
 
@@ -1888,6 +2124,8 @@ Disputed aspects
 
 ### [Q373](#q373 "Link to this question") How can students hold formal power over AI decisions in their school or university, and what would genuine co-governance require beyond consultation? {#q373}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 4 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -1958,6 +2196,8 @@ Disputed aspects
 
 ### [Q374](#q374 "Link to this question") Should a student be able to refuse AI-generated feedback or grading, and what appeal process would make that right real? {#q374}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 4 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -2020,11 +2260,15 @@ Sources: [\[SRC-2644\]](#src-2644) [\[SRC-2599\]](#src-2599) [\[SRC-3423\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* New independent replications of task-level error studies across disciplines, languages and task formats, and longitudinal or multi-country studies measuring how often consequential AI grades are overturned on careful human review, could change this answer's conclusions; so could policy decisions that classify tools by consequence or that alter Article 22-style protections.
+-   *Indicators to monitor:* appeal and overturn rates for consequential AI grades; error-rate results on graphical tasks; replications of the dental crown trial; evidence that students discount correct AI comments or over-accept flawed ones by perceived source; uptake of human-marking presumptions
 -   *Related questions:* [Q012](#q012), [Q259](#q259), [Q342](#q342), [Q373](#q373).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: argues students should be able to refuse consequential AI grading and contest AI feedback, and specifies an appeal process covering notice, explanation, human review, protections for minors and staff workload. [(0 → 2,149 words · 15 new sources)]{.small}
 
 ### [Q385](#q385 "Link to this question") Who decides how AI tutors behave on contested topics, and how should schools, not only vendors, govern model behaviour? {#q385}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 4 cross-references
 
@@ -2095,6 +2339,8 @@ Disputed aspects
 
 ### [Q021](#q021 "Link to this question") What can AI tutors do better than human teachers, and where do they fall short? {#q021}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 19 citations · 19 sources · 5 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 89% of cited sources [(how this is computed)](#corrections)
@@ -2139,9 +2385,17 @@ Sources: [\[SRC-236\]](#src-236) [\[SRC-247\]](#src-247) [\[SRC-021\]](#src-021)
 
 **Related questions:** [Q025](#q025), [Q260](#q260), [Q022](#q022), [Q023](#q023), [Q024](#q024)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the controlled tutoring trials, longitudinal studies testing students without AI support, multi-country studies comparing AI with skilled human feedback rather than passive lectures, and policy decisions on teacher-supervised AI use could change these conclusions.
+-   *Indicators to monitor:* delayed exam results for students tested without AI support; effect sizes from trials against skilled human feedback rather than passive lectures; teacher-assigned versus student-chosen persistence in German and Dutch tutoring data; digital divide measures across Italian schools and regions; dependency findings for answer-withholding versus general-purpose tutors
+-   *Related questions:* [Q025](#q025), [Q030](#q030), [Q005](#q005), [Q024](#q024).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections; added evidence from Bardach (2025), Sevilla (2025), Preiss and Sternberg (2025), Gordon (2024) and others; attributed all statistics; flagged disputed efficacy evidence; added cross-references. [(728 → 2,028 words · 9 new sources)]{.small}
 
 ### [Q022](#q022 "Link to this question") How should the teacher's role be redefined — from transmitter of knowledge to what, exactly? {#q022}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 23 citations · 23 sources · 5 cross-references
 
@@ -2201,9 +2455,17 @@ Sources: [\[SRC-1057\]](#src-1057) [\[SRC-1821\]](#src-1821) [\[SRC-858\]](#src-
 
 **Related questions:** [Q114](#q114), [Q021](#q021), [Q023](#q023), [Q024](#q024), [Q025](#q025)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of these small, mostly qualitative studies; multi-country or longitudinal evidence on whether facilitator, epistemic-designer or cognitive-choreographer roles improve learning outcomes; empirical tests of Elsayed's conceptual framework; and policy decisions on AI governance in teacher education would change these conclusions.
+-   *Indicators to monitor:* empirical tests of the Cognitive Choreographer model against learning outcomes; replications of the Vietnamese multi-level governance findings beyond 13 teachers; comparative studies of teacher preparation in AI and gifted-education modules; evidence that faculty AI-oversight frameworks reach clinical teaching practice; uptake of UNESCO-linked facilitator language in national policy documents
+-   *Related questions:* [Q114](#q114), [Q370](#q370), [Q025](#q025), [Q260](#q260), [Q026](#q026).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This revision develops the extended-mind argument behind 'cognitive choreography' and its main objections, and adds recent work on trust, faculty competencies in medical education, programme-level AI literacy and institutional constraints in teacher education. It has been trimmed to meet the word limit by removing redundant sentences and tightening phrasing, with all sources retained. [(2,473 → 2,670 words · 5 new sources)]{.small}
 
 ### [Q023](#q023 "Link to this question") What pedagogical models (Socratic, constructivist, mastery-based) does AI enable at scale for the first time? {#q023}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -2265,9 +2527,17 @@ Sources: [\[SRC-675\]](#src-675) [\[SRC-238\]](#src-238) [\[SRC-239\]](#src-239)
 
 **Related questions:** [Q024](#q024), [Q030](#q030), [Q227](#q227), [Q260](#q260), [Q021](#q021)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of the exploratory UK LearnLM trial, peer-reviewed results, and longitudinal or multi-country studies measuring student learning rather than teacher perception; validated measures separating genuine Socratic gain from conversational mimicry; and tests of Sánchez's Panopticon Paradox model.
+-   *Indicators to monitor:* peer review outcome for the 2025 UK LearnLM preprint; independent verification of Khanmigo's reported 842-course fine-tuning; validated metacognitive measures distinguishing mimicry from reasoning gains; falsification tests of the Panopticon Paradox model; transfer-of-skill and clinical reasoning outcomes in anaesthesia AI training
+-   *Related questions:* [Q028](#q028), [Q094](#q094), [Q030](#q030), [Q230](#q230), [Q026](#q026).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, added critical evidence on Socratic mimicry, constructivist scaffolding and fading, teacher perceptions and adoption, cited all eleven original sources, qualified vendor and review statistics, and added cross-references. [(818 → 2,021 words · 8 new sources)]{.small}
 
 ### [Q024](#q024 "Link to this question") How can AI support teachers (planning, assessment, feedback) without deskilling or replacing them? {#q024}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -2323,9 +2593,17 @@ Sources: [\[SRC-1297\]](#src-1297) [\[SRC-785\]](#src-785) [\[SRC-783\]](#src-78
 
 **Related questions:** [Q230](#q230), [Q274](#q274), [Q023](#q023), [Q028](#q028), [Q114](#q114)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent controlled studies of AI grading accuracy and longitudinal multi-country studies of teacher skill development would change conclusions, as would traced origins for vendor and practitioner figures, replications of the vinci et al. correlations, and policy decisions on teacher oversight of AI assessment.
+-   *Indicators to monitor:* independent controlled measurements of AI grading accuracy with and without rubrics; traceable source for the 0.4 standard deviation exit-ticket figure; disclosed methodology behind the 44% time-saving claim; longitudinal evidence on novice teachers' skill acquisition under AI-mediated planning; replication of trust-support correlations in other samples
+-   *Related questions:* [Q114](#q114), [Q028](#q028), [Q230](#q230), [Q030](#q030), [Q116](#q116), [Q260](#q260).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured into six sections. Added peer-reviewed evidence on structural deskilling, trainee-teacher trust, authentic assessment and critical thinking. Vendor and second-hand statistics are now flagged, and cross-references to related questions are added. [(837 → 2,079 words · 8 new sources)]{.small}
 
 ### [Q025](#q025 "Link to this question") What does effective human–AI co-teaching look like in a real classroom? {#q025}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -2403,9 +2681,17 @@ Sources: [\[SRC-1398\]](#src-1398) [\[SRC-1067\]](#src-1067) [\[SRC-1066\]](#src
 
 **Related questions:** [Q036](#q036), [Q021](#q021), [Q260](#q260), [Q022](#q022), [Q023](#q023)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the two-classroom and eight-week trial designs, longitudinal multi-country studies of teachers using AI dashboards, and classroom-level learning measures, plus policy reversals such as the US district ChatGPT bans, could shift conclusions about whether co-teaching works in practice.
+-   *Indicators to monitor:* teacher-reported use of AI dashboards in routine lessons; measured learning gains rather than detection accuracy in systems like AI-TEACH; replications of the Billings question-bank and Ma pose-feedback findings; prevalence of district-level AI bans in US schools
+-   *Related questions:* [Q021](#q021), [Q114](#q114), [Q030](#q030), [Q260](#q260), [Q274](#q274), [Q254](#q254).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Adds a randomised trial of AI movement feedback, a university course built around a critique-centred AI assistant, early special-education guidance and a preservice-teacher study, with clearer limits on each. [(1,876 → 2,343 words · 4 new sources)]{.small}
 
 ### [Q026](#q026 "Link to this question") How should teacher training change so educators can critically use, evaluate, and challenge AI tools? {#q026}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 23 citations · 23 sources · 5 cross-references
 
@@ -2459,9 +2745,17 @@ Sources: [\[SRC-677\]](#src-677) [\[SRC-2124\]](#src-2124) [\[SRC-676\]](#src-67
 
 **Related questions:** [Q230](#q230), [Q021](#q021), [Q022](#q022), [Q023](#q023), [Q024](#q024)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications beyond single-discipline, single-university, and 20-participant samples; longitudinal or multi-country studies testing whether integrated designs build critical judgement; outcome data on whether AI-related training courses and AI-TPACK change pre-service use; and decisions on whether institutional AI policies reach course-level teaching guides.
+-   *Indicators to monitor:* uptake of the UNESCO AI Competency Framework for Teachers in course guides, such as the Spain audit's 254 guides; outcome comparisons of integrated versus modular ethics-and-use designs; studies on whether AI-TPACK predicts pre-service use; reports of teacher competency loss from over-reliance on AI.
+-   *Related questions:* [Q114](#q114), [Q230](#q230).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: The answer now discusses how teacher training can balance lasting critical skills with fast-changing AI tools, drawing on evidence from physical education. [(1,918 → 2,347 words · 5 new sources)]{.small}
 
 ### [Q027](#q027 "Link to this question") Can AI meaningfully teach non-cognitive skills — empathy, collaboration, resilience, character? {#q027}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 5 cross-references
 
@@ -2515,9 +2809,17 @@ Sources: [\[SRC-697\]](#src-697) [\[SRC-1848\]](#src-1848) [\[SRC-1849\]](#src-1
 
 **Related questions:** [Q028](#q028), [Q030](#q030), [Q021](#q021), [Q022](#q022), [Q023](#q023)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent comparative trials of real, virtual and AI-driven empathy instruction, longitudinal studies showing durable development rather than practice, and peer-collaboration outcomes measured beyond student perceptions would change these conclusions.
+-   *Indicators to monitor:* a shift from bibliometric mapping to outcome-effect studies; new comparisons of AI against mentoring or teacher-mediated support; follow-up of the Zong (2025) engagement findings for empathy or resilience; revisions to the SEL review's claims as outcome evidence appears; peer-level collaboration measures in human–AI studies
+-   *Related questions:* [Q274](#q274), [Q230](#q230), [Q030](#q030), [Q260](#q260), [Q025](#q025).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds new studies on AI-supported collaboration, mentoring and protecting human skills, sharpens the line between practising and forming character, and adds a cross-reference on balancing individual and classroom AI support. [(1,922 → 2,317 words · 5 new sources)]{.small}
 
 ### [Q028](#q028 "Link to this question") How do we assess learning authentically when AI can complete any traditional assessment? {#q028}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 5 cross-references
 
@@ -2575,9 +2877,17 @@ Sources: [\[SRC-084\]](#src-084) [\[SRC-344\]](#src-344) [\[SRC-1854\]](#src-185
 
 **Related questions:** [Q024](#q024), [Q027](#q027), [Q114](#q114), [Q227](#q227), [Q230](#q230)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of comparative studies such as Thandla and colleagues' (2024) human-versus-ChatGPT paper, longitudinal evidence on whether authentic or oral assessments preserve validity, and multi-country studies of the Two-Lane model would change these conclusions.
+-   *Indicators to monitor:* survey shifts in UK students' belief that AI can earn a good grade; rates of AI-assisted plagiarism in essays and take-home tasks; uptake of oral, proctored and in-class demonstration assessment; reported outcomes of AI rehearsal for oral examinations; movement from detection tools toward redesign.
+-   *Related questions:* [Q303](#q303), [Q017](#q017), [Q230](#q230), [Q024](#q024), [Q030](#q030).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds a cross-reference to Chapter 23 and [Q303](#q303), states this answer's validity-centred design angle, and adds new work on online assessment's history, bias and hallucination risks, a data-science assessment design, and learner autonomy. [(2,064 → 2,463 words · 4 new sources)]{.small}
 
 ### [Q030](#q030 "Link to this question") How do we design AI systems that strengthen rather than substitute students' thinking (avoiding cognitive offloading)? {#q030}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -2637,9 +2947,17 @@ Sources: [\[SRC-1221\]](#src-1221) [\[SRC-823\]](#src-823) [\[SRC-271\]](#src-27
 
 **Related questions:** [Q230](#q230), [Q023](#q023), [Q027](#q027), [Q116](#q116), [Q260](#q260)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal or multi-country studies that separate AI use from pre-existing critical thinking, testing whether outcomes depend on how the tool is used; independent evaluations of tutor-not-solver designs such as PeteChat; and studies moving beyond self-report and cross-sectional designs.
+-   *Indicators to monitor:* replications of correlational critical-thinking findings that can separate causal direction; replication of the single neuroimaging experiment on offloading and essay ownership; effect sizes for AI literacy and critical thinking, watching whether they grow beyond small; independent evaluations of tutor-not-solver tools rather than provider self-descriptions; evidence on whether scaffolding fades as competence grows
+-   *Related questions:* [Q033](#q033), [Q185](#q185), [Q230](#q230).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured into six headingless sections, attributed all claims to sources, added counter-evidence (Ziani, Zhang and Liu, Hu) and teacher-preparation studies, flagged vendor claims and correlational limits, and added cross-references. [(855 → 2,112 words · 8 new sources)]{.small}
 
 ### [Q114](#q114 "Link to this question") What happens to teacher expertise and professional identity when curriculum materials are machine-generated? {#q114}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -2679,9 +2997,17 @@ Sources: [\[SRC-108\]](#src-108) [\[SRC-151\]](#src-151) [\[SRC-561\]](#src-561)
 
 **Related questions:** [Q022](#q022), [Q024](#q024), [Q028](#q028), [Q260](#q260), [Q021](#q021)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent longitudinal and multi-site studies, including replications of the survey-based correlations and self-report qualitative findings, plus policy decisions on whether teachers can reject AI output, would change these conclusions.
+-   *Indicators to monitor:* evaluations of whether curriculum-informed AI preserves teacher judgment; longitudinal tracking of teacher wellbeing, autonomy and AI education anxiety; institutional rules on refusing AI output without professional penalty; vendor discourse framing teachers as bottlenecks; frequency of set-it-and-forget-it adoption without critical review
+-   *Related questions:* [Q255](#q255), [Q022](#q022), [Q260](#q260), [Q026](#q026), [Q254](#q254).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections integrating Černý, Kelley and Wenzel, Mutelo and Yakobi, Leitgeb and Leitgeb, Baizhanov et al. and Feigerlova; flagged correlational limits and vendor advocacy; added cross-references to [Q022](#q022), [Q026](#q026), [Q254](#q254), [Q255](#q255) and [Q260](#q260). [(950 → 2,046 words · 6 new sources)]{.small}
 
 ### [Q116](#q116 "Link to this question") What effect does AI support have on novice, substitute, and under-qualified teachers specifically? {#q116}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -2743,11 +3069,19 @@ Sources: [\[SRC-065\]](#src-065) [\[SRC-631\]](#src-631) [\[SRC-711\]](#src-711)
 
 **Related questions:** [Q024](#q024), [Q030](#q030), [Q274](#q274), [Q021](#q021), [Q022](#q022)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Controlled evaluations of student learning under AI-supported substitutes, longitudinal induction studies of novices, and studies of out-of-field teachers using AI alone rather than within structured courses would change these conclusions, as would larger or multi-country samples than the 380 Ghanaian and 48 Idaho respondents.
+-   *Indicators to monitor:* systematic evaluations comparing students taught by AI-supported versus unsupported substitutes; independent tests of vendor claims about substitute and under-qualified teacher support; measured subject-knowledge gains beyond self-reported perceptions; novice induction and retention outcomes; uptake of critical scaffolding in early-career programmes; policy changes on AI use in emergency credentialing or substitute staffing
+-   *Related questions:* [Q212](#q212), [Q021](#q021), [Q030](#q030), [Q024](#q024).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, distinguished vendor accounts from research, and added peer-reviewed evidence on novice–mentor learning communities, pre-service perceptions, STEM teachers' split views, training effects, and school support. [(927 → 2,061 words · 8 new sources)]{.small}
 
 ### [Q227](#q227 "Link to this question") How is generative AI changing pedagogy, authorship, and assessment in creative arts education? {#q227}
 
 **Scope:** How generative AI changes teaching and assessment in creative arts courses: delegated production, studio pedagogy, process evidence and grading. What authorship, originality and artistic intent mean in student work is treated in [Q280](#q280).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -2811,9 +3145,17 @@ Sources: [\[SRC-2477\]](#src-2477) [\[SRC-2478\]](#src-2478) [\[SRC-2479\]](#src
 
 **Related questions:** [Q208](#q208), [Q023](#q023), [Q024](#q024), [Q028](#q028), [Q230](#q230)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the single-site, short, uncontrolled arts studies; longitudinal or multi-country studies reporting effect sizes for creative confidence, engagement and personalised feedback; evidence on student disclosure rates and verification policies; and intellectual-property decisions bearing on studio work.
+-   *Indicators to monitor:* samples larger than Shen, Lee and He's 133 undergraduates in multi-site designs; published effect sizes for creative confidence, engagement or personalised feedback; arts-specific studies beyond higher education; disclosure rates of AI use checked against verification mechanisms; institutional shifts from blanket prohibition toward acknowledgement requirements.
+-   *Related questions:* [Q095](#q095), [Q024](#q024), [Q028](#q028), [Q230](#q230).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: This revision adds creative-industry reviews, two small studies of art and design students, research on whether students disclose AI use, and a metacognition rationale for process-based assessment, and flags their correlational or small-sample limits. It also trims redundant sentences across all sections to bring the length under the word limit. [(2,227 → 2,474 words · 6 new sources)]{.small}
 
 ### [Q230](#q230 "Link to this question") How can educators design formative assessment with AI that strengthens feedback, self-regulation, and learning rather than task substitution? {#q230}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -2859,9 +3201,17 @@ Sources: [\[SRC-342\]](#src-342) [\[SRC-1854\]](#src-1854) [\[SRC-2149\]](#src-2
 
 **Related questions:** [Q024](#q024), [Q030](#q030), [Q026](#q026), [Q028](#q028), [Q088](#q088)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications isolating whether AI feedback without reflection reduces learning relative to active engagement; longitudinal or multi-course studies that measure self-regulation directly rather than through self-report; tool-level evidence on whether current systems really concentrate on surface features; and institutional assessment policies that reward process over polished artefacts.
+-   *Indicators to monitor:* published replicated studies comparing AI feedback with and without student reflection; a shift from self-report to direct measures of self-regulation in AI assessment studies; larger or multi-course evaluations of AI-assisted formative assessment; revised citations of the Newton and Jones (2025) and Vo (2026) evidence; institutional policies requiring revision logs or process evidence.
+-   *Related questions:* [Q024](#q024), [Q030](#q030), [Q028](#q028), [Q026](#q026).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 631 to about 2384 words in heading-free sections, adding 5 recent peer-reviewed sources while keeping the earlier text and its sources. [(631 → 2,384 words · 5 new sources · 9 sources replaced)]{.small}
 
 ### [Q260](#q260 "Link to this question") How do teachers maintain instructional authority, pedagogical presence, and classroom trust when AI systems are simultaneously delivering competing explanations to students? {#q260}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -2917,9 +3267,17 @@ Sources: [\[SRC-1431\]](#src-1431) [\[SRC-1097\]](#src-1097) [\[SRC-1413\]](#src
 
 **Related questions:** [Q021](#q021), [Q023](#q023), [Q024](#q024), [Q025](#q025), [Q030](#q030)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Kestin and Bastani trials in school settings, studies of school students (not only adults) testing algorithm aversion or appreciation, longitudinal or multi-country evidence on teacher-student trust, and evidence that hallucination has been substantially reduced could all change these conclusions.
+-   *Indicators to monitor:* replications of randomised AI tutor studies beyond Harvard physics students; trials comparing hint-based and answer-giving AI configurations on unassisted exams; follow-up reports on the share of U.S. teens using chatbots for schoolwork; hallucination rates in updated surveys; school-student studies of over-trust versus dismissal of AI explanations; reported disciplinary cases tied to AI detection tools.
+-   *Related questions:* [Q030](#q030), [Q025](#q025), [Q028](#q028), [Q116](#q116).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six connected sections, added recent teacher surveys from Serbia, Croatia, Chile and Greece on AI competence and trust, flagged their self-report limits, and linked related questions on assessment, cognitive offloading and novice teachers. [(2,096 → 2,307 words · 4 new sources)]{.small}
 
 ### [Q274](#q274 "Link to this question") Now that the same generative model can act as a personal tutor, a whole-class assistant, or a teacher's planning copilot, how should schools balance one-on-one AI tutoring with AI support for classrooms and teachers? {#q274}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -2978,6 +3336,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: New in this edition: examines how schools should allocate one generative model across student tutoring, classroom orchestration and teacher support, weighing trial evidence, guardrail risks, equity and teacher preparation. [(0 → 2,123 words · 17 new sources)]{.small}
 
 ### [Q355](#q355 "Link to this question") Why are post-hoc AI text detectors unreliable and biased against multilingual and neurodivergent writers, and why should they never serve as the basis for academic-misconduct findings? {#q355}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -3041,6 +3401,8 @@ Sources: [\[SRC-1515\]](#src-1515) [\[SRC-1516\]](#src-1516) [\[SRC-2697\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* independent replications of the non-native English misclassification finding and direct measurements of false-positive rates for autistic, dyslexic or ADHD writers; longitudinal or multi-country studies of detector robustness under deliberate alteration; and policy decisions restricting detector scores as grounds for misconduct findings.
+-   *Indicators to monitor:* published false-positive rates for neurodivergent writers as distinct groups; replications of non-native misclassification across more languages and detectors; accuracy drops under simple manipulations in new tool evaluations; error-type breakdowns in accuracy testing; institutional or regulatory decisions on whether detector scores can ground misconduct findings
 -   *Related questions:* [Q030](#q030), [Q227](#q227), [Q230](#q230), [Q306](#q306).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added cross-references to the due-process question and Chapter 23, new evidence on AI tools in linguistically responsive teaching, and a contrast with explainability work in other high-stakes fields to sharpen the opacity argument. [(2,101 → 2,303 words · 3 new sources)]{.small}
@@ -3050,6 +3412,8 @@ Sources: [\[SRC-1515\]](#src-1515) [\[SRC-1516\]](#src-1516) [\[SRC-2697\]](#src
 13 questions · 241 citations · 234 unique sources · 64 cross-references
 
 ### [Q031](#q031 "Link to this question") How does constant AI availability change motivation, curiosity, and the desire to learn? {#q031}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 23 citations · 23 sources · 5 cross-references
 
@@ -3099,9 +3463,17 @@ Sources: [\[SRC-679\]](#src-679) [\[SRC-1032\]](#src-1032) [\[SRC-1871\]](#src-1
 
 **Related questions:** [Q032](#q032), [Q118](#q118), [Q033](#q033), [Q034](#q034), [Q035](#q035)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the large randomized trial and the persistence trials, longitudinal studies measuring learning and persistence without the tool, and controlled studies comparing AI as a materials generator with always-available answer engines would change these conclusions.
+-   *Indicators to monitor:* unassisted exam performance relative to AI-access controls; persistence and give-up rates after assistance is withdrawn; self-efficacy and intrinsic motivation measured alongside objective learning rather than self-report; rates of learner-generated questions; reported harm magnitudes broken down by subject and task design.
+-   *Related questions:* [Q120](#q120), [Q261](#q261), [Q037](#q037), [Q118](#q118).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added evidence on why students choose to use AI, including usefulness and cost judgements, plus new studies of AI in project-based and experiential learning and with school-age learners, with clearer limits on correlational findings. [(1,791 → 2,171 words · 6 new sources)]{.small}
 
 ### [Q032](#q032 "Link to this question") What are the effects of AI companionship on students' social development and human relationships? {#q032}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -3167,9 +3539,17 @@ Sources: [\[SRC-551\]](#src-551) [\[SRC-129\]](#src-129) [\[SRC-1877\]](#src-187
 
 **Related questions:** [Q031](#q031), [Q118](#q118), [Q233](#q233), [Q033](#q033), [Q034](#q034)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of longitudinal designs such as the two-year Replika study, multi-country student samples that separate causation from selection, and replications of the Crawford mediator model that include social support and belonging could shift the conclusion that heavy use is linked to withdrawal and dependency.
+-   *Indicators to monitor:* independent replications of the Aalto Replika findings; new longitudinal waves from the Xie and Wang eastern China sample; reconciled prevalence figures across the Common Sense Media and Healthy Minds measures; changes in the loneliness odds ratio for companionship use; a shift in human-substitution effects on achievement.
+-   *Related questions:* [Q118](#q118), [Q356](#q356), [Q120](#q120), [Q121](#q121), [Q033](#q033), [Q261](#q261).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections, added new evidence on scales for measuring students' communication with AI and on academic-outcome studies that overlook social effects, sharpened causal caveats, and added cross-references. [(1,848 → 2,299 words · 3 new sources)]{.small}
 
 ### [Q033](#q033 "Link to this question") How do we cultivate critical thinking in students who grow up trusting AI-generated answers? {#q033}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -3213,9 +3593,17 @@ Sources: [\[SRC-943\]](#src-943) [\[SRC-671\]](#src-671) [\[SRC-698\]](#src-698)
 
 **Related questions:** [Q261](#q261), [Q005](#q005), [Q121](#q121), [Q031](#q031), [Q032](#q032)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the small classroom studies, longitudinal or multi-country designs that could establish the direction of effects between AI use and critical thinking, student-specific trust studies, and controlled evaluations of the reframing designs (Thinking Maps, Nerd Academy) would change these conclusions.
+-   *Indicators to monitor:* repeat surveys of student AI use and self-rated harm to critical thinking (RAND's American Youth Panel); reported direction of the AI-use and academic-outcome correlation; share of students aware of institutional AI policies; outcomes from scaffolded critical-validation assignments.
+-   *Related questions:* [Q082](#q082), [Q030](#q030), [Q261](#q261).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, adding cross-national survey evidence, trust-formation research, classroom studies, teacher-education gaps and the integration-versus-protection debate. All original claims are preserved, sources are attributed, and three cross-references are added. [(685 → 2,119 words · 10 new sources)]{.small}
 
 ### [Q034](#q034 "Link to this question") What new literacies (AI literacy, prompt literacy, epistemic hygiene) become as fundamental as reading and writing? {#q034}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -3263,9 +3651,17 @@ Sources: [\[SRC-1387\]](#src-1387) [\[SRC-206\]](#src-206) [\[SRC-1303\]](#src-1
 
 **Related questions:** [Q037](#q037), [Q031](#q031), [Q032](#q032), [Q033](#q033), [Q035](#q035)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal or multi-country studies showing whether specific AI literacy or prompt literacy curricula improve learners' long-term independence; and policy decisions such as the implementation of EU AI Act Article 4 or the final adoption of the OECD and European Commission framework.
+-   *Indicators to monitor:* uptake of the OECD and European Commission AI Literacy Framework in curricula; EU AI Act Article 4 implementation guidance for schools; US Department of Education AI-education actions; controlled studies of prompt literacy beyond language learners; evidence on whether prompting techniques persist across model generations
+-   *Related questions:* [Q261](#q261), [Q118](#q118), [Q033](#q033), [Q120](#q120), [Q037](#q037).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, added evidence on data bias, delegation criteria, misinformation legislation, cognitive autonomy and early critical thinking, flagged the disputed durability of prompt literacy, and added cross-references. [(748 → 2,175 words · 5 new sources)]{.small}
 
 ### [Q035](#q035 "Link to this question") What is the promise and the peril of AI-driven accessibility for learners with disabilities, neurodivergence, or language barriers, from the learner's own perspective? {#q035}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 5 cross-references
 
@@ -3321,9 +3717,17 @@ Sources: [\[SRC-699\]](#src-699) [\[SRC-690\]](#src-690) [\[SRC-1265\]](#src-126
 
 **Related questions:** [Q118](#q118), [Q121](#q121), [Q233](#q233), [Q031](#q031), [Q032](#q032)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence from controlled, longitudinal studies with learners who have disabilities or neurodivergence, replicating the small, self-reported studies cited; elementary-age research; neurodivergent-inclusive design studies; and bias audits of dysarthric speech captioning would change these conclusions.
+-   *Indicators to monitor:* independent replications of the neurodiversity outcomes reported in the 2025 systematic review; the share of neurodivergent participants in human–AI design studies; captioning accuracy on dysarthric speech in online courses; elementary-stage studies of AI for young learners without the language of instruction; uptake of AI tools in formal individualised plans (see [Q098](#q098))
+-   *Related questions:* [Q098](#q098), [Q033](#q033), [Q120](#q120), [Q261](#q261).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds a theoretical account of why multimodal support may help, the gap in evidence for young language learners, the risk that AI-inferred categories label people, and stronger structural critique of techno-solutionism. [(1,807 → 2,281 words · 4 new sources)]{.small}
 
 ### [Q036](#q036 "Link to this question") What does self-directed, lifelong learning look like when everyone has a personal AI mentor? {#q036}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -3373,9 +3777,17 @@ Sources: [\[SRC-902\]](#src-902) [\[SRC-787\]](#src-787) [\[SRC-330\]](#src-330)
 
 **Related questions:** [Q025](#q025), [Q120](#q120), [Q121](#q121), [Q233](#q233), [Q031](#q031)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the randomised tutoring trial beyond university courses, longitudinal studies of general-purpose assistants used by self-directed adults over years, and studies measuring metacognition and autonomy rather than immediate test scores could change these conclusions.
+-   *Indicators to monitor:* peer-reviewed replications of the Harvard tutor trial in non-course settings; effect sizes from adult and open-distance learners rather than formal courses; findings on whether proactive prompts reduce automation bias or reflection; metacognition and goal-setting outcomes reported alongside test scores
+-   *Related questions:* [Q261](#q261), [Q120](#q120), [Q118](#q118), [Q025](#q025), [Q254](#q254), [Q257](#q257).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to about 2,000 words with OpenAlex evidence on distance learners, AI coaching, ethics, teacher competence, employability and SkillsFuture; flagged the disputed autonomy evidence, added caveats on trial generalisability and cross-references. [(769 → 2,202 words · 9 new sources)]{.small}
 
 ### [Q037](#q037 "Link to this question") How do we protect and develop memory, attention, and deep reading in an AI-saturated environment? {#q037}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -3443,9 +3855,17 @@ Sources: [\[SRC-233\]](#src-233) [\[SRC-337\]](#src-337) [\[SRC-1404\]](#src-140
 
 **Related questions:** [Q034](#q034), [Q356](#q356), [Q031](#q031), [Q032](#q032), [Q033](#q033)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Longitudinal studies tracking memory and critical thinking over months and years rather than single tasks; independent replications of the neuroimaging and MIT findings; causal designs testing whether heavy reliance erodes thinking or weaker thinkers rely more; and studies specifying which role the AI tool plays.
+-   *Indicators to monitor:* retention tests at several time points after AI-assisted versus unassisted learning; replication of neuroimaging connectivity findings during AI-assisted writing; validation of the thirteen-item critical-thinking-in-AI-use scale in independent samples; age-stratified multi-country surveys of dependence and critical thinking; print-versus-screen depth comparisons with compensatory strategies
+-   *Related questions:* [Q353](#q353), [Q261](#q261), [Q033](#q033), [Q034](#q034), [Q120](#q120), [Q379](#q379).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: The answer now also discusses handwriting versus dictation, paper versus screen reading, a structured classroom model for AI use, and an ethical-regulation perspective on protecting learning. [(2,383 → 2,722 words · 2 new sources)]{.small}
 
 ### [Q118](#q118 "Link to this question") How does always-available tutoring change help-seeking behaviour and peer learning? {#q118}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -3511,9 +3931,17 @@ Sources: [\[SRC-292\]](#src-292) [\[SRC-376\]](#src-376) [\[SRC-978\]](#src-978)
 
 **Related questions:** [Q121](#q121), [Q031](#q031), [Q032](#q032), [Q035](#q035), [Q033](#q033)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the single warning experiment, longitudinal and experimental studies of how AI help-seeking changes over time and whether distress drives it, multi-country samples beyond the UAE and Chinese studies, and longer-term evidence on the Brookings and HEPI positions would change these conclusions.
+-   *Indicators to monitor:* hint requests over successive terms in usage logs; hint-request rates after fallibility warnings; replication of the Scientific Reports warning experiment; dependency and procrastination links in help-seeking chains; classroom time shifted from routine practice to collaboration; teacher feedback and group-work engagement.
+-   *Related questions:* [Q120](#q120), [Q031](#q031), [Q261](#q261), [Q121](#q121).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into seven sections, adding recent evidence on stress, procrastination and AI help-seeking, AI-orchestrated peer discussion, longitudinal usage and multilingual equity, with explicit correlational caveats and cross-references. [(905 → 2,117 words · 6 new sources)]{.small}
 
 ### [Q120](#q120 "Link to this question") What does AI assistance do to students' self-assessment accuracy and metacognition? {#q120}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -3575,9 +4003,17 @@ Sources: [\[SRC-2076\]](#src-2076) [\[SRC-2160\]](#src-2160) [\[SRC-429\]](#src-
 
 **Related questions:** [Q036](#q036), [Q121](#q121), [Q261](#q261), [Q031](#q031), [Q032](#q032)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of the randomised trials and the 22 empirical studies identified, longitudinal studies tracking calibration over time, and multi-country studies testing whether vulnerability to agreeable machine feedback varies across learners and contexts would change these conclusions.
+-   *Indicators to monitor:* calibration gaps between perceived and actual performance in studies using structured versus unstructured AI feedback; policy decisions on course-level requirements for confidence ratings before AI feedback; validation of the GenAI-supported self-regulated learning scale; replication of algorithmic self-deception findings; growth in empirical studies on AI and metacognition beyond the 22 identified.
+-   *Related questions:* [Q118](#q118), [Q033](#q033), [Q261](#q261).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds survey research on students' AI self-efficacy, readiness and habitual use, plus AI-based self-efficacy assessment, and stresses that confidence measures must be paired with performance to detect miscalibration. [(1,912 → 2,295 words · 4 new sources)]{.small}
 
 ### [Q121](#q121 "Link to this question") How is AI reshaping collaboration, peer help, and cheating norms within student cultures? {#q121}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -3627,9 +4063,17 @@ Sources: [\[SRC-542\]](#src-542) [\[SRC-2163\]](#src-2163) [\[SRC-395\]](#src-39
 
 **Related questions:** [Q118](#q118), [Q033](#q033), [Q035](#q035), [Q036](#q036), [Q120](#q120)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the self-report school surveys and the Vietnamese direct-versus-peer and list-experiment designs, longitudinal or multi-country studies of group work and peer help, empirical tests of the untested Irwin and Muller framework, and comparative studies of prohibited versus permitted AI policies would change these conclusions.
+-   *Indicators to monitor:* shifts in self-reported cheating methods behind stable rates; the gap between self-reported and peer-attributed AI cheating; list-experiment estimates versus direct reports; instructor and student expectations of harm; share of students avoiding AI for fear of being judged a cheat; changes in group-work and peer-help patterns
+-   *Related questions:* [Q120](#q120), [Q118](#q118), [Q261](#q261).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections and added recent work on passive versus collaborative AI use, AI-supported peer feedback, AI as a structured course partner, and assessment redesign, with clearer limits on each study. [(1,961 → 2,438 words · 4 new sources)]{.small}
 
 ### [Q233](#q233 "Link to this question") What are the specific opportunities and risks of AI-powered personalisation for gifted and high-ability learners? {#q233}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -3685,9 +4129,17 @@ Sources: [\[SRC-2169\]](#src-2169) [\[SRC-2170\]](#src-2170) [\[SRC-1008\]](#src
 
 **Related questions:** [Q032](#q032), [Q035](#q035), [Q036](#q036), [Q031](#q031), [Q033](#q033)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent, replicated evaluations of AI-driven acceleration in identified gifted populations; sample-reported studies of the AI-Enhanced Self-Directed Learning framework beyond developer-led work; comparative equity studies of AI versus traditional identification; and field tests of Gyarmathy's profiling framework would change these conclusions.
+-   *Indicators to monitor:* published effect sizes from replications of adaptive acceleration studies; sample sizes and effects reported for the AI-Enhanced Self-Directed Learning framework; content-creation costs and critical-mass adoption data for adaptive platforms; equity outcomes of AI identification compared with standardised tests and teacher nomination
+-   *Related questions:* [Q035](#q035), [Q261](#q261), [Q120](#q120), [Q024](#q024), [Q118](#q118).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: This revision adds recent work on content limits in adaptive platforms, a purpose-built gifted tutoring framework, teachable-agent designs, inclusive-education mapping and low-income access, while keeping all earlier claims, cautions and cross-references. [(2,056 → 2,489 words · 5 new sources)]{.small}
 
 ### [Q261](#q261 "Link to this question") What evidence, if any, links a student's AI usage patterns in early adolescence to their academic independence, metacognition, and critical thinking in later years? {#q261}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -3753,9 +4205,17 @@ Sources: [\[SRC-1431\]](#src-1431) [\[SRC-1441\]](#src-1441) [\[SRC-1442\]](#src
 
 **Related questions:** [Q033](#q033), [Q120](#q120), [Q031](#q031), [Q032](#q032), [Q034](#q034)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Longitudinal cohorts that follow students from early adolescence into later schooling, along with independent replications of the experimental and neuroscientific findings, would change these conclusions, as would multi-country studies and policy decisions on guardrailed AI tutoring.
+-   *Indicators to monitor:* longitudinal follow-up of the Wang et al. sample into later grades; peer-reviewed publication or replication of the Kosmyna EEG preprint; replications of Bastani's guardrailed-tutor trial beyond Turkey; surveys of AI use among ten- to thirteen-year-olds; policy adoption of guardrailed AI tutors in schools
+-   *Related questions:* [Q332](#q332), [Q183](#q183), [Q237](#q237), [Q121](#q121).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Added fresh evidence on how younger adolescents use and think about AI, including a new validated scale for problematic AI use and a mental-health review on dependency. [(2,043 → 2,325 words · 3 new sources)]{.small}
 
 ### [Q356](#q356 "Link to this question") How can teachers reclaim professional agency in the AI era by shifting effort from administrative grading toward backward design and mentorship? {#q356}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 4 cross-references
 
@@ -3843,6 +4303,8 @@ Disputed aspects
 
 ### [Q038](#q038 "Link to this question") Is the industrial-era school model (grades, classrooms, standardized curricula) still viable, and what replaces it? {#q038}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 19 citations · 19 sources · 5 cross-references
 
 answer confidence medium · 0.72 · verbatim evidence for 85% of cited sources [(how this is computed)](#corrections)
@@ -3887,9 +4349,17 @@ Sources: [\[SRC-1230\]](#src-1230) [\[SRC-613\]](#src-613) [\[SRC-1289\]](#src-1
 
 **Related questions:** [Q039](#q039), [Q042](#q042), [Q040](#q040), [Q041](#q041), [Q043](#q043)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Atchia single-case STEM competency study beyond self-selected club members; controlled comparative evaluations of competency-based education outcomes; peer-reviewed K-12 adoption censuses; empirical evaluations of AI-based smart curricula beyond conceptual design; and policy decisions on standardized testing or age-graded structures.
+-   *Indicators to monitor:* peer-reviewed K-12 competency-based adoption data rather than higher-education tallies; comparative outcome studies of CBE versus age-graded instruction; independent evaluations of adaptive or AI-based personalization claims; employer surveys on graduate critical thinking and digital literacy; reforms that alter grade-level or bell-schedule structures.
+-   *Related questions:* [Q040](#q040), [Q043](#q043), [Q039](#q039), [Q126](#q126).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections integrating peer-reviewed work on competency frameworks, AI-driven personalization, non-formal decentralized education and higher-education disruption; flagged non-research sources and vendor statistics; added cross-references to [Q039](#q039), [Q040](#q040), [Q043](#q043) and [Q126](#q126). [(725 → 2,211 words · 8 new sources)]{.small}
 
 ### [Q039](#q039 "Link to this question") How should curricula be redesigned when factual content is instantly accessible and rapidly obsolete? {#q039}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -3957,9 +4427,17 @@ Sources: [\[SRC-1183\]](#src-1183) [\[SRC-370\]](#src-370) [\[SRC-534\]](#src-53
 
 **Related questions:** [Q038](#q038), [Q040](#q040), [Q041](#q041), [Q042](#q042), [Q043](#q043)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new large-scale comparative studies of content-rich versus conditional- and epistemic-weighted curricula with long-term outcomes; independent replications of the heart-failure chatbot audit in other domains; longitudinal or multi-country studies of whether generative AI strengthens or erodes critical thinking; and outcome evaluations of the UK 2025 curriculum reforms.
+-   *Indicators to monitor:* uptake of the UK 2025 reforms (media and financial literacy, broader computing, a data science and AI qualification); student reliance on AI outputs as trusted sources; assessment shifting from rote recall toward conditional and epistemic tasks; hallucination audits in clinical domains beyond heart failure
+-   *Related questions:* [Q040](#q040), [Q038](#q038), [Q126](#q126).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six continuous unheaded sections, added evidence from Zhao, Qin, Zhang and Liu, Babacan, Almusharraf, Sharma, Thind and Lopez-Gazpio, qualified the vendor statistic, flagged disputes, and added cross-references. [(761 → 2,096 words · 8 new sources)]{.small}
 
 ### [Q040](#q040 "Link to this question") What is the future of universities, credentials, and degrees when skills can be learned and demonstrated outside institutions? {#q040}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -4011,9 +4489,17 @@ Sources: [\[SRC-1279\]](#src-1279) [\[SRC-933\]](#src-933) [\[SRC-998\]](#src-99
 
 **Related questions:** [Q126](#q126), [Q279](#q279), [Q038](#q038), [Q039](#q039), [Q041](#q041)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent longitudinal studies tracking whether employers actually hire non-degree candidates at scale; multi-country evaluations of microcredential employment outcomes beyond the single Nigerian sample; evidence on how state removals of degree requirements affect hiring; trials of Lim's verified-judgment certification.
+-   *Indicators to monitor:* repeat hiring audits like the Burning Glass Institute and Harvard Business School analysis; share of hires affected by degree-requirement removal, compared with the 85 percent versus 0.14 percent gap; Credential Engine registry counts; enrolment growth in short-term credentials versus associate and bachelor's programmes; adoption of verified-judgment assessment by business schools.
+-   *Related questions:* [Q039](#q039), [Q127](#q127), [Q262](#q262), [Q396](#q396), [Q056](#q056), [Q312](#q312), [Q042](#q042).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds cross-references on recognising informal learning and on handling suspected AI misuse, plus new evidence on degree apprenticeships, working adults' interest in AI-based programmes and transversal skills, and names each vendor statistic's source. [(2,042 → 2,353 words · 3 new sources)]{.small}
 
 ### [Q041](#q041 "Link to this question") How can public education systems keep pace with private AI development without surrendering governance to tech companies? {#q041}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -4061,9 +4547,17 @@ Sources: [\[SRC-025\]](#src-025) [\[SRC-486\]](#src-486) [\[SRC-1132\]](#src-113
 
 **Related questions:** [Q126](#q126), [Q279](#q279), [Q043](#q043), [Q124](#q124), [Q235](#q235)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications and peer-reviewed studies of vendor data disclosure, multi-state comparisons of AI-in-education legislation beyond the 2025 session, and evaluations of supervised experimentation or public infrastructure such as the Digital Promise program could change these conclusions.
+-   *Indicators to monitor:* state enactments beyond the four states named; CoSN district policy gap (43 percent without formal guidance); federal funding conditions tied to "burdensome AI regulations"; signatories to the White House pledge; edtech vendor data-disclosure rates; shadow AI incidents; PowerSchool-related breach disclosures; progress of the \$26 million K-12 AI Infrastructure Program
+-   *Related questions:* [Q235](#q235), [Q124](#q124), [Q122](#q122), [Q234](#q234), [Q043](#q043).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 953 to about 2130 words in heading-free sections, adding 4 recent peer-reviewed sources while keeping the earlier text and its sources. [(953 → 2,130 words · 4 new sources)]{.small}
 
 ### [Q042](#q042 "Link to this question") Who has legitimate authority to govern AI in education — states, markets, professions, or communities — and on what principles? {#q042}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -4123,9 +4617,17 @@ Sources: [\[SRC-802\]](#src-802) [\[SRC-750\]](#src-750) [\[SRC-1351\]](#src-135
 
 **Related questions:** [Q038](#q038), [Q043](#q043), [Q039](#q039), [Q040](#q040), [Q041](#q041)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence such as empirical tests of whether vendor terms of use are ever enforced, larger multi-country studies of professional regulators beyond the 12 pharmacy interviews, federal legislation from Congress, or enactment and enforcement results from Colorado's law and Illinois's proposed advisory board would shift these conclusions.
+-   *Indicators to monitor:* statewide K–12 AI guidance counts beyond 34 states; congressional passage of comprehensive AI legislation; enforcement actions under Colorado's high-risk AI law; enactment of Illinois's proposed education technology advisory board; any monetary penalty or injunction enforcing model creators' terms of use; measured effects of vendor pledges beyond stated intent
+-   *Related questions:* [Q279](#q279), [Q234](#q234), [Q235](#q235).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Expanded with evidence from health professions education on consensus principles, AI assessment performance, institutional support and shared global governance, and added caveats about advisory sources and a cross-reference on university licences. [(1,908 → 2,320 words · 4 new sources)]{.small}
 
 ### [Q043](#q043 "Link to this question") How do developing nations avoid a new "AI colonialism" in education while leapfrogging infrastructure gaps? {#q043}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -4193,9 +4695,17 @@ Sources: [\[SRC-505\]](#src-505) [\[SRC-658\]](#src-658) [\[SRC-336\]](#src-336)
 
 **Related questions:** [Q041](#q041), [Q042](#q042), [Q122](#q122), [Q038](#q038), [Q039](#q039)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal studies of AI tutoring and adaptive platforms in Global South classrooms, multi-country comparisons, Latin American evidence, and policy decisions on data sovereignty or regional bargaining would change these conclusions.
+-   *Indicators to monitor:* outcome data from M-Shule-type deployments; Latin American studies entering the evidence base; geographic breakdown in the Pacheco-Olea and Villacís-Macías bibliometric analysis; reported lifetime costs and maintenance failures of AI deployments; announced regional or continental procurement pooling
+-   *Related questions:* [Q124](#q124), [Q122](#q122), [Q234](#q234), [Q126](#q126), [Q041](#q041), [Q042](#q042), [Q235](#q235), [Q376](#q376).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds evidence on biased training data and a classroom quasi-experiment, and notes that the sources include African cases but no Latin American evidence. Removes the dental-education scoping review, the AI-assessment validity study and the justice-oriented governance framework to meet the source cap and word limit. The assurance implication and the [Q234](#q234) and [Q235](#q235) cross-references are retained. [(2,420 → 2,646 words · 2 new sources)]{.small}
 
 ### [Q122](#q122 "Link to this question") What is the total cost of AI to a school system, including licences, infrastructure, training, and staff time? {#q122}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -4261,9 +4771,17 @@ Sources: [\[SRC-982\]](#src-982) [\[SRC-983\]](#src-983) [\[SRC-1050\]](#src-105
 
 **Related questions:** [Q279](#q279), [Q043](#q043), [Q038](#q038), [Q039](#q039), [Q040](#q040)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent, audited multi-district costing datasets that test whether licences really make up only 40–50 per cent of total cost; controlled comparisons of professional development against tool outcomes; longitudinal or multi-country studies of school-level TCO; vendor price series showing whether the roughly 12 per cent annual increases persist.
+-   *Indicators to monitor:* annual price-increase data for AI edtech platforms; audited district TCO studies reporting licence share against total cost; successive RAND survey waves on AI use and training by school poverty level; vendor tier-gating, acquisition or failure events; OECD evidence on data-centre energy costs passing into educational software fees.
+-   *Related questions:* [Q266](#q266), [Q124](#q124), [Q043](#q043), [Q235](#q235).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 888 to about 2097 words in heading-free sections, adding 5 recent peer-reviewed sources while keeping the earlier text and its sources. [(888 → 2,097 words · 5 new sources)]{.small}
 
 ### [Q124](#q124 "Link to this question") What happens to a school when its AI vendor raises prices, is acquired, or ceases operation? {#q124}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -4323,9 +4841,17 @@ Sources: [\[SRC-525\]](#src-525) [\[SRC-1131\]](#src-1131) [\[SRC-413\]](#src-41
 
 **Related questions:** [Q234](#q234), [Q041](#q041), [Q126](#q126), [Q235](#q235), [Q279](#q279)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes independent replications of the AllHere-style collapse and price-rise patterns, peer-reviewed multi-country studies of vendor failure, and policy decisions on data handling in insolvency or price caps that the answer discusses.
+-   *Indicators to monitor:* procurement reports of annual price rises against the roughly 12 per cent average; OECD-style forecasts linking data-centre and energy costs to subscription fees; private-equity acquisitions of school AI providers; wrapper-company layoffs and closures; contract clauses on student data during insolvency.
+-   *Related questions:* [Q122](#q122), [Q234](#q234), [Q235](#q235), [Q073](#q073), [Q225](#q225), [Q362](#q362).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added 'see also' links to four related questions, new evidence on how educators cope with sudden disruption and why school rules lag behind AI, and a further study of school leaders' AI adoption. [(2,058 → 2,340 words · 3 new sources)]{.small}
 
 ### [Q126](#q126 "Link to this question") What organisational conditions distinguish institutions that adopt AI successfully from those that do not? {#q126}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -4377,9 +4903,17 @@ Sources: [\[SRC-982\]](#src-982) [\[SRC-1364\]](#src-1364) [\[SRC-1050\]](#src-1
 
 **Related questions:** [Q041](#q041), [Q040](#q040), [Q124](#q124), [Q235](#q235), [Q279](#q279)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new controlled comparisons of redesigned and unredesigned school implementations, longitudinal studies testing whether strategic alignment and leadership modelling cause durable adoption, and follow-up cross-jurisdiction data on whether specified goals predict success would change these conclusions.
+-   *Indicators to monitor:* shares of education strategies naming specific initiatives and timebound goals; controlled studies of workflow redesign in schools; longitudinal records of abandoned versus sustained licences; trust and perceived-value measures in staff surveys; updates to district readiness-team and acceptable-use policies.
+-   *Related questions:* [Q235](#q235), [Q234](#q234), [Q122](#q122).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded with recent reviews and surveys on school-leadership governance, low-income and developing-country contexts, and staff perceptions; softened causal claims; flagged unverified cost thresholds; added cross-references and noted disagreement about transferability. [(879 → 2,084 words · 6 new sources)]{.small}
 
 ### [Q234](#q234 "Link to this question") What data-protection and contractual clauses should every school-AI vendor agreement contain to safeguard student data and institutional interests? {#q234}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -4433,9 +4967,17 @@ Sources: [\[SRC-1452\]](#src-1452) [\[SRC-1455\]](#src-1455) [\[SRC-1423\]](#src
 
 **Related questions:** [Q124](#q124), [Q016](#q016), [Q038](#q038), [Q039](#q039), [Q040](#q040)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the small exploratory predictive study; regulator findings or enforcement orders on model training and derived-artefact deletion; enforcement under the amended COPPA rule after its compliance date; and new state statutes or rulings on FERPA's direct-control condition would each change these conclusions.
+-   *Indicators to monitor:* amended COPPA rule enforcement after the April 2026 compliance date; FTC orders requiring deletion of models or algorithms; state student-privacy statutes addressing model training or prompt logging; revisions to Privacy Technical Assistance Center guidance; replications of small predictive-analytics studies on larger student samples
+-   *Related questions:* [Q122](#q122), [Q124](#q124), [Q235](#q235).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Reorganised into six sections, added scholarship on machine-learning early-intervention uses, professional shaping of AI governance and learner capacities, and flagged where breach reporting and registry evidence remain thin. [(2,496 → 2,784 words · 3 new sources)]{.small}
 
 ### [Q235](#q235 "Link to this question") What governance structures give teachers, students, and parents meaningful input into a school's AI adoption decisions? {#q235}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -4507,9 +5049,17 @@ Sources: [\[SRC-1458\]](#src-1458) [\[SRC-1459\]](#src-1459) [\[SRC-1286\]](#src
 
 **Related questions:** [Q041](#q041), [Q124](#q124), [Q126](#q126), [Q279](#q279), [Q038](#q038)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent comparative studies testing whether standing bodies with real decision rights outperform static approval processes; longitudinal or multi-country studies of student and teacher input; replications of the Gallup and Walton policy-practice association beyond causation; and district or state policy decisions that set AI adoption authority.
+-   *Indicators to monitor:* share of students and teachers reporting input into tool selection; use of AI with versus without a school policy; publication of tool-evaluation rubrics and minutes; scheduled annual reassessment of tools; district training coverage across high- and low-poverty districts; student reports of feedback on how their input was used.
+-   *Related questions:* [Q265](#q265), [Q335](#q335), [Q041](#q041), [Q124](#q124).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: This revision adds evidence on gaps in teachers' and young children's AI literacy, AI's accessibility role for disabled students, students' varied views of AI, and the augmentation model, while reorganising the argument around participation frameworks. It also trims the text to meet the word limit. [(2,021 → 2,320 words · 5 new sources)]{.small}
 
 ### [Q279](#q279 "Link to this question") How are leading universities building institution-wide AI strategies — including campus-wide generative-AI licences — that balance innovation, governance, and academic freedom? {#q279}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 7 cross-references
 
@@ -4593,6 +5143,8 @@ Disputed aspects
 
 ### [Q390](#q390 "Link to this question") What happens to the non-instructional roles of schools, such as meals, safeguarding, childcare and belonging, when instruction becomes cheaper and more automated? {#q390}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 3 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -4659,6 +5211,8 @@ Disputed aspects
 
 ### [Q044](#q044 "Link to this question") Which capabilities do labour-market forecasts expect to reward, how reliable have such forecasts been, and how should schools teach for an unpredictable future? {#q044}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 19 citations · 19 sources · 5 cross-references
 
 answer confidence medium · 0.73 · verbatim evidence for 77% of cited sources [(how this is computed)](#corrections)
@@ -4701,9 +5255,17 @@ Sources: [\[SRC-718\]](#src-718) [\[SRC-032\]](#src-032) [\[SRC-462\]](#src-462)
 
 **Related questions:** [Q046](#q046), [Q127](#q127), [Q129](#q129), [Q131](#q131), [Q262](#q262)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the MIT FutureTech task-success trend, longitudinal and multi-country studies of wages and employment, tests of the Grilli and Pedota propositions, and public policy choices on steering adoption would change these conclusions.
+-   *Indicators to monitor:* text-based task success rates against the projected 80 to 95 percent by 2029; occupational projections for bank tellers, cashiers and nurse practitioners; augmentation versus automation share in AI usage; wage premia for digital and human skills
+-   *Related questions:* [Q127](#q127), [Q128](#q128), [Q130](#q130), [Q050](#q050).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured into six sections, attributed every statistic to a named source, flagged vendor and blog data, added peer-reviewed evidence on creativity, entrepreneurial judgement, digital-skill wage correlations and policy, and cross-referenced [Q127](#q127), [Q128](#q128), [Q130](#q130) and [Q050](#q050). [(1,096 → 2,194 words · 5 new sources)]{.small}
 
 ### [Q045](#q045 "Link to this question") How should education respond to the possible decoupling of learning from employment (if AI displaces large categories of work)? {#q045}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -4779,9 +5341,17 @@ Sources: [\[SRC-1292\]](#src-1292) [\[SRC-283\]](#src-283) [\[SRC-109\]](#src-10
 
 **Related questions:** [Q047](#q047), [Q128](#q128), [Q044](#q044), [Q046](#q046), [Q048](#q048)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new longitudinal or multi-country evidence on whether generative AI widens the wage and income inequality patterns found before it; independent replications of the firm-typology findings; observed (not projected) employment outcomes; and policy shifts toward skills-based hiring or changes to safety nets would alter the conclusions.
+-   *Indicators to monitor:* entry-level hiring rates in junior professional roles; observed job displacement compared with WEF 2030 projections; regional wage-income decoupling across EU27 and UK NUTS2 regions; firm-level training investment among high-automation firms; employer shifts from credential-based to skills-based hiring; longitudinal data on automation resistance of critical-thinking-intensive jobs
+-   *Related questions:* [Q128](#q128), [Q127](#q127), [Q048](#q048), [Q102](#q102), [Q130](#q130).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded the essay with attributed sourcing and new evidence on firm-level automation, regional wage inequality, work and wellbeing, alternative organizing, and AI creativity, while flagging disputed claims and adding cross-references to [Q048](#q048), [Q102](#q102), [Q127](#q127), [Q128](#q128) and [Q130](#q130). [(809 → 2,169 words · 8 new sources)]{.small}
 
 ### [Q046](#q046 "Link to this question") What is the role of education in a society where economic productivity no longer requires most human labor — education for meaning rather than for jobs? {#q046}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 24 citations · 24 sources · 5 cross-references
 
@@ -4829,9 +5399,17 @@ Sources: [\[SRC-1236\]](#src-1236) [\[SRC-791\]](#src-791) [\[SRC-100\]](#src-10
 
 **Related questions:** [Q044](#q044), [Q127](#q127), [Q262](#q262), [Q005](#q005), [Q045](#q045)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes independent replications of the robot-employment and BRICS findings beyond their periods and regions, longitudinal multi-country studies of AI diffusion and employment, controlled evidence on whether liberal education produces flourishing, and policy decisions on reskilling or income support.
+-   *Indicators to monitor:* revisions to the up-to-300-million job-exposure estimate attributed to oxford economics; productivity growth from ai diffusion compared with the internet boom; employment trends in the 30 chinese provinces after robot adoption; governance-conditioned employment outcomes in brics economies; uptake of reskilling versus liberal-education programmes in policy.
+-   *Related questions:* [Q128](#q128), [Q262](#q262), [Q049](#q049), [Q003](#q003), [Q104](#q104), [Q050](#q050).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds recent arguments that AI's educational value depends on agreed goals and that generative AI may erode thinking skills. It also flags the weaker sources, adds a cross-reference and tightens the structure. [(1,828 → 2,199 words · 3 new sources)]{.small}
 
 ### [Q047](#q047 "Link to this question") How do we manage the transition for current workers whose skills are being obsoleted faster than retraining systems can respond? {#q047}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -4885,9 +5463,17 @@ Sources: [\[SRC-372\]](#src-372) [\[SRC-1078\]](#src-1078) [\[SRC-1193\]](#src-1
 
 **Related questions:** [Q130](#q130), [Q045](#q045), [Q050](#q050), [Q128](#q128), [Q262](#q262)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent evaluations of retraining outcomes, longitudinal studies tracking displaced workers into AI-exposed versus stable occupations, multi-country studies, and policy decisions on TAA-style income support or public workforce funding would change these conclusions.
+-   *Indicators to monitor:* revisions to the 19.2 million US displacement-risk and two-fifths skill-obsolescence forecasts; changes in federal workforce spending relative to GDP; the share of firms reskilling for AI-affected roles (7 percent in the Brookings survey); independent evaluations of AT&T's Future Ready outcomes; completion rates among low-savings trainees
+-   *Related questions:* [Q130](#q130), [Q262](#q262), [Q128](#q128).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections and flagged second-hand industry figures more clearly. Added recent work on transversal and critical-thinking skills, universities eroding such skills, AI-plus-mentoring, and student entrepreneurship, each with its limits. [(1,994 → 2,319 words · 4 new sources)]{.small}
 
 ### [Q048](#q048 "Link to this question") How does AI in education affect democracy — the formation of citizens capable of judgment, deliberation, and resistance to manipulation? {#q048}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -4939,9 +5525,17 @@ Sources: [\[SRC-1972\]](#src-1972) [\[SRC-1973\]](#src-1973) [\[SRC-1974\]](#src
 
 **Related questions:** [Q044](#q044), [Q045](#q045), [Q046](#q046), [Q047](#q047), [Q050](#q050)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change this answer's conclusions includes independent replications of the cognitive offloading and metacognitive laziness findings in classrooms, longitudinal or multi-country studies of whether educational AI affects deliberative skills, direct tests of the filter-bubble analogy for adaptive tutoring, and policy decisions on AI use in schools.
+-   *Indicators to monitor:* independent replications of the CHI study's self-report findings in student populations; classroom studies comparing AI tutor effects on recall versus analysis, synthesis and evaluation; measures of metacognitive laziness among vocational learners; direct outcome data linking adaptive tutoring to students' civic outlooks; policy decisions on AI use in schools.
+-   *Related questions:* [Q049](#q049), [Q214](#q214), [Q131](#q131), [Q050](#q050).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections and added a randomised trial of ethics education on students' AI judgment, evidence that chatbots repeat statistical reasoning errors, and a conceptual model for teaching judgment-based disciplines with AI. [(1,886 → 2,252 words · 3 new sources)]{.small}
 
 ### [Q050](#q050 "Link to this question") Which current decisions about AI in education do researchers and policymakers identify as most consequential, and on what grounds? {#q050}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -4987,9 +5581,17 @@ Sources: [\[SRC-943\]](#src-943) [\[SRC-641\]](#src-641) [\[SRC-851\]](#src-851)
 
 **Related questions:** [Q047](#q047), [Q262](#q262), [Q044](#q044), [Q045](#q045), [Q046](#q046)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* longitudinal and causal studies testing whether heavy AI dependence persists or reverses, independent replications of the correlational dependence findings, multi-country studies of how pedagogical scaffolding is distributed, school-setting replications of the moral-legitimacy experiment, and evidence on whether advisory state guidance becomes binding policy would change these conclusions.
+-   *Indicators to monitor:* rand american youth panel shares of ai homework use and agreement that ai harms critical thinking; edtech hub ai observatory mapping of scaffolding divides; recall versus higher-order gains in tutoring evidence; us states moving from advisory to binding ai guidance
+-   *Related questions:* [Q051](#q051), [Q105](#q105), [Q131](#q131), [Q086](#q086).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded into six sections with explicit source attribution, and added governance scholarship (Emery-Xu et al., Bagonza and Ndungu, Osadchyi et al., Bashir and Lapshun) and status-legitimacy evidence (Schenk et al.). Clarified evidence strength and added cross-references to related questions. [(811 → 2,223 words · 5 new sources)]{.small}
 
 ### [Q127](#q127 "Link to this question") Which educational credentials are losing labour-market signalling value because of AI, and which are gaining it? {#q127}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -5061,9 +5663,17 @@ Sources: [\[SRC-2489\]](#src-2489) [\[SRC-1314\]](#src-1314) [\[SRC-420\]](#src-
 
 **Related questions:** [Q044](#q044), [Q262](#q262), [Q046](#q046), [Q128](#q128), [Q129](#q129)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent causal studies separating AI exposure from interest-rate and hiring-cycle effects, audited hiring outcomes in place of employer self-reports, wage-return evidence for micro-credentials, and multi-country or longitudinal labour-market data beyond a single national market would change these conclusions.
+-   *Indicators to monitor:* employment of 22-to-25-year-olds in AI-exposed occupations; share of 'A' grades in writing and coding courses; employer recognition rates for AI credentials; wage premiums for job-relevant credentials; major and career-plan shifts in student polling; universities adopting evidence-based curriculum alignment methods
+-   *Related questions:* [Q128](#q128), [Q262](#q262), [Q044](#q044), [Q040](#q040), [Q396](#q396).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added recent work on AI-driven curriculum-to-labour-market alignment, human competences beyond AI's reach, AI-related inequality and critical-thinking pedagogy. Also added cross-references to related questions [Q040](#q040), [Q262](#q262) and [Q396](#q396). Converted the bulleted list of AI credentials into running prose to remove list formatting. [(2,080 → 2,342 words · 4 new sources)]{.small}
 
 ### [Q128](#q128 "Link to this question") How is AI changing entry-level work, and what does that mean for the school-to-work transition? {#q128}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 10 citations · 10 sources · 5 cross-references
 
@@ -5109,9 +5719,17 @@ Sources: [\[SRC-763\]](#src-763) [\[SRC-393\]](#src-393) [\[SRC-1129\]](#src-112
 
 **Related questions:** [Q045](#q045), [Q047](#q047), [Q127](#q127), [Q130](#q130), [Q044](#q044)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that would change these conclusions includes peer-reviewed replications of the Census working paper, longitudinal tracking of cohorts entering after 2022, multi-country studies beyond the single Egyptian context, and evidence separating AI adoption from macroeconomic tightening and the post-pandemic technology hiring correction.
+-   *Indicators to monitor:* entry-level posting volumes compared with realised hiring; age-specific employment in AI-exposed occupations; rising underemployment among young graduates; mid-career judgement outcomes for post-2022 cohorts; peer-review status of the Census working paper; uptake of performance-based hiring over degree signals; outcome data, not intentions, from AI-enabled work-based learning
+-   *Related questions:* [Q262](#q262), [Q045](#q045), [Q047](#q047).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections, adding source caveats (working paper, journalism, vendor perspectives), three new studies on work-based learning, faculty AI literacy and AI-integration typology, explicit disagreements, and cross-references. [(923 → 2,031 words · 3 new sources)]{.small}
 
 ### [Q129](#q129 "Link to this question") What is happening to the economics of private tutoring, test preparation, and supplementary education? {#q129}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -5175,9 +5793,17 @@ Sources: [\[SRC-822\]](#src-822) [\[SRC-1186\]](#src-1186) [\[SRC-923\]](#src-92
 
 **Related questions:** [Q044](#q044), [Q127](#q127), [Q130](#q130), [Q131](#q131), [Q045](#q045)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent, peer-reviewed replications of the engagement and cost findings, longitudinal studies of re-engagement beyond three weeks, transparent disclosure of vendor forecast methods, and multi-country evaluations such as the J-PAL programme would alter these conclusions.
+-   *Indicators to monitor:* vendor forecasts from IMARC Group, Technavio and MarketIntelo diverging from one another or disclosing methods; NBER and Khanmigo data on median use and practice-day engagement; Stanford-style engagement drop after three weeks; inference cost reports and subsidy or bundling terms; growth of hybrid human-AI tutoring offers; student-facing chatbot churn.
+-   *Related questions:* [Q131](#q131), [Q050](#q050), [Q127](#q127).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds research on student disengagement and recovery in tutoring systems, an argument that AI separates test performance from genuine learning, and an ethics review, and it labels vendor forecasts more clearly. [(1,925 → 2,363 words · 3 new sources)]{.small}
 
 ### [Q130](#q130 "Link to this question") How is AI affecting adult retraining and mid-career education systems? {#q130}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 24 citations · 24 sources · 5 cross-references
 
@@ -5245,9 +5871,17 @@ Sources: [\[SRC-1405\]](#src-1405) [\[SRC-949\]](#src-949) [\[SRC-377\]](#src-37
 
 **Related questions:** [Q047](#q047), [Q128](#q128), [Q129](#q129), [Q044](#q044), [Q045](#q045)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent evaluations that measure labour-market outcomes rather than self-reports; age-disaggregated outcome studies of AI-supported retraining; longitudinal or multi-country studies of whether reskilled workers keep good jobs; and policy decisions on funding active labour-market programmes would change these conclusions.
+-   *Indicators to monitor:* published evaluations separating training effects from self-selection of motivated participants; age-disaggregated take-up and completion data for older workers; changes in US active labour-market policy spending as a share of GDP; consolidation of the fragmented AI-and-employee-development literature; empirical tests of whether AI support tools raise retention among displaced mid-career learners
+-   *Related questions:* [Q128](#q128), [Q388](#q388), [Q363](#q363), [Q262](#q262), [Q127](#q127).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds a section on older learners and cognitive ageing, new evidence on andragogy, AI literacy training and assessment without cognitive engagement, and cross-references to related questions on older learners. Trimmed redundant detail across sections to meet the word limit. [(2,372 → 2,554 words · 4 new sources)]{.small}
 
 ### [Q131](#q131 "Link to this question") Who profits from AI in education, and what business models are emerging around students? {#q131}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -5315,9 +5949,17 @@ Sources: [\[SRC-753\]](#src-753) [\[SRC-924\]](#src-924) [\[SRC-969\]](#src-969)
 
 **Related questions:** [Q044](#q044), [Q127](#q127), [Q129](#q129), [Q262](#q262), [Q045](#q045)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent, peer-reviewed economic studies measuring willingness to pay and revenue distribution across providers, longitudinal or multi-country replications of the small Ghanaian and Moroccan student studies, and policy decisions on student data and credential recognition could change these conclusions.
+-   *Indicators to monitor:* district contract conversions from teacher-led adoption; disclosed revenue or valuation data for core-systems vendors; reconciled market-size forecasts with consistent definitions of 'AI in education'; subscription retention versus revenue declines at answer-selling platforms; willingness-to-pay measures among students.
+-   *Related questions:* [Q127](#q127), [Q262](#q262), [Q129](#q129), [Q050](#q050).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections that treat market forecasts as contested commercial estimates and attribute vendor statistics explicitly. Adds peer-reviewed evidence on student and educator perceptions, data-driven micro-targeting and uneven global adoption, plus cross-references. Converted the bulleted list in the final section into running prose to comply with the no-lists rule. [(865 → 2,061 words · 7 new sources)]{.small}
 
 ### [Q262](#q262 "Link to this question") What micro-credentials, digital badges, and AI-verified competency records are emerging as alternatives or supplements to traditional degrees, and what is their current labour-market traction? {#q262}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -5371,6 +6013,12 @@ Sources: [\[SRC-1469\]](#src-1469) [\[SRC-1470\]](#src-1470) [\[SRC-1471\]](#src
 
 **Related questions:** [Q127](#q127), [Q044](#q044), [Q046](#q046), [Q047](#q047), [Q050](#q050)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent longitudinal studies tracking whether micro-credentials improve graduates' employment or earnings, employer surveys on how they value such credentials, and independent validation audits of AI-verified competency records would change these conclusions, as would multi-country evaluations and enforcement decisions under the EU AI Act or New York City's Local Law 144.
+-   *Indicators to monitor:* employer adoption of micro-credentials in hiring criteria; the share of job postings requesting degrees for middle-skill roles; uptake of Open Badges 3.0 and European Digital Credentials for Learning; national integration of micro-credentials into qualification frameworks; published validation and bias disclosures from AI-assessed credential platforms
+-   *Related questions:* [Q127](#q127), [Q131](#q131), [Q130](#q130), [Q040](#q040), [Q396](#q396).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds recent case studies of AI-focused micro-credentials, curriculum audits and a nursing AI-competence framework, reorganises the answer into six sections, and adds 'see also' cross-references to related questions [Q040](#q040), [Q127](#q127) and [Q396](#q396). [(2,390 → 2,713 words · 3 new sources)]{.small}
 
 ## Chapter 7: The Evidence Base — What Research Actually Shows {#chapter-07}
@@ -5378,6 +6026,8 @@ Sources: [\[SRC-1469\]](#src-1469) [\[SRC-1470\]](#src-1470) [\[SRC-1471\]](#src
 14 questions · 272 citations · 259 unique sources · 69 cross-references
 
 ### [Q051](#q051 "Link to this question") What does current peer-reviewed evidence show about the effects of AI tutoring systems on learning outcomes, and how strong is that evidence? {#q051}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 23 citations · 23 sources · 5 cross-references
 
@@ -5447,9 +6097,17 @@ Sources: [\[SRC-550\]](#src-550) [\[SRC-376\]](#src-376) [\[SRC-048\]](#src-048)
 
 **Related questions:** [Q059](#q059), [Q054](#q054), [Q056](#q056), [Q376](#q376), [Q053](#q053)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the randomised trials, and longitudinal studies testing whether gains persist after the tutor is withdrawn, would change these conclusions. So would evidence on whether teacher-designed hint safeguards hold across real deployments.
+-   *Indicators to monitor:* independent replications of the Harvard and UK randomised trials; post-withdrawal tests of independent skill acquisition; standardized rather than developer-written outcome measures; multi-site trials beyond single institutions or subjects; publication-bias tests for affective outcome sets
+-   *Related questions:* [Q273](#q273), [Q263](#q263), [Q059](#q059), [Q053](#q053), [Q060](#q060).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This revision sets out how this answer differs from the companion answers on durability and meta-analyses, and adds large-scale tutoring log data, student-perception research and teacher-attitude evidence, each with its [(2,043 → 2,445 words · 3 new sources)]{.small}
 
 ### [Q052](#q052 "Link to this question") What does research reveal about how students actually use generative AI when unsupervised — as distinct from how they report using it? {#q052}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -5501,9 +6159,17 @@ Sources: [\[SRC-1144\]](#src-1144) [\[SRC-1145\]](#src-1145) [\[SRC-174\]](#src-
 
 **Related questions:** [Q053](#q053), [Q056](#q056), [Q058](#q058), [Q059](#q059), [Q273](#q273)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the list experiments, larger observational studies of unsupervised dialogue beyond the UK, Indonesia, Vietnam, Spain, Japan and China, longitudinal tracking of repeated surveys, and changes to assessment design or policy could revise these conclusions.
+-   *Indicators to monitor:* repeat HEPI cohort figures for assessed-work use and AI-generated text inclusion; list-experiment results from new national samples; dialogue-log studies of after-class assessment use; a shift in the share of students submitting AI-generated text; uptake of authentic assessment versus detection-based policies; peer-reviewed versions of vendor usage reports
+-   *Related questions:* [Q056](#q056), [Q057](#q057), [Q054](#q054), [Q058](#q058), [Q060](#q060).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections; added observational evidence (Yan 2026), ethics-scale findings (Pérez-Portabella 2026), guideline and faculty studies; flagged Copyleaks as vendor data; attributed all figures; added cross-references and explicit methodological limits. [(736 → 2,029 words · 5 new sources)]{.small}
 
 ### [Q053](#q053 "Link to this question") What is currently known from cognitive science about AI's effects on memory formation, retention, and transfer of learning? {#q053}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 5 cross-references
 
@@ -5547,9 +6213,17 @@ Sources: [\[SRC-335\]](#src-335) [\[SRC-823\]](#src-823) [\[SRC-1207\]](#src-120
 
 **Related questions:** [Q059](#q059), [Q051](#q051), [Q052](#q052), [Q058](#q058), [Q015](#q015)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the small Kosmyna neural study, longitudinal or multi-country studies testing whether AI-driven gains persist after the tool is removed, and causal designs separating AI use from lower critical thinking could change these conclusions, as could policy decisions on age-tiered AI use.
+-   *Indicators to monitor:* replication of the Kosmyna cognitive-debt findings; delayed retention and transfer results after tool removal in studies like those in the Khodjaev meta-analysis; longitudinal critical-thinking and dependency trends in the Gerlich survey population; developmental evidence on AI exposure at ages 3 to 18; comparative persistence of AI tutors built on memory principles versus general-purpose chatbots
+-   *Related questions:* [Q054](#q054), [Q015](#q015), [Q051](#q051), [Q263](#q263), [Q368](#q368), [Q378](#q378).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This answer explains that AI can weaken memory and transfer when it removes effortful learning, but can strengthen retention when designed around retrieval, spacing and active learner engagement. [(2,079 → 2,256 words · 9 new sources)]{.small}
 
 ### [Q054](#q054 "Link to this question") What does the evidence show about AI's impact on writing skill development, from early literacy through academic and professional writing? {#q054}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 24 citations · 24 sources · 5 cross-references
 
@@ -5617,9 +6291,17 @@ Sources: [\[SRC-402\]](#src-402) [\[SRC-552\]](#src-552) [\[SRC-016\]](#src-016)
 
 **Related questions:** [Q051](#q051), [Q056](#q056), [Q059](#q059), [Q060](#q060), [Q055](#q055)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* longitudinal studies tracking young children's compositional development under ai use; independent replications of the surface-versus-deep writing asymmetry; designs measuring argument, coherence and voice directly after the tool is withdrawn; meta-analyses once the 13-study base grows; policy decisions on classroom ai use.
+-   *Indicators to monitor:* growth in the number of studies on generative chat feedback in higher education; adoption of validated instruments for student beliefs and practices; national literacy trust copying rates among young people (one in four in 2025, up from one in five); post-withdrawal assessments of deep writing quality; replications of darvishi-style dependency findings.
+-   *Related questions:* [Q263](#q263), [Q060](#q060), [Q228](#q228), [Q055](#q055), [Q051](#q051), [Q249](#q249), [Q057](#q057), [Q059](#q059).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds recent work on measurement gaps, student perceptions, motivation and self-regulation, labour-market skill demand, and teacher preparation, with new cross-references, while keeping all earlier findings and caveats. [(1,971 → 2,367 words · 6 new sources)]{.small}
 
 ### [Q055](#q055 "Link to this question") What have studies found about AI feedback compared with human feedback — in accuracy, usefulness, and student receptivity? {#q055}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -5685,9 +6367,17 @@ Sources: [\[SRC-610\]](#src-610) [\[SRC-047\]](#src-047) [\[SRC-2015\]](#src-201
 
 **Related questions:** [Q051](#q051), [Q054](#q054), [Q056](#q056), [Q058](#q058), [Q059](#q059)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the small, heterogeneous meta-analytic estimates (I² = 95%), longitudinal and multi-country trials that hold comparison conditions constant, and head-to-head studies with matched human feedback would change these conclusions, as would evidence on how prompt design and student-selected feedback mechanisms affect outcomes.
+-   *Indicators to monitor:* independent replications of the Kaliisa and Wang syntheses; changes in I² heterogeneity across language and writing studies; reported prompt configurations in AI feedback studies; gaps between learning gains and perceived usefulness; error-repetition rates in writing trials; teacher versus AI differences in higher-order revision outcomes
+-   *Related questions:* [Q238](#q238), [Q263](#q263), [Q059](#q059), [Q054](#q054).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: The discussion of grading accuracy and of how feedback labels shape student reactions now draws on fewer studies, with closer attention to what the labelling experiment implies. [(1,898 → 2,278 words · 3 new sources)]{.small}
 
 ### [Q056](#q056 "Link to this question") What does research show about the reliability of AI-detection tools, and what have institutions learned from relying on them? {#q056}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -5735,9 +6425,17 @@ Sources: [\[SRC-798\]](#src-798) [\[SRC-1278\]](#src-1278) [\[SRC-146\]](#src-14
 
 **Related questions:** [Q051](#q051), [Q054](#q054), [Q052](#q052), [Q055](#q055), [Q058](#q058)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent, preregistered multi-product benchmarks across text genres and newer generators, longitudinal studies of whether retrained detectors hold their accuracy, peer-reviewed studies of non-native writers, and further institutional policy reversals or legal challenges to AI-flagged misconduct cases would change these conclusions.
+-   *Indicators to monitor:* published disaggregated error rates for native and non-native writers; peer-reviewed replications of the Temple 77% detection and 7% false-positive figures; independent tests of detector accuracy against newer generator models; universities reversing or retaining AI-detection overlays; appeal or court decisions on AI-flagged misconduct cases
+-   *Related questions:* [Q253](#q253), [Q054](#q054), [Q052](#q052), [Q060](#q060).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections with attributed evidence, flagged vendor statistics as non-research, added cross-domain studies on detection drift, bias, explainability and overstated vendor claims, and cross-referenced [Q052](#q052), [Q054](#q054), [Q060](#q060) and [Q253](#q253). [(676 → 2,097 words · 5 new sources)]{.small}
 
 ### [Q057](#q057 "Link to this question") What evidence exists on how AI use affects different learner profiles — high vs. low performers, younger vs. older students, novices vs. experts? {#q057}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -5807,11 +6505,19 @@ Sources: [\[SRC-376\]](#src-376) [\[SRC-825\]](#src-825) [\[SRC-893\]](#src-893)
 
 **Related questions:** [Q051](#q051), [Q054](#q054), [Q059](#q059), [Q060](#q060), [Q136](#q136)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the hybrid-tutoring, law-school and mathematics trials across more disciplines and longer timescales, multi-country studies of age-differentiated learning outcomes, and policy decisions on guardrails for AI use in classrooms would change these conclusions.
+-   *Indicators to monitor:* independent trials measuring retained learning once the tool is withdrawn; replications of Nigeria English-learning gains by prior achievement; a shift in whether lower-performing students use AI tutors as often as peers; post-deployment data on age-differentiated learning outcomes; reports of guardrail policies in mathematics classrooms
+-   *Related questions:* [Q263](#q263), [Q054](#q054), [Q052](#q052), [Q051](#q051), [Q059](#q059), [Q183](#q183), [Q060](#q060).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised the answer. It adds the Choi et al. law-school RCT as counter-evidence on equalisation, person-centred profile studies on motivation and AI literacy, explicit source attribution, a caveat on aggregator statistics, and cross-references. [(1,095 → 2,034 words · 4 new sources)]{.small}
 
 ### [Q058](#q058 "Link to this question") What do studies reveal about teachers' actual adoption patterns, workload effects, and attitudes toward AI tools? {#q058}
 
 **Scope:** Teachers' adoption patterns, workload effects and attitudes. The financial economics of the teacher workforce is treated in [Q269](#q269).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -5889,9 +6595,17 @@ Sources: [\[SRC-1052\]](#src-1052) [\[SRC-526\]](#src-526) [\[SRC-028\]](#src-02
 
 **Related questions:** [Q051](#q051), [Q052](#q052), [Q053](#q053), [Q055](#q055), [Q056](#q056)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence such as primary RAND or other primary reports resolving the 53% versus 60% adoption gap, longitudinal studies measuring teachers' time before and after adoption, multi-country probability samples, and replications of the Cypriot, Polish, Swiss and Norwegian findings would change these conclusions.
+-   *Indicators to monitor:* realised time savings measured directly before and after adoption; share of teachers reporting greatly reduced workload, as in the 3% British figure; weekly versus monthly use frequency in national surveys; training coverage and facilitating-conditions scores in unified-theory studies
+-   *Related questions:* [Q055](#q055), [Q060](#q060), [Q269](#q269), [Q092](#q092), [Q263](#q263).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added new Swiss, South African, Italian, Chinese and preschool studies on usage, training and attitudes, flagged vendor-compiled figures more clearly, and reorganised the answer into six connected sections. [(1,903 → 2,395 words · 5 new sources)]{.small}
 
 ### [Q059](#q059 "Link to this question") What does current evidence show about AI's effects on student motivation, engagement, and persistence — and how do these findings differ from marketing claims? {#q059}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 5 cross-references
 
@@ -5967,9 +6681,17 @@ Sources: [\[SRC-246\]](#src-246) [\[SRC-1097\]](#src-1097) [\[SRC-662\]](#src-66
 
 **Related questions:** [Q051](#q051), [Q060](#q060), [Q053](#q053), [Q054](#q054), [Q052](#q052)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent multi-site randomized trials with persistence outcomes and delayed post-removal testing; replications of the single-course 2025 Scientific Reports tutor trial; longitudinal studies isolating causal contribution; and policy decisions on tutoring-tool design standards that would shift which findings the evidence base supports.
+-   *Indicators to monitor:* independent replications of the 2025 Scientific Reports tutor trial; updated meta-analyses testing the four moderators; longitudinal persistence studies with randomized assignment; evidence that in-use gains survive removal of the tool; procurement or policy rules favouring purpose-built tutoring designs
+-   *Related questions:* [Q051](#q051), [Q263](#q263), [Q053](#q053), [Q060](#q060).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Reorganised into six unheaded sections, added a generative-AI motivation meta-analysis and several quasi-experimental and survey studies with their design limits, clarified correlational and educator-sample findings, and added cross-references. [(736 → 2,034 words · 11 new sources)]{.small}
 
 ### [Q060](#q060 "Link to this question") Which widely repeated claims about AI in education lack solid evidence, and which early findings have failed to replicate? {#q060}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -6027,9 +6749,17 @@ Sources: [\[SRC-105\]](#src-105) [\[SRC-2053\]](#src-2053) [\[SRC-2054\]](#src-2
 
 **Related questions:** [Q059](#q059), [Q054](#q054), [Q051](#q051), [Q057](#q057), [Q136](#q136)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of vendor-sponsored findings; longitudinal or multi-site trials that measure actual learning rather than motivation or output; a shared framework for valid independent evidence; and validity studies of classroom formative assessment, beyond reliability and agreement with experts.
+-   *Indicators to monitor:* vendor-sponsored versus independent replication rates for AI tutoring effects; a shift from engagement metrics to measured learning gains; adoption of a shared standard for valid independent evidence; validity (not just reliability) studies of automated student-work assessment; multi-site studies of misconception diagnosis.
+-   *Related questions:* [Q058](#q058), [Q059](#q059), [Q055](#q055), [Q054](#q054), [Q053](#q053), [Q051](#q051), [Q263](#q263).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds recent surveys of teachers, school leaders and students, a misconception-detection study and hospital adoption data, which show how much current evidence measures perceptions or uptake rather than learning. [(1,892 → 2,311 words · 6 new sources)]{.small}
 
 ### [Q136](#q136 "Link to this question") What are the recurring methodological weaknesses in this literature, and how should a reader discount for them? {#q136}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -6115,11 +6845,19 @@ Sources: [\[SRC-1080\]](#src-1080) [\[SRC-2199\]](#src-2199) [\[SRC-2200\]](#src
 
 **Related questions:** [Q263](#q263), [Q051](#q051), [Q054](#q054), [Q057](#q057), [Q059](#q059)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications, longitudinal studies running beyond a few sessions, and multi-country trials outside the Turkish high school and single US state settings would change these conclusions, along with validated objective outcome measures and reporting of careless-response screening.
+-   *Indicators to monitor:* independent multi-site trials replicating Turkish tutoring findings; full-year evaluations measuring unassisted learning; use of validated objective outcome measures in place of self-reports; disclosure of careless-response screening in questionnaire studies; inclusion of non-English and Global South research; publication of null or negative AI effects.
+-   *Related questions:* [Q263](#q263), [Q376](#q376), [Q273](#q273), [Q059](#q059), [Q391](#q391), [Q060](#q060), [Q090](#q090).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This revision adds the research infrastructure the field lacks (preregistration, registries, replication), examines whose classrooms the evidence comes from, and draws on new work on publication growth, survey data quality and AI-assisted assessment. [(2,024 → 2,332 words · 5 new sources)]{.small}
 
 ### [Q263](#q263 "Link to this question") What systematic reviews and meta-analyses of AI-in-education interventions exist as of 2025–2026, and what do they collectively conclude about effect sizes and methodological quality? {#q263}
 
 **Scope:** What the meta-analyses actually show about effectiveness. How effectiveness should be measured is treated in [Q089](#q089).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -6175,9 +6913,17 @@ Sources: [\[SRC-1482\]](#src-1482) [\[SRC-1481\]](#src-1481) [\[SRC-1485\]](#src
 
 **Related questions:** [Q136](#q136), [Q051](#q051), [Q052](#q052), [Q053](#q053), [Q054](#q054)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications and large randomised trials of generative AI tutoring with independent measures, longitudinal studies of retention and transfer, further retractions of pooled syntheses, and implementation policies that shift how AI tutors reach ordinary classrooms.
+-   *Indicators to monitor:* retractions or corrections of 2025–2026 generative AI meta-analyses; updated meta-reviews comparing reviews across tools and levels; moderator analyses restricting claims to large randomised studies with independent measures; multi-year follow-ups of classroom trials; reporting of retention and transfer outcomes
+-   *Related questions:* [Q059](#q059), [Q060](#q060), [Q054](#q054), [Q051](#q051), [Q273](#q273), [Q367](#q367), [Q089](#q089).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds a 2026 meta-review of generative AI reviews, new syntheses on vocational assessment, Down syndrome and early childhood, and a discussion of how model-version differences and rapid technological change make findings date quickly. [(2,331 → 2,547 words · 4 new sources)]{.small}
 
 ### [Q273](#q273 "Link to this question") Do generative-AI tutors (2023–) improve durable learning, or mainly boost short-term task performance that fades once the tool is removed? {#q273}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 4 cross-references
 
@@ -6251,6 +6997,8 @@ Disputed aspects
 
 ### [Q376](#q376 "Link to this question") Whose classrooms does the evidence on AI in education come from, and what changes if evidence from the Global South and non-English research systems is weighted fairly? {#q376}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 5 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -6317,6 +7065,8 @@ Disputed aspects
 
 ### [Q061](#q061 "Link to this question") What have large-scale national AI-in-education initiatives (across different countries and income levels) achieved, and what have they abandoned? {#q061}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 25 citations · 25 sources · 5 cross-references
 
 answer confidence medium · 0.72 · verbatim evidence for 85% of cited sources [(how this is computed)](#corrections)
@@ -6377,9 +7127,17 @@ Sources: [\[SRC-160\]](#src-160) [\[SRC-409\]](#src-409) [\[SRC-826\]](#src-826)
 
 **Related questions:** [Q064](#q064), [Q068](#q068), [Q237](#q237), [Q062](#q062), [Q063](#q063)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes rigorous outcome data from maturing national programs, independent replications of the tutoring trial at scale, systematic rather than purposive mapping of classroom uptake, the Kazakhstan study's reported estimates, and policy decisions such as mandatory rollouts in China and India.
+-   *Indicators to monitor:* publication of outcome data from China's mandatory AI curriculum; replication of the 0.73–1.3 SD tutoring effect in lower-infrastructure schools; reported estimates from the Kazakhstan governance study; implementation records for India's 2026–27 Class 3 mandate; income-tier gaps between access to and learning use of everyday generative AI
+-   *Related questions:* [Q069](#q069), [Q376](#q376), [Q236](#q236), [Q065](#q065), [Q067](#q067), [Q063](#q063), [Q068](#q068).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added Kazakhstan's governance-focused higher-education model and a review mapping AI education frameworks, plus new cross-references. Removed the Chinese-medicine AI tutor and EFL assessment-scale material and trimmed several sentences to meet the word and source limits. [(2,252 → 2,449 words · 2 new sources)]{.small}
 
 ### [Q062](#q062 "Link to this question") What lessons emerge from schools and universities that banned AI, then reversed course — or embraced it, then restricted it? {#q062}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 24 citations · 24 sources · 5 cross-references
 
@@ -6427,9 +7185,17 @@ Sources: [\[SRC-1108\]](#src-1108) [\[SRC-614\]](#src-614) [\[SRC-057\]](#src-05
 
 **Related questions:** [Q064](#q064), [Q066](#q066), [Q357](#q357), [Q061](#q061), [Q063](#q063)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the 30,000-course syllabus study, causal evaluations of whether bans changed student use, longitudinal multi-country studies of disclosure compliance, and outcomes from task-specific integration trials would change the conclusions, as would a reversal in law-school prohibition policies.
+-   *Indicators to monitor:* share of syllabi requiring ai use attribution (1 percent in early 2023, 29 percent by end 2025); task-level restriction rates for drafting, reasoning, coding and editing; law-school policies maintaining or tightening prohibition; measured student ai use in banning versus non-banning schools; evidence that disclosure requirements are honoured in practice
+-   *Related questions:* [Q064](#q064), [Q237](#q237), [Q065](#q065).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds new research on assessment decoupling, intellectual deskilling, student disclosure, school-leader culture and curriculum evaluations, sharpens where evidence conflicts, and reorganises the argument into six continuous sections. [(1,973 → 2,457 words · 7 new sources)]{.small}
 
 ### [Q063](#q063 "Link to this question") What do documented deployments of AI tutors in low-resource and developing-world contexts show about what transfers and what fails? {#q063}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -6483,9 +7249,17 @@ Sources: [\[SRC-1288\]](#src-1288) [\[SRC-1395\]](#src-1395) [\[SRC-2072\]](#src
 
 **Related questions:** [Q068](#q068), [Q236](#q236), [Q061](#q061), [Q062](#q062), [Q064](#q064)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal or multi-country causal evaluations of AI tutors in low-resource settings, such as follow-up to the Kenyan correlation study and the South African flipped-interaction case, together with policy decisions on connectivity, devices and teacher training, could change these conclusions.
+-   *Indicators to monitor:* published causal evaluations of AI tutor effects in African and Indian schools; replications of the Indian personalised-learning gains; updated connectivity figures for primary and lower secondary schools; uptake of flipped-interaction tutors beyond single-institution case studies; policy decisions on device and bandwidth funding for schools.
+-   *Related questions:* [Q249](#q249), [Q051](#q051), [Q059](#q059), [Q228](#q228), [Q056](#q056), [Q068](#q068), [Q376](#q376), [Q398](#q398).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Trimmed the draft to under the word limit by condensing methodological detail (Innocent et al., Archer, Gabrovšek and Rihtaršič, Stott and Scheepers, Papakostas, Al-Othman, Dhurumraj and Labuschagne, Konu Kadirhanoğulları) and removing redundant phrasing, while keeping all sources, findings, cross-references and voice. [(2,394 → 2,607 words · 4 new sources)]{.small}
 
 ### [Q064](#q064 "Link to this question") How have universities restructured courses, assessments, and honor codes in response to generative AI, and with what results? {#q064}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -6545,9 +7319,17 @@ Sources: [\[SRC-733\]](#src-733) [\[SRC-1202\]](#src-1202) [\[SRC-399\]](#src-39
 
 **Related questions:** [Q062](#q062), [Q061](#q061), [Q066](#q066), [Q068](#q068), [Q237](#q237)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Reading detection test and longitudinal, multi-country studies of misconduct data; validity evidence for oral, in-class and AI-scored assessments; and outcomes of TEQSA's 2026 regulatory framework and broader policy mapping beyond flagship public universities.
+-   *Indicators to monitor:* recorded misconduct versus measured prevalence in UK universities; detection accuracy on AI-written submissions; share of summative tasks with explicit course-level AI permissions; published validity guidelines for AI-based assessment; empirical database-course studies beyond the nine retained; Kurdistan Region institutions moving out of Stage 1
+-   *Related questions:* [Q062](#q062), [Q068](#q068), [Q237](#q237).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections, adding flagship-policy mapping, Kurdistan governance audit, assessment-validity analysis and course-integration evidence, attributing every statistic, flagging Turnitin's vendor claim, and adding cross-references to [Q062](#q062), [Q068](#q068) and [Q237](#q237). [(940 → 2,035 words · 7 new sources)]{.small}
 
 ### [Q065](#q065 "Link to this question") What have K–12 schools learned from integrating AI into daily instruction — the successes, failures, and unexpected consequences? {#q065}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -6615,9 +7397,17 @@ Sources: [\[SRC-328\]](#src-328) [\[SRC-865\]](#src-865) [\[SRC-536\]](#src-536)
 
 **Related questions:** [Q067](#q067), [Q061](#q061), [Q062](#q062), [Q063](#q063), [Q064](#q064)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications and longitudinal studies separating AI-assisted performance from unassisted retention and transfer, larger multi-country samples beyond the US, Catalonia and Ireland, and policy decisions on integrity, governance and teacher-facing tools would change these conclusions.
+-   *Indicators to monitor:* replications of the secondary mathematics learning penalty on unassisted follow-up exams; a rise in rigorous studies of teacher-coaching tools; published effect sizes replacing the 15% to 35% range; observed teacher time measures replacing self-reported savings; shifts in integrity policies and critical-thinking concerns; causal studies of social and wellbeing effects.
+-   *Related questions:* [Q067](#q067), [Q068](#q068), [Q056](#q056), [Q193](#q193).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sourced sections with explicit attribution, new evidence on special education, school leadership, rural teachers, wellbeing and curriculum, clearer reliability judgements, and cross-references to [Q056](#q056), [Q067](#q067), [Q068](#q068) and [Q193](#q193). [(821 → 2,040 words · 7 new sources)]{.small}
 
 ### [Q066](#q066 "Link to this question") What experiences have emerged from AI use in vocational, technical, and professional training (medicine, law, engineering, trades)? {#q066}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -6669,9 +7459,17 @@ Sources: [\[SRC-601\]](#src-601) [\[SRC-333\]](#src-333) [\[SRC-2202\]](#src-220
 
 **Related questions:** [Q062](#q062), [Q064](#q064), [Q068](#q068), [Q357](#q357), [Q061](#q061)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the law-student reliance study; controlled, quantitative skill assessments that measure gains rather than perceptions; longitudinal or multi-country studies of transfer from simulation to practice; and policy decisions on what tasks students may delegate to AI would change these conclusions.
+-   *Indicators to monitor:* replication of the 2026 law-student reliance-timing finding; share of studies using quantitative skill assessments versus Likert surveys; evidence that simulation gains transfer to clinical practice; independent, non-vendor adoption surveys in legal education; instructor professional-development uptake in TVET systems; whether institutions write AI policy before or after adoption
+-   *Related questions:* [Q064](#q064), [Q068](#q068), [Q254](#q254), [Q392](#q392), [Q399](#q399), [Q111](#q111).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This revision adds system-level vocational training and informal-economy gaps, new studies on engineering students, rural South African access, assessment and cognitive engagement, and AI-assisted supervision, plus new cross-references; redundant sentences were trimmed to meet the length limit. [(2,025 → 2,294 words · 4 new sources)]{.small}
 
 ### [Q067](#q067 "Link to this question") What can be learned from teachers who have become exemplary AI practitioners — what do they do differently? {#q067}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 23 citations · 23 sources · 5 cross-references
 
@@ -6723,9 +7521,17 @@ Sources: [\[SRC-2205\]](#src-2205) [\[SRC-846\]](#src-846) [\[SRC-138\]](#src-13
 
 **Related questions:** [Q065](#q065), [Q357](#q357), [Q061](#q061), [Q062](#q062), [Q063](#q063)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent observational studies of directly observed exemplary practitioners, especially experienced rather than pre-service teachers; longitudinal studies linking AI literacy to classroom practice; verified systematic reviews of back-office versus student-facing use; independent evaluations of the AFT and NEA initiatives.
+-   *Indicators to monitor:* verified systematic reviews confirming the back-office versus student-facing split; new observational studies of exemplary practitioners; longitudinal designs linking AI literacy scores to observed classroom practice; independent evaluation outcomes for the AFT National Academy for AI Instruction and the NEA AI in Education Hub.
+-   *Related questions:* [Q065](#q065), [Q068](#q068), [Q357](#q357).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision trims the answer to within the word limit by tightening wording across all sections, keeping every source citation, the added recent studies, cross-references, and earlier cautions about unverified claims. [(1,949 → 2,376 words · 9 new sources)]{.small}
 
 ### [Q068](#q068 "Link to this question") What documented harms — from data breaches to well-being incidents to learning setbacks — have occurred in real AI deployments, and what changed as a result? {#q068}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -6779,9 +7585,17 @@ Sources: [\[SRC-816\]](#src-816) [\[SRC-1296\]](#src-1296) [\[SRC-142\]](#src-14
 
 **Related questions:** [Q063](#q063), [Q236](#q236), [Q061](#q061), [Q064](#q064), [Q066](#q066)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the secondary-mathematics GPT-tutor trial, longitudinal or multi-country studies of the learning penalty, representative non-vendor security surveys, and court findings of fact in the teen-suicide cases would change the answer's conclusions about harm and causation.
+-   *Indicators to monitor:* independent replications of the randomized trial with delayed no-AI exams; representative non-vendor surveys of AI security breaches; whether the 56.4 percent rise in reported AI incidents holds after adjusting for reporting changes; court findings in teen-suicide suits; FTC investigation outcomes; compliance with California's three-hour disclosure and crisis-referral rules
+-   *Related questions:* [Q062](#q062), [Q065](#q065), [Q237](#q237), [Q236](#q236).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured into six sections; attributed every statistic to its source, flagged vendor and litigation evidence, and added peer-reviewed well-being research, rural teacher survey data, and Gans's counterargument on governance lag. [(897 → 2,149 words · 5 new sources)]{.small}
 
 ### [Q236](#q236 "Link to this question") What do documented AI implementations for neurodivergent and special-needs learners show about benefits, limitations, and potential harms? {#q236}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -6837,9 +7651,17 @@ Sources: [\[SRC-1489\]](#src-1489) [\[SRC-1490\]](#src-1490) [\[SRC-1491\]](#src
 
 **Related questions:** [Q063](#q063), [Q068](#q068), [Q061](#q061), [Q062](#q062), [Q064](#q064)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent evaluations that disaggregate outcomes by disability status, replications of the small-sample neurodivergent studies, longitudinal multi-site trials testing retention and skill transfer, and federal guidance on civil-rights protections or privacy rules for AI in special education would change these conclusions.
+-   *Indicators to monitor:* disaggregated outcome data by disability status; false-positive rates of AI-detection tools in misconduct cases; disciplinary cases against disabled students using AI; federal guidance on civil-rights protections for AI in K-12; privacy compliance of AI-drafted IEPs; larger replications of small neurodivergent-focused studies
+-   *Related questions:* [Q306](#q306), [Q068](#q068), [Q063](#q063).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Reorganised into six connected parts, added recent reviews showing the evidence is dominated by small autism-focused prototypes, contrasted general adaptive-learning gains with absent disability data, and added cross-references to related questions. [(2,049 → 2,373 words · 8 new sources)]{.small}
 
 ### [Q237](#q237 "Link to this question") What do higher-education early adopters report about long-term student outcomes three or more years after systematic AI integration? {#q237}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -6909,9 +7731,17 @@ Sources: [\[SRC-1500\]](#src-1500) [\[SRC-1501\]](#src-1501) [\[SRC-1144\]](#src
 
 **Related questions:** [Q061](#q061), [Q064](#q064), [Q068](#q068), [Q062](#q062), [Q063](#q063)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* longitudinal cohort studies with published outcomes three or more years after systematic integration, multi-country designs, independent replications of the randomised trials, and follow-ups of short-term generative-AI experiments beyond weeks could change these conclusions, as could regulatory or institutional policy decisions on AI use.
+-   *Indicators to monitor:* published longitudinal cohort outcomes on completion, critical thinking, writing and graduate employment; documented tool and policy versions per cohort; independent replications of Pounce and course-chatbot trials; unassisted-exam follow-ups of assisted-practice studies; repeated student-use surveys that also measure learning; new meta-analyses with long-duration studies.
+-   *Related questions:* [Q275](#q275), [Q191](#q191), [Q261](#q261).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added recent systematic reviews and surveys on student engagement, higher-order thinking, academic integrity and regulation of generative AI in higher education, and on whether AI narrows or widens gaps for diverse students, while noting that long-term outcome evidence is still scarce. [(2,087 → 2,344 words · 7 new sources)]{.small}
 
 ### [Q357](#q357 "Link to this question") How does generative AI threaten the entry-level cognitive apprenticeship through which novices become experts, what does the 'jagged technological frontier' reveal about it, and how should workforce-oriented curricula be redesigned? {#q357}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 4 cross-references
 
@@ -6981,6 +7811,8 @@ Disputed aspects
 
 ### [Q069](#q069 "Link to this question") Which national and regional AI-in-education regulations currently exist, and how do their approaches compare? {#q069}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 25 citations · 25 sources · 5 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 75% of cited sources [(how this is computed)](#corrections)
@@ -7045,9 +7877,17 @@ Sources: [\[SRC-584\]](#src-584) [\[SRC-1268\]](#src-1268) [\[SRC-020\]](#src-02
 
 **Related questions:** [Q075](#q075), [Q077](#q077), [Q074](#q074), [Q145](#q145), [Q070](#q070)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* the final text and dates of the AI omnibus, evidence on how high-risk education obligations are applied, outcomes of state bills and federal-state disputes, and comparative multi-country studies of enforcement would all alter these conclusions.
+-   *Indicators to monitor:* omnibus final text; december 2027 application date for high-risk education rules; european schools approval procedures for generative ai tools; number of us states with ai-in-education legislation; vendor data-disclosure requirements; federal-state disputes over education ai rules; chinese ministry rules on student generative ai use
+-   *Related questions:* [Q145](#q145), [Q077](#q077), [Q264](#q264), [Q061](#q061).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 1155 to about 2055 words in heading-free sections, adding 7 recent peer-reviewed sources while keeping the earlier text and its sources. [(1,155 → 2,055 words · 7 new sources)]{.small}
 
 ### [Q070](#q070 "Link to this question") What guidance have major international bodies (UNESCO, OECD, EU, and others) issued on AI in education, and how is it being implemented? {#q070}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -7135,9 +7975,17 @@ Sources: [\[SRC-355\]](#src-355) [\[SRC-089\]](#src-089) [\[SRC-136\]](#src-136)
 
 **Related questions:** [Q074](#q074), [Q076](#q076), [Q069](#q069), [Q071](#q071), [Q072](#q072)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent comparative studies beyond the three countries examined (Finland, Singapore and India) that trace how UNESCO and OECD guidance reaches national curricula; longitudinal evidence on classroom effects of the frameworks; and the outcome of the Commission's proposal to defer high-risk education obligations from August 2026 to December 2027.
+-   *Indicators to monitor:* final outcome of the Commission's late-2025 proposal to defer high-risk education obligations; national adaptation of UNESCO's 2024 teacher and student competency frameworks; new generative-AI education regulations among the eighteen OECD-surveyed jurisdictions; releases from the European Digital Education Hub, such as its ethical AI toolkit for schools
+-   *Related questions:* [Q076](#q076), [Q264](#q264), [Q074](#q074), [Q075](#q075).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Converted all bulleted lists (Beijing Consensus commitments, UNESCO policy typology, AI Act high-risk categories, Action Plan measures, other actors, convergence core, implementation gaps) into running prose to remove list formatting; all other content, wording, sources and cross-references unchanged. [(933 → 2,149 words · 4 new sources)]{.small}
 
 ### [Q071](#q071 "Link to this question") What does an effective institutional AI policy contain, and what distinguishes policies that work from those ignored in practice? {#q071}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -7221,9 +8069,17 @@ Sources: [\[SRC-461\]](#src-461) [\[SRC-301\]](#src-301) [\[SRC-837\]](#src-837)
 
 **Related questions:** [Q073](#q073), [Q074](#q074), [Q362](#q362), [Q069](#q069), [Q070](#q070)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new controlled comparisons testing whether the five features actually improve compliance, direct measurement of compliance rather than documentary analyses, replications of the policy mapping beyond America's flagship public universities, and tests of whether centrally supplied templates make course-level delegation work would change these conclusions.
+-   *Indicators to monitor:* revisions to institutional AI policies after annual review cycles; shifts in where acceptable-use decisions sit between central and course level; adoption of process-based rather than detector-based misconduct procedures; compliance or circumvention rates; changes to regulatory references such as FERPA, GDPR and emerging AI regulation
+-   *Related questions:* [Q264](#q264), [Q144](#q144), [Q217](#q217), [Q076](#q076).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to house length with evidence from LaFrance, Alzahrani et al., Atallah, Penev et al. and Varga and Fügedi; flagged the centralisation-versus-delegation dispute; hedged unverified compliance claims; added cross-references. [(870 → 2,141 words · 6 new sources)]{.small}
 
 ### [Q072](#q072 "Link to this question") How are education systems regulating student data privacy in AI tools, and which legal frameworks apply to minors? {#q072}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -7295,9 +8151,17 @@ Sources: [\[SRC-1142\]](#src-1142) [\[SRC-2224\]](#src-2224) [\[SRC-1339\]](#src
 
 **Related questions:** [Q277](#q277), [Q073](#q073), [Q075](#q075), [Q144](#q144), [Q264](#q264)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence would change these conclusions: the legislative outcome of Commission proposals to defer the AI Act's high-risk education obligations; verified state bills; and independent multi-country comparative studies showing how age thresholds and vendor-facing rules operate in practice.
+-   *Indicators to monitor:* adoption or rejection of the deferred high-risk application date, with December 2027 as the possible new date; enforcement actions by national data protection authorities against school AI tools; FTC enforcement under the 2025 COPPA amendments; verification of provisions in California's AB 1159 and other state bills; changes in vendor contract transparency and audit terms
+-   *Related questions:* [Q277](#q277), [Q012](#q012), [Q264](#q264), [Q362](#q362).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added a Tanzanian comparison with EU law and new student-survey and learning-log evidence on routine AI use. Added cross-references on high-stakes systems, vendor contracts and procurement, and flagged that research on minors is largely missing. [(1,835 → 2,301 words · 4 new sources)]{.small}
 
 ### [Q073](#q073 "Link to this question") How should institutions handle procurement of AI tools — evaluation criteria, vendor accountability, contract terms, and exit strategies? {#q073}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -7345,9 +8209,17 @@ Sources: [\[SRC-222\]](#src-222) [\[SRC-960\]](#src-960) [\[SRC-1030\]](#src-103
 
 **Related questions:** [Q071](#q071), [Q072](#q072), [Q075](#q075), [Q362](#q362), [Q069](#q069)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent evaluations of procurement outcomes, such as replicated pilot studies with evidence on learning effects and vendor accountability, and longitudinal or multi-country studies that reach beyond elite US universities, would change the answer's conclusions, as would EU AI Act implementation decisions on high-risk education systems.
+-   *Indicators to monitor:* uptake of HECVAT-style vendor assessments across institutions; institutions refusing vendors who decline them; guidance that addresses procurement rather than only use, beyond top-ranked universities; published outcomes from sandbox pilots with pre-agreed scale-up criteria; contract clauses on data deletion, model updates and exit rights
+-   *Related questions:* [Q124](#q124), [Q225](#q225), [Q234](#q234), [Q362](#q362), [Q072](#q072), [Q277](#q277), [Q056](#q056), [Q264](#q264).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added cross-references to related procurement answers, plus new evidence on university AI guidelines, research guidance, pedagogy-light policy and accessibility opportunities, showing that institutional guidance rarely addresses procurement itself. [(2,017 → 2,346 words · 4 new sources)]{.small}
 
 ### [Q074](#q074 "Link to this question") How are examination and credentialing bodies redesigning high-stakes assessment for the AI era? {#q074}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -7415,9 +8287,17 @@ Sources: [\[SRC-329\]](#src-329) [\[SRC-815\]](#src-815) [\[SRC-2228\]](#src-222
 
 **Related questions:** [Q075](#q075), [Q277](#q277), [Q069](#q069), [Q070](#q070), [Q071](#q071)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes independent replications and longitudinal or multi-country studies of the correlational link between unethical AI use, cognitive offloading and procrastination, empirical trials of oral defence and process documentation, and policy decisions such as revisions to IB Appendix 6 or licensure integrity rules.
+-   *Indicators to monitor:* published replications of the Turkish and English sample findings; longitudinal data on whether oral defence and process documentation hold validity; IB Appendix 6 revisions and teacher-authentication practice; credentialing bodies' moves from detection toward disclosure policies; empirical evaluations of the Frontiers four-pillar framework
+-   *Related questions:* [Q070](#q070), [Q076](#q076), [Q264](#q264), [Q277](#q277), [Q144](#q144).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added evidence on assessment becoming detached from real thinking, faculty sense-making, dissertation marking, AI-assisted coursework assessment and links between unethical AI use and procrastination, and sharpened the debate over supervised examinations. [(1,953 → 2,452 words · 5 new sources)]{.small}
 
 ### [Q075](#q075 "Link to this question") What academic-integrity frameworks have institutions adopted to replace binary "cheating/not cheating" models, and how are they working? {#q075}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -7493,11 +8373,19 @@ Sources: [\[SRC-655\]](#src-655) [\[SRC-255\]](#src-255) [\[SRC-642\]](#src-642)
 
 **Related questions:** [Q074](#q074), [Q069](#q069), [Q077](#q077), [Q072](#q072), [Q073](#q073)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal or multi-country studies testing whether these frameworks work when embedded in assessment redesign, whether disclosure statements are reliable evidence, the net effect of detection awareness, and list-experiment prevalence estimates would revise the conclusions.
+-   *Indicators to monitor:* disclosure requirements and their scope across universities and academic publishers; reported use and misconduct rates from list-experiment studies versus direct questioning; detection awareness effects on misconduct; whether frameworks are embedded in assessment redesign and faculty development or adopted as standalone policy documents
+-   *Related questions:* [Q056](#q056), [Q072](#q072), [Q111](#q111), [Q126](#q126), [Q070](#q070).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Merged duplicated evaluation passages and added recent evidence on list-experiment prevalence measurement, inconsistent disclosure requirements, faculty ethics frameworks, contract-cheating adaptation and disciplinary guidance gaps. Flagged the unsourced ninety-per-cent usage figure and added cross-references. Converted bulleted lists and bold labels in the third and fifth sections into running prose. [(893 → 2,327 words · 8 new sources)]{.small}
 
 ### [Q076](#q076 "Link to this question") How are teacher unions, professional bodies, and accreditation agencies responding to AI, and what standards are they setting? {#q076}
 
 **Scope:** Institutional standards, guidance and accreditation positions of unions, professional bodies and accreditation agencies. Negotiated outcomes (collective-bargaining agreements) are treated in [Q255](#q255).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -7555,9 +8443,17 @@ Sources: [\[SRC-963\]](#src-963) [\[SRC-434\]](#src-434) [\[SRC-535\]](#src-535)
 
 **Related questions:** [Q255](#q255), [Q070](#q070), [Q074](#q074), [Q069](#q069), [Q071](#q071)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent evidence on how the AFT's vendor partnership model plays out in practice; independent replications of the Warr and Heath bias audit beyond reflective teacher-educator use; outcome studies showing whether CAEP AI literacy requirements produce measurably more AI-literate teachers; and binding EU-level standards that ETUCE seeks.
+-   *Indicators to monitor:* CAEP AI literacy requirements specified and enforced in programme review; NEA and AFT revisions to frameworks, guardrails and bargaining language; ETUCE advocacy for binding EU standards and any follow-up EU policy action; district adoption of equity audits for algorithmic bias; independent outcome data on teacher AI literacy and vendor bias.
+-   *Related questions:* [Q255](#q255), [Q070](#q070), [Q254](#q254), [Q074](#q074), [Q114](#q114).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added recent reviews of AI-enabled teacher development, an audit showing bias in AI essay scoring, a Greek teacher survey and work on teacher authority, plus a clearer cross-reference to collective bargaining. [(2,050 → 2,419 words · 5 new sources)]{.small}
 
 ### [Q077](#q077 "Link to this question") What funding models and public investments in AI for education exist, and what do early returns suggest about their effectiveness? {#q077}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -7603,9 +8499,17 @@ Sources: [\[SRC-1353\]](#src-1353) [\[SRC-745\]](#src-745) [\[SRC-950\]](#src-95
 
 **Related questions:** [Q069](#q069), [Q075](#q075), [Q074](#q074), [Q145](#q145), [Q070](#q070)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent evaluations of partnership and philanthropic programmes, multi-country longitudinal studies of learning outcomes, replications of Taylor and Stan's (2024) bibliometric findings, and evidence on how the proposed US supplemental AI grantmaking priority and state AI innovation funds operate in practice would change these conclusions.
+-   *Indicators to monitor:* independent evaluations of the AFT National Academy for AI Instruction; outcome data from Gates Foundation AI tutoring pilots beyond self-reported findings; state AI funds requiring evaluation and equity criteria; use of Title I, Title IV-A and Perkins V grants for AI; independently verified results from South Korea and Singapore programmes
+-   *Related questions:* [Q069](#q069), [Q263](#q263), [Q097](#q097).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 689 to about 2049 words in heading-free sections, adding 3 recent peer-reviewed sources while keeping the earlier text and its sources. [(689 → 2,049 words · 3 new sources · 3 sources replaced)]{.small}
 
 ### [Q144](#q144 "Link to this question") What liability rules apply when an AI system harms a pupil's academic record or wellbeing? {#q144}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -7659,9 +8563,17 @@ Sources: [\[SRC-586\]](#src-586) [\[SRC-587\]](#src-587) [\[SRC-591\]](#src-591)
 
 **Related questions:** [Q358](#q358), [Q072](#q072), [Q075](#q075), [Q145](#q145), [Q069](#q069)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes school-specific court rulings on negligence and educational malpractice, US decisions on whether AI software counts as a product, any revival of the withdrawn EU AI Liability Directive, and member-state transposition of the revised PLD.
+-   *Indicators to monitor:* member-state transposition of the revised PLD by December 2026; postponement of the Annex III application date toward December 2027; court rulings on whether purely academic loss is compensable damage; US courts deciding whether vendor software is a product; supervisory-authority Article 22 decisions on automated grading or admissions
+-   *Related questions:* [Q072](#q072), [Q182](#q182), [Q264](#q264).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections. Added hedging on AI Act timing, PLD damage limits and the preliminary Character.AI ruling, plus wellbeing and integrity evidence from Jukiewicz, Zdravkova, Seghier and Potluri, and cross-references to [Q072](#q072), [Q182](#q182) and [Q264](#q264). [(1,032 → 2,217 words · 4 new sources)]{.small}
 
 ### [Q145](#q145 "Link to this question") How are age limits and child-safety requirements for AI products enforced, if at all? {#q145}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -7729,9 +8641,17 @@ Sources: [\[SRC-625\]](#src-625) [\[SRC-1321\]](#src-1321) [\[SRC-590\]](#src-59
 
 **Related questions:** [Q069](#q069), [Q077](#q077), [Q144](#q144), [Q358](#q358), [Q070](#q070)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence such as the final scope and passage of the proposed KIDS Act, findings from the FTC's Section 6(b) inquiry into AI companion chatbots, first enforcement actions under the 2025 COPPA amendments, Ofcom investigations reaching conversational AI, and appellate treatment of the chatbot-as-product ruling would change these conclusions.
+-   *Indicators to monitor:* first FTC actions under the amended COPPA Rule's AI-training consent requirement; outcomes of the Section 6(b) inquiry into AI companion chatbots; Ofcom investigations reaching conversational AI, not only content platforms; progress of the KIDS Act; product-liability rulings and settlements in Character.AI-style cases
+-   *Related questions:* [Q277](#q277), [Q144](#q144), [Q264](#q264), [Q362](#q362), [Q074](#q074).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Expanded the answer with research on developmentally graded AI use and early-childhood policy gaps, added a parallel from intellectual-property verification, and linked to procurement and high-risk regulation questions while preserving all original content. [(1,871 → 2,324 words · 4 new sources)]{.small}
 
 ### [Q264](#q264 "Link to this question") What transparency, explainability, and audit obligations are being imposed on AI vendors supplying education systems, and how can schools enforce them contractually? {#q264}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -7781,9 +8701,17 @@ Sources: [\[SRC-1421\]](#src-1421) [\[SRC-1511\]](#src-1511) [\[SRC-1449\]](#src
 
 **Related questions:** [Q072](#q072), [Q277](#q277), [Q069](#q069), [Q070](#q070), [Q071](#q071)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications comparing interpretable and post hoc explanation methods on structured educational data, multi-country studies of vendor compliance with AI Act and GDPR duties, and further FTC or court decisions on data used for AI development would revise these conclusions.
+-   *Indicators to monitor:* EU database registrations of high-risk education systems; deployer fundamental-rights impact assessments; FTC actions under the amended COPPA rule beyond Edmodo; uptake of Digital Promise certification; vendor subgroup performance reporting across student populations
+-   *Related questions:* [Q277](#q277), [Q072](#q072), [Q180](#q180), [Q386](#q386), [Q385](#q385), [Q020](#q020).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds a plain-language account of why complex AI cannot fully explain itself, distinguishes inspectable systems from explanations actually understood, and sets out the minimum explanation owed to affected students and to the teachers who relay it. [(2,465 → 2,654 words · 4 new sources)]{.small}
 
 ### [Q277](#q277 "Link to this question") How should governments and universities regulate AI systems used for admissions, grading, proctoring, and other high-stakes educational decisions now that frameworks such as the EU AI Act classify them as high-risk? {#q277}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 4 cross-references
 
@@ -7849,6 +8777,8 @@ Disputed aspects
 
 ### [Q358](#q358 "Link to this question") What epistemic and ethical rules should govern the use of AI in academic research and peer review, including reviewer confidentiality and ICMJE and COPE authorship standards? {#q358}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 3 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 84% of cited sources [(how this is computed)](#corrections)
@@ -7910,6 +8840,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: a consolidated synthesis of authorship accountability, AI disclosure, reviewer confidentiality, the peer-review versus protocol-review distinction, and the fairness limits of detection-based enforcement in research publishing. [(0 → 2,417 words · 13 new sources)]{.small}
 
 ### [Q362](#q362 "Link to this question") What should a seven-gate institutional procurement checklist for educational AI require: evidence of learning transfer, privacy, accessibility and Universal Design for Learning, interoperability and exit, environmental and labour impact, total cost of ownership, and accountable governance? {#q362}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -7981,6 +8913,8 @@ Disputed aspects
 
 ### [Q078](#q078 "Link to this question") How should a teacher decide, lesson by lesson, when AI use helps learning and when it undermines it — is there a practical decision framework? {#q078}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 5 cross-references
 
 answer confidence medium · 0.69 · verbatim evidence for 52% of cited sources [(how this is computed)](#corrections)
@@ -8039,9 +8973,17 @@ Sources: [\[SRC-1171\]](#src-1171) [\[SRC-995\]](#src-995) [\[SRC-276\]](#src-27
 
 **Related questions:** [Q083](#q083), [Q084](#q084), [Q147](#q147), [Q079](#q079), [Q081](#q081)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longer, multi-country studies of AI tutoring showing whether scaffolding designs outperform direct answers across subjects; comparative studies of which framework yields better classroom decisions; and policy revisions to OECD or UNESCO guidance.
+-   *Indicators to monitor:* independent replications of AI tutoring studies beyond short, single-subject trials; comparative evidence on whether TPACK, SAMR, i-TPACK, PSAMR or AI-CoACT yields better classroom decisions; audits replicating implicit-bias findings in LLM feedback on student writing; revisions to OECD Digital Education Outlook or UNESCO AI Competency Framework for Teachers; further work on teacher decision-making in Computers and Education: Artificial Intelligence
+-   *Related questions:* [Q083](#q083), [Q081](#q081), [Q183](#q183), [Q147](#q147).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: Added evidence that AI grading tools can carry hidden bias, plus new work on how teachers evaluate AI lesson plans and on feedback tools that avoid over-reliance; existing content tightened and reorganised. [(2,127 → 2,236 words · 3 new sources)]{.small}
 
 ### [Q079](#q079 "Link to this question") What are the current best practices for designing AI-resilient and AI-inclusive assignments and assessments? {#q079}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -8109,9 +9051,17 @@ Sources: [\[SRC-039\]](#src-039) [\[SRC-343\]](#src-343) [\[SRC-273\]](#src-273)
 
 **Related questions:** [Q265](#q265), [Q088](#q088), [Q147](#q147), [Q231](#q231), [Q359](#q359)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the error-correction redesign across other disciplines, comparative studies of the four-pillar framework's effect on assessment validity, longitudinal evidence, and tests against more capable language models, along with institutional decisions on detector use, could overturn or qualify these conclusions.
+-   *Indicators to monitor:* published comparative studies testing the four pillars against assessment validity; replications of the biorobotics error-correction redesign in other subjects; re-runs of heuristic model testing as systems change; outcomes from co-designed AI-use policies; revisions to international baccalaureate scenario guidance; vendor claims checked against independent research.
+-   *Related questions:* [Q147](#q147), [Q265](#q265), [Q088](#q088), [Q231](#q231).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured: flags the four-pillar framework as unvalidated, adds error-correction field experiment, student policy co-design, UDL equity considerations, teacher-readiness and faculty-disagreement evidence, and cross-references [Q147](#q147), [Q265](#q265), [Q088](#q088), [Q231](#q231). [(885 → 2,059 words · 6 new sources)]{.small}
 
 ### [Q081](#q081 "Link to this question") How should students use AI as a study partner in ways that demonstrably strengthen rather than weaken their learning? {#q081}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -8165,9 +9115,17 @@ Sources: [\[SRC-1097\]](#src-1097) [\[SRC-248\]](#src-248) [\[SRC-239\]](#src-23
 
 **Related questions:** [Q085](#q085), [Q088](#q088), [Q078](#q078), [Q079](#q079), [Q082](#q082)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications and longer or multi-country trials comparing purpose-built tutors with general chatbots, especially studies that test retention after the tool is removed, could change these conclusions. So could policy decisions on the access terms the answer discusses.
+-   *Indicators to monitor:* replication of the Turkish no-AI retention gap; longer or larger trials beyond the exploratory UK LearnLM study; learning outcomes for general chatbots rather than purpose-built tutors; measured learning, not just perception, in the India dental and Kuwait nursing samples
+-   *Related questions:* [Q030](#q030), [Q083](#q083), [Q088](#q088).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds recent survey and mixed-methods studies of student AI use in writing, language learning and trust, clarifies their descriptive limits, and adds cross-references to disclosure and equitable access. [(1,921 → 2,410 words · 5 new sources)]{.small}
 
 ### [Q082](#q082 "Link to this question") What should students know about the limits, failure modes, and biases of AI systems before trusting their outputs? {#q082}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -8221,9 +9179,17 @@ Sources: [\[SRC-168\]](#src-168) [\[SRC-064\]](#src-064) [\[SRC-1389\]](#src-138
 
 **Related questions:** [Q359](#q359), [Q086](#q086), [Q147](#q147), [Q078](#q078), [Q079](#q079)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the arXiv and ScienceDirect student-understanding studies; multi-language output-quality audits covering tools used in multilingual learning, such as the Ghanaian setting; fairness audits of similarity-based scoring models like the eastern Turkish mitosis and meiosis model; and policy decisions on verification requirements.
+-   *Indicators to monitor:* new audits of whether output quality differs across languages; replications of student mental-model findings beyond the reported samples; classroom evidence on whether retrieval-augmented or low-temperature settings reduce fabricated citations; fairness evaluations of similarity-based misconception scoring; evaluation benchmarks that reward acknowledged uncertainty over confident guessing.
+-   *Related questions:* [Q081](#q081), [Q249](#q249), [Q083](#q083), [Q218](#q218).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to house length and structure, integrating four recent studies (Yoon et al., Hershkovitz et al., EL Idrissi and Alami, Konu Kadirhanoğulları, plus Tabiri et al.) with stated limits, and adding cross-references to [Q081](#q081), [Q083](#q083), [Q218](#q218), [Q249](#q249). [(919 → 2,071 words · 5 new sources)]{.small}
 
 ### [Q083](#q083 "Link to this question") How should students disclose and document their AI use in academic work, and how can they build integrity habits that also serve them professionally? {#q083}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 10 citations · 10 sources · 5 cross-references
 
@@ -8299,9 +9265,17 @@ Sources: [\[SRC-1334\]](#src-1334) [\[SRC-488\]](#src-488) [\[SRC-456\]](#src-45
 
 **Related questions:** [Q078](#q078), [Q085](#q085), [Q086](#q086), [Q147](#q147), [Q017](#q017)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of Qu and Wang's single-institution Singaporean study, multi-country and longitudinal studies testing whether disclosure requirements change honesty, a verified study of the fairness premise, and institutional policy decisions that harmonise disclosure definitions across departments would change these conclusions.
+-   *Indicators to monitor:* compliance gap findings beyond single-institution samples; evidence that granular disclosure frameworks improve learning or honesty; reliability tests of AI use logs; scarcity of guidance in creative disciplines; bias and transparency findings for detection systems; consistency of disclosure definitions across departments
+-   *Related questions:* [Q147](#q147), [Q101](#q101), [Q081](#q081).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 815 to about 2132 words in heading-free sections, adding 3 recent peer-reviewed sources while keeping the earlier text and its sources. [(815 → 2,132 words · 3 new sources · 7 sources replaced)]{.small}
 
 ### [Q084](#q084 "Link to this question") What practical steps allow school and university leaders to move from prohibition or paralysis to structured adoption — a realistic implementation roadmap? {#q084}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -8369,9 +9343,17 @@ Sources: [\[SRC-173\]](#src-173) [\[SRC-548\]](#src-548) [\[SRC-964\]](#src-964)
 
 **Related questions:** [Q078](#q078), [Q079](#q079), [Q081](#q081), [Q082](#q082), [Q083](#q083)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent controlled comparisons of this roadmap against alternative approaches, replications of the small Kim and Ghamrawi et al. studies in other samples, multi-country longitudinal evaluations of governance and pilot outcomes, and national policy decisions on procurement or data rules that set school-level options would all change these conclusions.
+-   *Indicators to monitor:* controlled comparisons testing structured adoption against alternatives; new studies ranking governance clarity against other predictors of implementation success; replications of Kim's US K-12 acceptance findings across leader and teacher groups; updates to UNESCO and OECD guidance on governance and evaluation; national procurement or data policy changes affecting school decisions
+-   *Related questions:* [Q265](#q265), [Q087](#q087), [Q088](#q088), [Q231](#q231).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 782 to about 2184 words in heading-free sections, adding 2 recent peer-reviewed sources while keeping the earlier text and its sources. [(782 → 2,184 words · 2 new sources · 6 sources replaced)]{.small}
 
 ### [Q085](#q085 "Link to this question") How should institutions structure professional development so teachers gain real AI competence rather than one-off training? {#q085}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -8425,9 +9407,17 @@ Sources: [\[SRC-2267\]](#src-2267) [\[SRC-2268\]](#src-2268) [\[SRC-571\]](#src-
 
 **Related questions:** [Q088](#q088), [Q081](#q081), [Q083](#q083), [Q086](#q086), [Q032](#q032)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that would change these conclusions includes independent replications of the small descriptive and correlational studies, multi-country longitudinal work testing whether self-regulated learning mediates AI use and competence, empirical validation of the AI CFT's three-level progression, and formal evaluations of job-embedded programmes.
+-   *Indicators to monitor:* replications of the Zhou, Yang and Chen self-regulated learning pathway beyond China and physical education; tests of whether AI CFT levels match observed teacher learning; outcome studies of AI-focused professional learning communities; uptake of micro-credentials and structured digital standards; national strategies adopting the AI CFT
+-   *Related questions:* [Q231](#q231), [Q254](#q254), [Q217](#q217), [Q356](#q356), [Q088](#q088).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added evidence on subject-specific teacher training, professional role adaptation, AI-personalised and at-scale professional development, and low-income contexts, with clearer limits on each study, and new links to classroom governance and teacher agency. [(1,818 → 2,261 words · 5 new sources)]{.small}
 
 ### [Q086](#q086 "Link to this question") How can schools communicate with and involve parents and communities in decisions about AI use? {#q086}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -8491,9 +9481,17 @@ Sources: [\[SRC-1004\]](#src-1004) [\[SRC-192\]](#src-192) [\[SRC-1336\]](#src-1
 
 **Related questions:** [Q082](#q082), [Q083](#q083), [Q085](#q085), [Q150](#q150), [Q078](#q078)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New longitudinal or multi-country studies that directly survey parents, including whether information about specific AI tools causally shifts concern; independent replications of the Lebanese, Chinese and Catalan findings; and policy decisions on AI governance of the kind the OECD and UNESCO discuss.
+-   *Indicators to monitor:* parent-specific surveys repeating the Pew 2024 items over time; comparative evaluations of multi-channel or participatory communication with AI-specific outcomes; replications of the 2026 privacy, equity and relationship findings with family samples; updates to OECD and UNESCO guidance on community engagement
+-   *Related questions:* [Q082](#q082), [Q150](#q150), [Q201](#q201).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened the answer with recent peer-reviewed sources while keeping the earlier text and its sources. [(671 → 2,065 words · 2 new sources · 6 sources replaced)]{.small}
 
 ### [Q087](#q087 "Link to this question") What technical and organizational safeguards (age gates, data controls, human oversight, escalation paths) should any classroom AI deployment include? {#q087}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -8535,9 +9533,17 @@ Sources: [\[SRC-583\]](#src-583) [\[SRC-1089\]](#src-1089) [\[SRC-484\]](#src-48
 
 **Related questions:** [Q150](#q150), [Q231](#q231), [Q359](#q359), [Q078](#q078), [Q079](#q079)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Systematic evaluations showing whether bundles of safeguards reduce actual harm in classrooms rather than just meeting compliance requirements; independent multi-site studies of deployed tools; school-based research testing whether workplace findings on algorithmic bias transfer to grading or behaviour flagging; and revisions to the EU AI Act, DfE, CNIL or ICO guidance.
+-   *Indicators to monitor:* systematic classroom evaluations measuring harm outcomes rather than compliance; school-based studies of algorithmic bias in grading or behaviour flagging; revisions to DfE generative AI guidance, ICO age-appropriate design guidance or CNIL education guidance; EU AI Act implementation decisions on high-risk educational systems; empirical follow-ups to Wittig McPhee and Jerowsky (2025) beyond university classrooms
+-   *Related questions:* [Q150](#q150), [Q231](#q231), [Q359](#q359), [Q078](#q078), [Q079](#q079).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened the answer with recent peer-reviewed sources while keeping the earlier text and its sources. [(665 → 2,007 words · 4 new sources · 3 sources replaced)]{.small}
 
 ### [Q088](#q088 "Link to this question") How can educators and institutions with minimal budgets or infrastructure still give students equitable access to AI-supported learning? {#q088}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -8625,9 +9631,17 @@ Sources: [\[SRC-506\]](#src-506) [\[SRC-572\]](#src-572) [\[SRC-1063\]](#src-106
 
 **Related questions:** [Q085](#q085), [Q079](#q079), [Q081](#q081), [Q230](#q230), [Q359](#q359)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence from independent replications, longitudinal or multi-country studies in low-income and low-resource settings, and trials showing whether grounded tools like DentQA improve learning rather than retrieval would change these conclusions.
+-   *Indicators to monitor:* replications of the Güler and Al-Raimi surveys in lower-resource samples; evaluations of small open models on narrow educational tasks; learning-outcome results for grounded tools versus retrieval alone; inclusive-design and data-protection terms in procurement; adoption of ECALAM or integrated AI-ethics teacher-preparation frameworks
+-   *Related questions:* [Q082](#q082), [Q085](#q085), [Q111](#q111), [Q235](#q235).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer with evidence on low-income contexts, teacher capability, grounded AI tools, and governance, added a disputed section on whether access itself can harm learning, and added cross-references. [(827 → 2,279 words · 9 new sources)]{.small}
 
 ### [Q147](#q147 "Link to this question") What should a teacher do on first encountering AI-written student work? {#q147}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -8695,9 +9709,17 @@ Sources: [\[SRC-792\]](#src-792) [\[SRC-050\]](#src-050) [\[SRC-953\]](#src-953)
 
 **Related questions:** [Q078](#q078), [Q079](#q079), [Q082](#q082), [Q083](#q083), [Q081](#q081)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent controlled studies measuring detector false-positive rates across writing populations, especially non-native English speakers, would change the conclusions; so would replications of Fisk (2024), longitudinal or multi-country studies of teacher-led integrity processes, and revised institutional or national policy such as New Zealand's Ministry of Education guidance.
+-   *Indicators to monitor:* publication of controlled studies replacing the unsourced 5% to 30% false-positive range; changes in OpenAI, Cornell or Online Learning Consortium guidance on classifier use; revisions to New Zealand Ministry of Education NCEA generative AI guidance; further Education Week reporting on AI-related family complaints.
+-   *Related questions:* [Q102](#q102), [Q265](#q265), [Q083](#q083), [Q078](#q078).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, attributing false-positive figures cautiously. Added Fisk (2024) on stylistic detection limits, studies of fairness, rapport, curriculum and teacher preparation, cross-references, and plainly stated disagreements. [(865 → 2,147 words · 8 new sources)]{.small}
 
 ### [Q150](#q150 "Link to this question") What guidance exists for parents deciding which AI use is appropriate at home, by age? {#q150}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -8775,9 +9797,17 @@ Sources: [\[SRC-757\]](#src-757) [\[SRC-1342\]](#src-1342) [\[SRC-686\]](#src-68
 
 **Related questions:** [Q086](#q086), [Q087](#q087), [Q078](#q078), [Q079](#q079), [Q081](#q081)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new outcome research conducted inside family homes, independent replications of the age-banded frameworks, and longitudinal or multi-country studies of children's AI use would change the conclusions, as would revisions to UNESCO's age-13 recommendation, FTC or COPPA enforcement, or the school-policy alignment discussed here.
+-   *Indicators to monitor:* home-based outcome studies on age-banded use; revisions to UNESCO's age-13 recommendation; FTC follow-up on AI companion chatbot inquiry; New Zealand Ministry guidance on parental permission under 18; platform minimum-age changes; school policies diverging from household rules
+-   *Related questions:* [Q087](#q087), [Q337](#q337), [Q081](#q081), [Q083](#q083), [Q078](#q078), [Q086](#q086), [Q057](#q057).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Adds recent work on state K-12 AI policy, teachers' AI literacy, and AI's decoupling of assessment from thinking, and clarifies how UNESCO's age floor differs from capacity-based guidance. Converts all lists into running prose. [(1,949 → 2,376 words · 4 new sources)]{.small}
 
 ### [Q231](#q231 "Link to this question") What classroom-level governance practices enable teachers to implement AI policy consistently and pedagogically? {#q231}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -8831,9 +9861,17 @@ Sources: [\[SRC-1188\]](#src-1188) [\[SRC-1335\]](#src-1335) [\[SRC-2216\]](#src
 
 **Related questions:** [Q265](#q265), [Q079](#q079), [Q087](#q087), [Q071](#q071), [Q078](#q078)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal or multi-country studies that directly measure implementation consistency of task-level permissions, approved tool lists, and disclosure rules, since current evidence is single-course perception studies and none measures consistency directly; revised US state guidance or UNESCO updates could also shift the conclusions.
+-   *Indicators to monitor:* direct measures of cross-teacher consistency in AI rules within institutions; replications of single-course perception studies with comparative designs; shifts in coverage of monitoring and stakeholder trust in state AI guidance; expanded reviews beyond Aljemely's 10 teacher-training studies; evidence on teachers' AI knowledge from Latin America, Malawi, and South Africa; revisions to UNESCO's human-centred pedagogical guidance
+-   *Related questions:* [Q079](#q079), [Q265](#q265), [Q147](#q147), [Q085](#q085), [Q235](#q235).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: Adds recent studies of how teachers interpret and negotiate AI and other policies, ethics-inclusive teacher knowledge frameworks, a review of classroom generative AI uses, and a caution that over-regulation can breed mere compliance. [(2,318 → 2,641 words · 6 new sources)]{.small}
 
 ### [Q265](#q265 "Link to this question") How should a school write, implement, and keep current an AI acceptable-use policy that remains meaningful as technology and institutional practice evolve? {#q265}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -8897,9 +9935,17 @@ Sources: [\[SRC-1050\]](#src-1050) [\[SRC-1286\]](#src-1286) [\[SRC-1461\]](#src
 
 **Related questions:** [Q231](#q231), [Q079](#q079), [Q071](#q071), [Q078](#q078), [Q081](#q081)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal or multi-country studies showing whether school AI policies cause greater use, whether the principal-teacher readiness gap holds more widely, and whether age-differentiated rules work; revisions to UNESCO or UK Department for Education guidance would also matter.
+-   *Indicators to monitor:* replication of the Gallup and Walton policy-use association with causal designs; narrowing of the principal-teacher confidence gap in Kim's U.S. sample; adoption of the AI Assessment Scale by schools; revisions to the UK Department for Education policy paper; discipline and distrust linked to AI-detection tools in CDT-style reporting
+-   *Related questions:* [Q235](#q235), [Q084](#q084), [Q079](#q079), [Q231](#q231), [Q186](#q186).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added recent evidence on gaps between leaders' and teachers' AI readiness, AI as a mediator of how policies are interpreted, and governance risks of staff and administrative AI use, while retaining all earlier content. [(2,404 → 2,685 words · 4 new sources)]{.small}
 
 ### [Q359](#q359 "Link to this question") How can education systems prevent AI from compounding global digital divides across bandwidth, language, and Indigenous data sovereignty? {#q359}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -8965,6 +10011,8 @@ Sources: [\[SRC-2725\]](#src-2725) [\[SRC-2380\]](#src-2380) [\[SRC-2726\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* new longitudinal or multi-country studies showing whether AI adoption narrows or widens gaps between well-resourced and poorly resourced learners; independent replications of per-language performance differences; and policy decisions on procurement, language testing, or Indigenous data governance would change these conclusions.
+-   *Indicators to monitor:* vendor disclosures of performance across each language of instruction; procurement criteria on graceful degradation, offline use, and low-end devices; measured shifts toward English drafting in schools; adoption of care principles in institutional data-governance policy; new syntheses reporting equity outcomes rather than adoption alone
 -   *Related questions:* [Q014](#q014), [Q082](#q082), [Q088](#q088), [Q265](#q265), [Q329](#q329).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds a discussion of Indigenous pedagogy and community-shaped curriculum, new evidence on language-localisation limits and thin global governance evidence, and 'see also' links to [Q174](#q174), [Q329](#q329) and [Q375](#q375). [(2,119 → 2,459 words · 3 new sources)]{.small}
@@ -8976,6 +10024,8 @@ Sources: [\[SRC-2725\]](#src-2725) [\[SRC-2380\]](#src-2380) [\[SRC-2726\]](#src
 ### [Q089](#q089 "Link to this question") How should the effectiveness of an AI intervention in education be measured — what outcomes, over what timescales, against what baselines? {#q089}
 
 **Scope:** How the effectiveness of AI in education should be measured. What the meta-analyses actually find is treated in [Q263](#q263).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -9037,9 +10087,17 @@ Sources: [\[SRC-1833\]](#src-1833) [\[SRC-1097\]](#src-1097) [\[SRC-243\]](#src-
 
 **Related questions:** [Q091](#q091), [Q154](#q154), [Q090](#q090), [Q092](#q092), [Q093](#q093)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Harvard physics and Eedi tutoring trials, delayed follow-up testing months after the intervention, multi-site studies beyond single courses or schools, and independent validation of usage analytics against learning outcomes would change these conclusions.
+-   *Indicators to monitor:* persistence of the Harvard and Eedi gains at later follow-up; retention results for on-demand versus regulated tutor access; subgroup effects by prior achievement, income, language and disability; independent validation of time-on-platform dashboards against learning; pre-registered outcomes and active-control baselines in new evaluations.
+-   *Related questions:* [Q093](#q093), [Q154](#q154), [Q155](#q155), [Q239](#q239), [Q263](#q263).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: This revision adds a small dental-education perception study, an argument that AI decouples assessment performance from thinking, and evidence on individual differences in AI outcomes. It sharpens the guidance on equity and retention testing, and correctly attributes the Harvard trial. [(1,945 → 2,213 words · 3 new sources)]{.small}
 
 ### [Q090](#q090 "Link to this question") What standards of evidence should decision makers demand from edtech vendors before adopting AI products at scale? {#q090}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -9097,9 +10155,17 @@ Sources: [\[SRC-530\]](#src-530) [\[SRC-1352\]](#src-1352) [\[SRC-529\]](#src-52
 
 **Related questions:** [Q239](#q239), [Q391](#q391), [Q089](#q089), [Q091](#q091), [Q092](#q092)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of rcts in settings resembling typical schools; multi-country or longitudinal studies of ai edtech learning outcomes; evaluations using external, validated assessments rather than product-generated measures; and evidence on how the 2026 federal guidance changes district procurement could alter these conclusions.
+-   *Indicators to monitor:* uptake of the 2026 department of education letter in district procurement rules; shifts from peer recommendations toward independent evidence in district surveys; share of vendor studies with pre-registration and disclosed funding; third-party quality badges linked to learning outcomes; esSA tier reached by ai product claims
+-   *Related questions:* [Q094](#q094), [Q154](#q154), [Q239](#q239), [Q093](#q093).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 749 to about 2219 words in heading-free sections, adding 2 recent peer-reviewed sources while keeping the earlier text and its sources. [(749 → 2,219 words · 2 new sources · 4 sources replaced)]{.small}
 
 ### [Q091](#q091 "Link to this question") How can institutions monitor for unintended effects of AI — skill atrophy, dependency, equity gaps — that standard metrics miss? {#q091}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -9177,9 +10243,17 @@ Sources: [\[SRC-698\]](#src-698) [\[SRC-1205\]](#src-1205) [\[SRC-821\]](#src-82
 
 **Related questions:** [Q089](#q089), [Q092](#q092), [Q090](#q090), [Q093](#q093), [Q094](#q094)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the cited studies, longitudinal and multi-country studies that use unassisted outcome measures, and policy decisions on AI use in assessment could change these conclusions, since the answer describes the current evidence as young, cross-sectional, self-reported or conceptual.
+-   *Indicators to monitor:* proportion of unassisted attempts over time; time-to-first-help-request; error patterns on unassisted assessments; disaggregated trajectories by income, race, language, disability and prior achievement; teacher reports of students unable to start tasks or of uniformly fluent but shallow work; gaps between self-reported confidence and unassisted performance
+-   *Related questions:* [Q154](#q154), [Q094](#q094), [Q092](#q092).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections that add evidence on correlational designs, qualitative methods, AI and ability divides, disputed disability effects, gender and low-income contexts, and static assurance limits, with cross-references to [Q154](#q154), [Q094](#q094) and [Q092](#q092). [(882 → 2,045 words · 8 new sources)]{.small}
 
 ### [Q092](#q092 "Link to this question") What is known about the longitudinal effects of sustained AI use on learners, and how should long-term studies be designed and tracked? {#q092}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -9253,9 +10327,17 @@ Sources: [\[SRC-097\]](#src-097) [\[SRC-824\]](#src-824) [\[SRC-1382\]](#src-138
 
 **Related questions:** [Q015](#q015), [Q091](#q091), [Q154](#q154), [Q238](#q238), [Q239](#q239)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent longitudinal and multi-country studies with prospective cohorts and randomized or quasi-experimental assignment, along with direct multi-year comparisons of adaptive versus open-ended AI regimes, could change these conclusions; so could replications of the ELQN, Michigan Virtual and Wharton findings.
+-   *Indicators to monitor:* independent replications of ELQN and Michigan Virtual findings; follow-up tests of unassisted performance after AI withdrawal; randomly assigned or matched comparison sections; reported attrition and comparison-group details; tracking of dependency and skill atrophy beyond completion metrics; developmental-stage comparisons of children and young adults
+-   *Related questions:* [Q239](#q239), [Q053](#q053), [Q091](#q091), [Q015](#q015), [Q245](#q245).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 909 to about 2034 words in heading-free sections, adding 6 recent peer-reviewed sources while keeping the earlier text and its sources. [(909 → 2,034 words · 6 new sources)]{.small}
 
 ### [Q093](#q093 "Link to this question") How should learning analytics generated by AI systems be interpreted, validated, and protected from misuse in student evaluation? {#q093}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -9329,9 +10411,17 @@ Sources: [\[SRC-888\]](#src-888) [\[SRC-889\]](#src-889) [\[SRC-890\]](#src-890)
 
 **Related questions:** [Q155](#q155), [Q238](#q238), [Q089](#q089), [Q090](#q090), [Q091](#q091)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of validation studies across regions, longitudinal evidence on model stability over cohorts and platforms, randomised comparisons reporting effect direction and size, and governance decisions on post-launch review would change these conclusions.
+-   *Indicators to monitor:* calibration and subgroup performance of deployed risk models; re-validation after cohort or platform change; effect sizes and attrition in randomised comparisons; human-AI agreement on validated quality scales; post-launch governance reviews; student awareness surveys
+-   *Related questions:* [Q238](#q238), [Q239](#q239), [Q256](#q256), [Q275](#q275), [Q229](#q229), [Q012](#q012).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: This revision adds a scoping review showing uneven evidence across emerging regions and a small randomised trial of AI feedback. It also adds a study of pedagogical alternatives to surveillance and a cross-reference on agentic AI and integrity. [(2,058 → 2,365 words · 3 new sources)]{.small}
 
 ### [Q094](#q094 "Link to this question") What benchmarks and audits exist for evaluating the pedagogical quality, safety, and bias of educational AI models themselves? {#q094}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 10 citations · 10 sources · 5 cross-references
 
@@ -9373,9 +10463,17 @@ Sources: [\[SRC-049\]](#src-049) [\[SRC-347\]](#src-347) [\[SRC-363\]](#src-363)
 
 **Related questions:** [Q239](#q239), [Q168](#q168), [Q023](#q023), [Q069](#q069), [Q075](#q075)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of scenario audits across models and decision types, multi-level bias studies varying several attributes at once, and studies showing whether annotator background shapes educational labels could change these conclusions, as could binding policy decisions such as the U.S. Department of Education's Office for Civil Rights guidance.
+-   *Indicators to monitor:* independent replications of paired-testing audits beyond award selection; published tests for multi-level bias that vary several attributes together; educational benchmarks reporting annotator demographics and education levels; disparate-impact metrics reported in model cards; formal Office for Civil Rights rules on AI decisions in federally funded institutions; evidence that scenario audit results predict bias in live deployment.
+-   *Related questions:* [Q154](#q154), [Q238](#q238), [Q023](#q023), [Q239](#q239).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, adding evidence on Baldwin's audit framework, annotator bias, sector-specific evaluation frameworks and pedagogical integrity, plus clearer caveats on metric conflicts, regulatory sourcing and the limits of the Eedi trial. [(883 → 2,151 words · 5 new sources)]{.small}
 
 ### [Q154](#q154 "Link to this question") How can learning gains from AI be measured without relying on the tool that produced them? {#q154}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -9421,9 +10519,17 @@ Sources: [\[SRC-1097\]](#src-1097) [\[SRC-239\]](#src-239) [\[SRC-1128\]](#src-1
 
 **Related questions:** [Q391](#q391), [Q089](#q089), [Q092](#q092), [Q155](#q155), [Q238](#q238)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of the Harvard and UK trials across subjects, age groups and implementation conditions, plus longitudinal studies testing whether gains persist after a washout period, would change these conclusions; so would multi-country studies of far-transfer outcomes.
+-   *Indicators to monitor:* share of trials in the PubMed Central systematic review using independent post-tests rather than in-platform scores; washout-period studies reporting retained gains; far-transfer results on novel problems in later topics; perceived-learning studies paired with independent instruments; teacher-regulated AI policy decisions.
+-   *Related questions:* [Q155](#q155), [Q089](#q089), [Q094](#q094), [Q238](#q238), [Q024](#q024), [Q239](#q239).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, kept every original claim, distinguished perceived from measured gains and tool audits from learning measurement, added recent studies, and connected the argument to [Q089](#q089), [Q094](#q094), [Q155](#q155), [Q238](#q238), [Q239](#q239) and [Q024](#q024). [(930 → 2,214 words · 6 new sources)]{.small}
 
 ### [Q155](#q155 "Link to this question") What does it mean, methodologically, to assess a human-AI pair rather than an individual? {#q155}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 5 cross-references
 
@@ -9479,9 +10585,17 @@ Sources: [\[SRC-2184\]](#src-2184) [\[SRC-2305\]](#src-2305) [\[SRC-593\]](#src-
 
 **Related questions:** [Q093](#q093), [Q154](#q154), [Q238](#q238), [Q005](#q005), [Q089](#q089)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the three-mode framework in classroom settings; longitudinal or multi-site studies showing whether AI partners or learners drift and change pair outcomes; empirical tests of complementary team performance in educational assessment; policy decisions on AI-free versus AI-permitted examinations; further work on performance decoupled from learning engagement.
+-   *Indicators to monitor:* classroom studies applying the replacement and team performance paradigms; use of the three-mode decision tree in assessment; validation of creativity metrics for human-AI outputs; evidence of continual-learning drift in AI tutoring partners; assessor methods for separating human from AI contribution
+-   *Related questions:* [Q370](#q370), [Q030](#q030), [Q230](#q230), [Q081](#q081).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds the extended-mind question of what counts as the assessed individual, links it to evidence that AI decouples performance from engagement, and incorporates new work on creativity metrics, literacy tracking and AI-use logging. Trimmed to meet the word limit. [(2,328 → 2,541 words · 4 new sources)]{.small}
 
 ### [Q238](#q238 "Link to this question") How reliable are AI-generated assessments and grades compared to human marking, and under what conditions do they diverge? {#q238}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -9531,9 +10645,17 @@ Sources: [\[SRC-1518\]](#src-1518) [\[SRC-1519\]](#src-1519) [\[SRC-1520\]](#src
 
 **Related questions:** [Q055](#q055), [Q092](#q092), [Q093](#q093), [Q154](#q154), [Q155](#q155)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications across model versions, multilingual and subgroup-reported studies that apply the ramineni and williamson criteria, longitudinal or multi-country studies of scoring stability, and policy decisions that restrict ai scoring to formative use would change these conclusions.
+-   *Indicators to monitor:* studies reporting quadratic weighted kappa against a human-human baseline; subgroup results for multilingual and under-represented learners; run-to-run score variation under controlled sampling; length correlation in absolute scores; score compression at scale extremes; institutional rules on high-stakes ai marking.
+-   *Related questions:* [Q239](#q239), [Q055](#q055), [Q155](#q155).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections, added recent design studies on AI-built assessments, auto-marking and dissertation marking frameworks with their evidential limits, and linked to related questions on feedback, methodology and human-AI assessment. [(2,089 → 2,430 words · 3 new sources)]{.small}
 
 ### [Q239](#q239 "Link to this question") What methodological standards should peer reviewers apply to studies of AI educational interventions to identify industry-funded bias and weak designs? {#q239}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -9587,9 +10709,17 @@ Sources: [\[SRC-1484\]](#src-1484) [\[SRC-1528\]](#src-1528) [\[SRC-1413\]](#src
 
 **Related questions:** [Q094](#q094), [Q090](#q090), [Q092](#q092), [Q089](#q089), [Q091](#q091)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of AI education trials using randomised assignment, independent outcome measures, and delayed retention tests; funding-disclosure evidence showing whether developer-commissioned effects exceed independent ones; and revisions to What Works Clearinghouse standards could alter these conclusions.
+-   *Indicators to monitor:* published AI education trials reporting funder and developer roles; share of AI studies using standardised or externally validated outcomes; studies reporting delayed retention tests; power analyses and preregistration rates; developer-commissioned versus independent effect size gaps; new editions of the What Works Clearinghouse handbook.
+-   *Related questions:* [Q092](#q092), [Q238](#q238), [Q094](#q094), [Q090](#q090).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Reorganised into six thematic sections, added risk-of-bias categories and guidance from medical and toxicology reviewing of AI research, flagged untested transfer to education, and added cross-references to related questions. [(2,033 → 2,321 words · 3 new sources)]{.small}
 
 ### [Q391](#q391 "Link to this question") What infrastructure would make evidence on AI in education trustworthy: preregistration, trial registries, replication, data access and independent funding? {#q391}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 4 cross-references
 
@@ -9657,6 +10787,8 @@ Disputed aspects
 
 ### [Q096](#q096 "Link to this question") What roles are autonomous AI agents beginning to play in education — as persistent tutors, course designers, or student proxies — and what new questions do they raise? {#q096}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 23 citations · 23 sources · 5 cross-references
 
 answer confidence medium · 0.73 · verbatim evidence for 89% of cited sources [(how this is computed)](#corrections)
@@ -9723,9 +10855,17 @@ Sources: [\[SRC-077\]](#src-077) [\[SRC-076\]](#src-076) [\[SRC-929\]](#src-929)
 
 **Related questions:** [Q100](#q100), [Q161](#q161), [Q097](#q097), [Q098](#q098), [Q099](#q099)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the Scientific Reports randomised trial, longitudinal and multi-country studies of whether agentic tutors erode self-regulated learning, and evaluations of the cited course-level and single-case designs would change these conclusions, as would policy decisions on agent accountability and transparency.
+-   *Indicators to monitor:* independent multi-site trials replicating the Scientific Reports tutor result; examination performance alongside self-reported motivation in course experiments; retention after 14 days in feedback trials; passive student reliance on AI-generated content; independent checks of vendor time-savings claims
+-   *Related questions:* [Q226](#q226).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This answer covers AI agents as proxies acting for students and institutions, and closes with the questions about learning, equity, teaching roles and accountability that cut across all three roles. [(2,446 → 2,524 words · 4 new sources)]{.small}
 
 ### [Q097](#q097 "Link to this question") What is known and unknown about AI in early childhood education, where developmental stakes are highest? {#q097}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -9791,9 +10931,17 @@ Sources: [\[SRC-176\]](#src-176) [\[SRC-622\]](#src-622) [\[SRC-325\]](#src-325)
 
 **Related questions:** [Q015](#q015), [Q245](#q245), [Q096](#q096), [Q098](#q098), [Q099](#q099)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent longitudinal studies following children from preschool into the primary years with measured AI exposure; independent replications of the small, short-term, often vendor-funded trials; studies isolating AI effects from general screen time; and policy decisions such as the district bans Oh-Young and Karlin describe.
+-   *Indicators to monitor:* new longitudinal cohorts measuring AI exposure from preschool onward; independent trials replicating reported benefits without vendor funding; studies separating AI effects from screen time; evidence on AI companions and attachment outcomes; equity data on who gains and who loses from AI use
+-   *Related questions:* [Q060](#q060), [Q330](#q330), [Q092](#q092), [Q015](#q015), [Q178](#q178), [Q077](#q077).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added evidence from other sectors on AI literacy, training evaluation, engineers' blind spots and ethical review, each flagged as non-early-childhood. Reorganised into six sections and added a cross-reference on play-based learning. [(1,946 → 2,305 words · 5 new sources)]{.small}
 
 ### [Q098](#q098 "Link to this question") How is AI reshaping special education and individualized support plans in practice, beyond its general accessibility promise? {#q098}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -9863,9 +11011,17 @@ Sources: [\[SRC-875\]](#src-875) [\[SRC-1323\]](#src-1323) [\[SRC-1772\]](#src-1
 
 **Related questions:** [Q099](#q099), [Q096](#q096), [Q097](#q097), [Q100](#q100), [Q160](#q160)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new controlled studies of student outcomes over meaningful periods, independent replications of IEP-drafting experiments using practising teachers and real caseloads, multi-system comparisons of the Wisconsin and Chinese survey findings, and policy decisions on administrative AI use would change these conclusions.
+-   *Indicators to monitor:* weekly and daily generative AI use among special educators; outcome evaluations of AAC, reading and writing tools; IEP goal quality in trials with practising teachers; evidence on AI shifting accommodation toward modification; administrative decision outcomes from AI-informed staff.
+-   *Related questions:* [Q035](#q035), [Q095](#q095), [Q360](#q360), [Q100](#q100).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Trimmed the draft to bring it under the 2350-word limit by removing redundant elaborations (on the promise framing, the AAC, NAEP, Coh-Metrix, Montebello and TAM details, and several restated caveats) while keeping all sources, citations, cross-references, voice and arguments intact. [(1,855 → 2,314 words · 4 new sources)]{.small}
 
 ### [Q099](#q099 "Link to this question") How is AI transforming informal and out-of-school learning — self-teaching, homeschooling, communities of practice, and family learning? {#q099}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -9925,9 +11081,17 @@ Sources: [\[SRC-1341\]](#src-1341) [\[SRC-2538\]](#src-2538) [\[SRC-2539\]](#src
 
 **Related questions:** [Q098](#q098), [Q086](#q086), [Q096](#q096), [Q097](#q097), [Q100](#q100)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New direct studies of self-taught, homeschooled and family learners outside formal classrooms, independent replications of the Duan and Wang autonomy findings beyond university courses, longitudinal or multi-country work, and policy decisions on homeschooling and AI use beyond the United States would change these conclusions.
+-   *Indicators to monitor:* direct studies set in kitchens, libraries, makerspaces, online forums or family living rooms; whether learners' independence gains hold without AI feedback; homeschooling and micro-school rules outside the United States and their treatment of AI tools; parental and family preferences for regulated AI use
+-   *Related questions:* [Q226](#q226), [Q098](#q098), [Q371](#q371), [Q161](#q161), [Q360](#q360).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added forty-year homeschooling outcome evidence (framed as associations), Israeli graduate research and a micro-school leadership study, noted that non-U.S. regulation evidence remains absent, and added cross-references on data law and homeschooling regulation. [(2,444 → 2,669 words · 3 new sources)]{.small}
 
 ### [Q100](#q100 "Link to this question") What weak signals today — in research labs, startups, and experimental schools — most plausibly indicate what AI in education will look like in ten years? {#q100}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 25 citations · 25 sources · 5 cross-references
 
@@ -9981,9 +11145,17 @@ Sources: [\[SRC-2324\]](#src-2324) [\[SRC-2325\]](#src-2325) [\[SRC-3322\]](#src
 
 **Related questions:** [Q096](#q096), [Q161](#q161), [Q097](#q097), [Q098](#q098), [Q099](#q099)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications and controlled evaluations showing whether persistence improves learning beyond content or practice time, classroom evidence for embodied and multimodal systems, educational evidence for neurotechnology, longitudinal or multi-country studies, and European regulatory decisions on high-risk classification and emotion recognition in education would change these conclusions.
+-   *Indicators to monitor:* verifiable, peer-reviewed comparisons of persistent-tutor and session-based systems; classroom evaluations of embodied and multimodal systems; bibliometric growth moving beyond attention to demonstrated effect; K-12 studies covering younger children; retention, consent and access rules for longitudinal learner models; teacher implementation rates in rural Catalan schools
+-   *Related questions:* [Q097](#q097), [Q365](#q365), [Q360](#q360), [Q387](#q387), [Q226](#q226), [Q159](#q159), [Q381](#q381), [Q099](#q099).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added embodied AI, neurotechnology and a sharper treatment of persistent memory as weak signals, new cross-references, and recent reviews on K-12 coverage, agency, ethics, assessment policy and research-writing disclosure. Trimmed redundant phrasing across sections to bring length under 2699 words while keeping all sources cited. [(2,449 → 2,646 words · 8 new sources)]{.small}
 
 ### [Q160](#q160 "Link to this question") What would it mean for education if AI capability plateaus rather than continues to accelerate? {#q160}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -10047,9 +11219,17 @@ Sources: [\[SRC-300\]](#src-300) [\[SRC-908\]](#src-908) [\[SRC-2184\]](#src-218
 
 **Related questions:** [Q096](#q096), [Q097](#q097), [Q098](#q098), [Q099](#q099), [Q100](#q100)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the long-horizon execution and inference-time compute findings, multi-country or longitudinal studies of AI literacy and career optimism, outcome evaluations of curricular adaptations, and policy decisions on protecting human competences would change this answer's conclusions.
+-   *Indicators to monitor:* benchmark performance on standard evaluations flattening or re-accelerating; gains from reinforcement learning, inference-time compute and distillation; per-step reliability versus completed task length; semester-by-semester literacy changes after curricular activities; exclusion rates in AI anxiety surveys
+-   *Related questions:* [Q030](#q030), [Q230](#q230), [Q155](#q155), [Q366](#q366), [Q367](#q367).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds the continued-acceleration scenario and decision rules for acting under uncertainty. Brings in newer work on assessment decoupling, literacy programme evaluation, longitudinal marking design, a systematic review and environmental ethics. [(2,445 → 2,820 words · 6 new sources)]{.small}
 
 ### [Q161](#q161 "Link to this question") What emerging risks — model collapse, synthetic-content saturation, data exhaustion — bear directly on education? {#q161}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -10113,9 +11293,17 @@ Sources: [\[SRC-570\]](#src-570) [\[SRC-215\]](#src-215) [\[SRC-856\]](#src-856)
 
 **Related questions:** [Q096](#q096), [Q100](#q100), [Q097](#q097), [Q098](#q098), [Q099](#q099)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of accumulate-versus-replace experiments at commercial scale; updated Epoch AI exhaustion projections under different overtraining and data-quality assumptions; multi-country audits of educational AI outputs across linguistic communities; policy decisions on vendor data curation and retention.
+-   *Indicators to monitor:* updated Epoch AI estimates of when high-quality human text runs out; developer disclosures of synthetic versus proprietary data use in training; replication results for collapse under replace versus accumulate conditions; systematic audits of educational AI outputs for minority-language and local-knowledge coverage; vendor practices for retaining and curating human-written data
+-   *Related questions:* [Q160](#q160), [Q351](#q351), [Q384](#q384), [Q099](#q099), [Q100](#q100).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds schools' duty to preserve and curate the human-written record as a safeguard against model collapse, and adds evidence that trust drives AI adoption. Also adds a multi-level governance model and new cross-references. Converts all bulleted lists into continuous prose. [(2,370 → 2,739 words · 3 new sources)]{.small}
 
 ### [Q360](#q360 "Link to this question") How do the EU AI Act's high-risk classification of educational AI (Annex III) and its prohibition of emotion recognition in education (Article 5(1)(f)) interact with FERPA, COPPA and the GDPR in governing student data and AI systems? {#q360}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 4 cross-references
 
@@ -10177,6 +11365,8 @@ Sources: [\[SRC-1421\]](#src-1421) [\[SRC-1511\]](#src-1511) [\[SRC-1318\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* new evidence that would change these conclusions includes independent empirical tests of whether conformity processes capture developmental and distributive harms, multi-country studies of how member states implement Annex III and Article 5(1)(f), and regulatory decisions defining whether engagement or attention inferences count as emotion inference.
+-   *Indicators to monitor:* court or regulator rulings defining emotion inference and the medical or safety exception; tests of the cognitive debt argument beyond conceptual work; sector frameworks for institutional self-assessment of algorithmic assessment; multi-setting applicability studies of governance checklists; member-state choices on the Article 8 consent age.
 -   *Related questions:* [Q097](#q097), [Q098](#q098), [Q101](#q101), [Q276](#q276).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This answer explains how the EU AI Act's high-risk rules and classroom emotion-recognition ban add to, rather than replace, GDPR, FERPA and COPPA protections for student data. [(2,130 → 2,311 words · 3 new sources)]{.small}
@@ -10192,6 +11382,8 @@ Sources: [\[SRC-1421\]](#src-1421) [\[SRC-1511\]](#src-1511) [\[SRC-1318\]](#src
 13 questions · 201 citations · 178 unique sources · 68 cross-references
 
 ### [Q162](#q162 "Link to this question") How can schools establish the provenance of the teaching materials they use, now that AI-generated content is indistinguishable in form from authored content? {#q162}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -10259,9 +11451,17 @@ Sources: [\[SRC-2069\]](#src-2069) [\[SRC-2515\]](#src-2515) [\[SRC-2129\]](#src
 
 **Related questions:** [Q168](#q168), [Q164](#q164), [Q163](#q163), [Q241](#q241), [Q384](#q384)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New systematic evidence on how often school materials carry AI disclosures or Content Credentials, empirical tests of watermarking and signed provenance in classrooms, and multi-country studies of generated educational content could change these conclusions, as could fuller mandatory disclosure under the EU AI Act's Article 50.
+-   *Indicators to monitor:* adoption rates of Content Credentials in educational publishing and classroom tools; reported use of AI in classroom materials and whether it is disclosed; independent replications of watermarking and provenance tests in schools; EU AI Act Article 50 implementation by providers; C2PA specification revisions
+-   *Related questions:* [Q164](#q164), [Q168](#q168), [Q166](#q166).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds evidence that school leadership of AI remains unsettled, an opinion piece on institutional responsibility for curriculum, and a conceptual governance architecture. It also reorganises the answer into six connected sections and notes study limits. [(1,951 → 2,374 words · 4 new sources)]{.small}
 
 ### [Q163](#q163 "Link to this question") To what extent are textbooks, worksheets, and reference works used in schools now AI-generated, and is this disclosed? {#q163}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -10313,9 +11513,17 @@ Sources: [\[SRC-2349\]](#src-2349) [\[SRC-2085\]](#src-2085) [\[SRC-2350\]](#src
 
 **Related questions:** [Q162](#q162), [Q164](#q164), [Q169](#q169), [Q241](#q241), [Q384](#q384)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new large-scale measurement of AI-generated content in textbooks, worksheets and reference works, disclosure audits of school publishers and teacher-resource platforms, replications of the civics lesson-plan study across other subjects and tools, or extension of publisher disclosure rules to school product lines would change these conclusions.
+-   *Indicators to monitor:* published prevalence estimates of AI-generated classroom materials; disclosure statements appearing in commercial school textbook lines; policy updates from publication ethics bodies extending to school-facing markets; teacher-resource platform terms requiring AI declarations; follow-up studies of the 310-plan civics corpus; bibliometric shifts toward provenance of classroom materials as a theme.
+-   *Related questions:* [Q272](#q272), [Q162](#q162), [Q164](#q164), [Q167](#q167), [Q166](#q166).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision reorganises the answer into seven connected sections and adds review evidence on AI-generated teaching content, ethical scholarship and content-generation infrastructure. It now notes the tension between claimed and observed pedagogical quality. [(1,839 → 2,233 words · 5 new sources)]{.small}
 
 ### [Q164](#q164 "Link to this question") What documented cases exist of AI-generated misinformation entering curricula or classroom materials? {#q164}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -10367,9 +11575,17 @@ Sources: [\[SRC-349\]](#src-349) [\[SRC-1232\]](#src-1232) [\[SRC-957\]](#src-95
 
 **Related questions:** [Q162](#q162), [Q163](#q163), [Q168](#q168), [Q205](#q205), [Q241](#q241)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that would change these conclusions includes audits of teaching materials actually in use, replications of the civics lesson-plan evaluation, multi-country studies tracing fabricated citations into curricula, and policy decisions on disclosing AI-generated textbooks and worksheets.
+-   *Indicators to monitor:* documented fabricated citations appearing in classroom handouts or textbooks; audits of AI-generated lesson plans for cognitive depth and cultural diversity; accuracy findings from the Armstrong and Kufta studies; revised National Science Teaching Association guidance; institutional disclosure rules for AI-generated classroom materials
+-   *Related questions:* [Q163](#q163), [Q244](#q244), [Q241](#q241), [Q162](#q162).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, attributing each case to its source and adding recent work on medical imagery, patient-education materials, AI-generated teaching cases, cultural flattening and Australian policy responses. [(845 → 2,033 words · 8 new sources)]{.small}
 
 ### [Q165](#q165 "Link to this question") How are school librarians and media specialists adapting their role to synthetic information environments? {#q165}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 10 citations · 10 sources · 5 cross-references
 
@@ -10429,9 +11645,17 @@ Sources: [\[SRC-296\]](#src-296) [\[SRC-060\]](#src-060) [\[SRC-062\]](#src-062)
 
 **Related questions:** [Q049](#q049), [Q168](#q168), [Q162](#q162), [Q163](#q163), [Q164](#q164)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent studies of school librarians, especially in K-12 settings, showing whether verification instruction changes student citation behaviour; replications of the twelve-librarian study across other national contexts; and revisions to the ACRL competencies or ALA AI guidance.
+-   *Indicators to monitor:* uptake of the ACRL AI competencies and EDUCAUSE ALTL framework in K-12 school library policy; outcome data on whether students verify citations before use; revisions to ALA guidance on transparency and opt-out; peer-reviewed studies of school librarians' integrity roles beyond university settings
+-   *Related questions:* [Q166](#q166), [Q167](#q167), [Q168](#q168), [Q169](#q169).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections; added recent studies on librarians and academic integrity, AI-related professional development, school leadership and metacognition; flagged the higher-education bias of the evidence; added cross-references to [Q166](#q166)-[Q169](#q169). [(850 → 2,037 words · 4 new sources)]{.small}
 
 ### [Q166](#q166 "Link to this question") What verification and source-evaluation skills should now be taught explicitly, and at what ages? {#q166}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -10487,9 +11711,17 @@ Sources: [\[SRC-1332\]](#src-1332) [\[SRC-204\]](#src-204) [\[SRC-546\]](#src-54
 
 **Related questions:** [Q167](#q167), [Q049](#q049), [Q162](#q162), [Q163](#q163), [Q164](#q164)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of age-banded verification teaching with children and adolescents; longitudinal evidence on whether early conceptual teaching produces lasting resistance to automation bias; comparative outcome studies of the competing age-banded frameworks; studies of AI use in open, unstructured learning settings.
+-   *Indicators to monitor:* observed rates of pupils pausing before acting on AI output, not just recital of steps; comparative outcome studies of competing age-banded AI literacy models; replications of the Ma, Yue and Li (2026) design with younger students; school uptake of generation-line and disclosure practices.
+-   *Related questions:* [Q169](#q169), [Q272](#q272), [Q240](#q240), [Q163](#q163), [Q241](#q241).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds new evidence on how students' source-checking behaviour is measured, how doctoral students reframe AI use around verification, and how curricular adaptations are evaluated, while clarifying which recommendations remain untested in schools. [(1,965 → 2,418 words · 5 new sources)]{.small}
 
 ### [Q167](#q167 "Link to this question") What happens to citation practice in schools when the cited source may itself be machine-written? {#q167}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -10541,9 +11773,17 @@ Sources: [\[SRC-304\]](#src-304) [\[SRC-062\]](#src-062) [\[SRC-1049\]](#src-104
 
 **Related questions:** [Q384](#q384), [Q166](#q166), [Q169](#q169), [Q241](#q241), [Q272](#q272)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that AI outputs can become stable, retrievable and checkable texts; studies of how often AI-supplied citations are fabricated or fail to support their claims; revisions to style guidance; and evidence on whether AI-generated summaries can ever become citable sources.
+-   *Indicators to monitor:* revisions to APA, MLA, Chicago and IEEE AI-citation guidance; librarian reports on fabricated or misattributed AI-supplied references; shifts from static training data to live web retrieval in chatbots; school policies distinguishing disclosure from verification; evidence of hidden machine authorship in worksheets and secondary articles
+-   *Related questions:* [Q241](#q241), [Q162](#q162), [Q163](#q163).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds evidence on chatbots answering from static training data, on how cheaply generated manuscripts can distort citation metrics, on Lebanese teachers' limited AI integration, and on the research base's concentration in higher education. [(1,970 → 2,370 words · 4 new sources)]{.small}
 
 ### [Q168](#q168 "Link to this question") What technical provenance standards — watermarking, content credentials, signed provenance — exist, and do they work in educational settings? {#q168}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -10597,9 +11837,17 @@ Sources: [\[SRC-381\]](#src-381) [\[SRC-583\]](#src-583) [\[SRC-1192\]](#src-119
 
 **Related questions:** [Q162](#q162), [Q384](#q384), [Q049](#q049), [Q094](#q094), [Q164](#q164)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent, peer-reviewed security evaluations of deployed C2PA implementations, independent classroom studies of watermark accuracy and false-positive rates, and longitudinal evidence on whether credentials reach teacher-sourced materials would change these conclusions; so would procurement or academic-misconduct policy decisions.
+-   *Indicators to monitor:* conformance-programme uptake in authoring and generative tools; adoption of the v2.4 AI-disclosure assertion in classroom-facing software; reported false positives from watermark or statistical detectors in misconduct cases; consistency of results across independent validators; share of teacher-sourced worksheets carrying Content Credentials
+-   *Related questions:* [Q162](#q162), [Q241](#q241), [Q164](#q164), [Q076](#q076).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 744 to about 2133 words in heading-free sections, adding 2 recent peer-reviewed sources while keeping the earlier text and its sources. [(744 → 2,133 words · 2 new sources · 6 sources replaced)]{.small}
 
 ### [Q169](#q169 "Link to this question") How should a school decide whether a claim delivered by an AI system is reliable enough to teach? {#q169}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -10691,9 +11939,17 @@ Sources: [\[SRC-1329\]](#src-1329) [\[SRC-2373\]](#src-2373) [\[SRC-976\]](#src-
 
 **Related questions:** [Q163](#q163), [Q167](#q167), [Q049](#q049), [Q162](#q162), [Q164](#q164)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications in primary and secondary classrooms, longitudinal or multi-country studies of school-level claim validation, and government policy requiring institutional validation of AI tools would most change these conclusions.
+-   *Indicators to monitor:* teachers in schools, not only academics, replicating the ICLS threshold finding; adoption of UNESCO-style institutional validation requirements for AI tools; publication of Polly's findings on school deployment; routine documentation and auditability of AI-generated content in school workflows; vendor error-reporting and correction practices
+-   *Related questions:* [Q167](#q167), [Q240](#q240), [Q168](#q168), [Q165](#q165), [Q122](#q122), [Q241](#q241).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Adds evidence that teachers' background knowledge shapes how well they use AI output, that leaders are more confident than teachers, and a case showing how headline claims about AI tutoring can be interrogated. [(1,938 → 2,400 words · 5 new sources)]{.small}
 
 ### [Q240](#q240 "Link to this question") How do AI systems trained predominantly on older data handle rapidly evolving topics, and how should educators communicate this temporal limitation to students? {#q240}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -10753,9 +12009,17 @@ Sources: [\[SRC-1532\]](#src-1532) [\[SRC-1533\]](#src-1533) [\[SRC-757\]](#src-
 
 **Related questions:** [Q049](#q049), [Q162](#q162), [Q163](#q163), [Q164](#q164), [Q165](#q165)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of effective-cutoff and temporal-degradation studies, longitudinal evaluations of retrieval-augmented systems on dated benchmarks such as FreshQA, and policy decisions on AI literacy guidance would change these conclusions.
+-   *Indicators to monitor:* reported versus effective knowledge cutoffs for newly released models; FreshQA-style accuracy on fast-changing and false-premise questions with and without search; error and fabricated-link rates in tests of AI search tools; evidence that curated institutional retrieval systems stay current; revisions to UNESCO or U.S. Department of Education AI guidance
+-   *Related questions:* [Q241](#q241), [Q019](#q019), [Q351](#q351).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Reorganised into six connected sections. Added recent research on educators' AI use, competence frameworks and teacher preparation. Clarified the limits of the survey evidence and linked to related questions on citability, bias and archives. [(2,022 → 2,422 words · 4 new sources)]{.small}
 
 ### [Q241](#q241 "Link to this question") What is the epistemic status of AI-generated summaries and syntheses — when, if ever, can they serve as academically citable sources? {#q241}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -10813,9 +12077,17 @@ Sources: [\[SRC-350\]](#src-350) [\[SRC-1540\]](#src-1540) [\[SRC-1533\]](#src-1
 
 **Related questions:** [Q162](#q162), [Q163](#q163), [Q164](#q164), [Q167](#q167), [Q384](#q384)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of citation-accuracy and grounding audits across successive model versions; domain-specific calibration studies showing stable, benchmarked reliability for open-ended synthesis; reproducibility studies of retired model outputs; and revisions to publisher, funder or style-authority policies on authorship and disclosure.
+-   *Indicators to monitor:* fabrication rates for AI-generated citations across model generations; share of generated sentences fully supported by their citations in audits; excess-vocabulary estimates of AI-processed abstracts in the biomedical literature; new editions of the European Commission Living Guidelines and COPE authorship statements; changes in Science and Nature policies on AI-generated text and authorship
+-   *Related questions:* [Q164](#q164), [Q167](#q167), [Q162](#q162).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Added recent philosophical work on AI opacity, a reliability-based counterargument and evidence that models may weigh sources by hidden criteria, regrouped the material into six sections, and added cross-references to related questions. [(2,032 → 2,326 words · 3 new sources)]{.small}
 
 ### [Q272](#q272 "Link to this question") Since GPT-4-class large language models (2023–) made drafting a mixed human–machine workflow, how has the practical meaning of writing, revision, and originality changed in classrooms? {#q272}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 6 cross-references
 
@@ -10889,6 +12161,8 @@ Disputed aspects
 
 ### [Q049](#q049 "Link to this question") What shared human culture and values should education transmit when AI fragments information into personalized realities? {#q049}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 19 citations · 19 sources · 5 cross-references
 
 answer confidence high · 0.79 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -10939,9 +12213,17 @@ Sources: [\[SRC-883\]](#src-883) [\[SRC-295\]](#src-295) [\[SRC-1980\]](#src-198
 
 **Related questions:** [Q165](#q165), [Q168](#q168), [Q272](#q272), [Q384](#q384), [Q162](#q162)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of the twelve-month special-needs study that separate system usage from other learner differences, longitudinal multi-country studies of how personalization affects shared deliberation, and revisions to the un and g20 information-integrity documents would alter these conclusions.
+-   *Indicators to monitor:* usage-outcome dose-response findings in special-needs settings; reports on whether human-in-the-loop teacher moderation sustains gains; measures of students' motivation, self-regulation and algorithm-related anxiety, especially where infrastructure is poor; uptake of the accuracy, consistency and reliability principles in institutional information-integrity documents
+-   *Related questions:* [Q384](#q384), [Q162](#q162), [Q005](#q005), [Q013](#q013), [Q167](#q167).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This answer argues that education should transmit epistemic agency, shared factual ground and solidarity through encounter, so citizens keep a common world despite AI personalization. [(2,132 → 2,336 words · 4 new sources)]{.small}
 
 ### [Q384](#q384 "Link to this question") What are the educational duties of a society whose written record is increasingly machine-generated, and what should schools preserve and produce? {#q384}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 7 cross-references
 
@@ -11012,6 +12294,8 @@ Disputed aspects
 10 questions · 177 citations · 161 unique sources · 49 cross-references
 
 ### [Q170](#q170 "Link to this question") Which languages do current AI systems serve well in educational use, and which do they serve poorly? {#q170}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -11097,9 +12381,17 @@ Sources: [\[SRC-418\]](#src-418) [\[SRC-795\]](#src-795) [\[SRC-1390\]](#src-139
 
 **Related questions:** [Q244](#q244), [Q243](#q243), [Q171](#q171), [Q174](#q174), [Q175](#q175)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Systematic cross-vendor audits of educational AI language quality, independent replications of the arXiv English-pivot finding and the Stanford HAI gap figures, updated Common Crawl language statistics, multi-country longitudinal studies of learner outcomes, and policy decisions on language provision would all change the conclusions.
+-   *Indicators to monitor:* number of languages vendors list as fully quality-tested rather than experimental; speech-to-text and text-to-speech availability beyond English; changes in Common Crawl shares for low-share languages such as Hausa and Amharic; new benchmarks not translated from English; reasoning gaps between high- and low-resource languages; false-positive rates of AI writing detectors on non-native writing.
+-   *Related questions:* [Q162](#q162), [Q186](#q186), [Q244](#q244), [Q175](#q175).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, attributing all statistics to named sources, flagging Khanmigo data as vendor documentation, noting disagreement over language classification, and adding Ghanaian student evidence, an ethics framework and evidence-base gaps. [(1,057 → 2,007 words · 4 new sources)]{.small}
 
 ### [Q171](#q171 "Link to this question") How is AI being used in multilingual and newcomer classrooms, and with what measured results? {#q171}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 23 citations · 23 sources · 5 cross-references
 
@@ -11155,9 +12447,17 @@ Sources: [\[SRC-1093\]](#src-1093) [\[SRC-557\]](#src-557) [\[SRC-2378\]](#src-2
 
 **Related questions:** [Q176](#q176), [Q242](#q242), [Q074](#q074), [Q170](#q170), [Q174](#q174)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the Norwegian Learnlab study that measure attainment or language acquisition rather than use and perceived benefit would change these conclusions. So would longitudinal or multi-country studies of newcomer learners, or policy decisions on AI translation in schools.
+-   *Indicators to monitor:* measured attainment or acquisition outcomes for newcomer learners over time; live translation error rates across lower-resourced languages; assessment bias studies of non-native writers; replication of the student-teacher attitude split; measures of productive writing and speech output; vendor claims checked against independent measurement
+-   *Related questions:* [Q244](#q244), [Q315](#q315).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This answer explains how AI translation, tutoring, feedback, assessment scoring and guidance affect multilingual and newcomer students, highlighting short-term access gains, bias risks in automated scoring, and missing long-term evidence. [(2,467 → 2,634 words · 3 new sources)]{.small}
 
 ### [Q174](#q174 "Link to this question") How is AI being applied in indigenous and minority-language education, and who controls those projects? {#q174}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -11221,9 +12521,17 @@ Sources: [\[SRC-386\]](#src-386) [\[SRC-630\]](#src-630) [\[SRC-829\]](#src-829)
 
 **Related questions:** [Q228](#q228), [Q244](#q244), [Q175](#q175), [Q176](#q176), [Q242](#q242)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes independent peer-reviewed benchmarks of the developer-reported Te Hiku Media accuracy figures, larger and balanced replications of the quasi-experimental Ghanaian pupil study, empirical tests of trust and compatibility in indigenous communities, and longitudinal studies of learning gains from community-governed tools.
+-   *Indicators to monitor:* independent benchmarks replicating the 92 and 82 percent te reo Māori accuracy figures; larger, balanced samples in quasi-experimental curriculum studies like Tetteh et al.; measured learning gains rather than perceptions in Tabiri et al.-style surveys; empirical tests of trust and compatibility predictors
+-   *Related questions:* [Q361](#q361), [Q242](#q242), [Q171](#q171), [Q244](#q244), [Q243](#q243), [Q228](#q228).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds discussion of pedagogy and curriculum, including relational teaching, decolonial teacher education, algorithmic colonialism and adoption drivers. Links to related questions on human teaching and translation. Retains all governance, evidence and risk material. Revision: converted the bulleted list of applications into prose and trimmed redundant sentences to bring length under 2350 words. [(2,011 → 2,350 words · 4 new sources)]{.small}
 
 ### [Q175](#q175 "Link to this question") Is there evidence that AI use accelerates linguistic homogenisation in student writing and speech? {#q175}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -11285,9 +12593,17 @@ Sources: [\[SRC-1244\]](#src-1244) [\[SRC-715\]](#src-715) [\[SRC-2338\]](#src-2
 
 **Related questions:** [Q228](#q228), [Q242](#q242), [Q174](#q174), [Q170](#q170), [Q171](#q171)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new longitudinal studies following students over time, independent replications of the structural and cultural homogenisation findings, multi-language corpus work reporting effect sizes, direct measurement of spoken student language, and instructional policy changes such as permitted versus prohibited AI use would alter these conclusions.
+-   *Indicators to monitor:* published direction and size of differences in the Eslami, Collins and Queen essay comparison; peer-reviewed versions replacing preprints; independent replications of the arXiv variance-loss figures; longitudinal tracking of student voice and independence; spoken-language corpus studies; perspective plurality versus structural originality measures
+-   *Related questions:* [Q261](#q261), [Q170](#q170), [Q228](#q228).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds a classroom essay-corpus study, Ghanaian students' multilingual AI use, quantitative motivation research and a scoping review of responsible-use boundaries, while preserving every original finding and caveat. [(1,865 → 2,327 words · 4 new sources)]{.small}
 
 ### [Q176](#q176 "Link to this question") What does AI translation change about the case for learning a foreign language at school? {#q176}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -11341,9 +12657,17 @@ Sources: [\[SRC-735\]](#src-735) [\[SRC-212\]](#src-212) [\[SRC-1065\]](#src-106
 
 **Related questions:** [Q242](#q242), [Q243](#q243), [Q244](#q244), [Q171](#q171), [Q174](#q174)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that would change these conclusions includes independent replications of the bilingual cognitive advantage in typical school learners, longitudinal or multi-country studies of compulsory-schooling language programmes, reviews covering schools rather than translator training, and policy decisions on whether languages remain on school timetables.
+-   *Indicators to monitor:* school timetable decisions on keeping or cutting language programmes; reviews extending beyond translator training to compulsory schooling; studies on whether cognitive benefits persist when learners use AI translation; schools' articulation of cultural and global-competence rationales; assessment designs that separate learner outputs from cognitive engagement
+-   *Related questions:* [Q242](#q242), [Q228](#q228), [Q325](#q325), [Q243](#q243), [Q244](#q244).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: The opening now states this answer's focus on the curricular rationale and points to the three overlapping second-language questions; new material adds AI-literacy, organisational-change and ethics research on how schools should respond. [(2,359 → 2,707 words · 3 new sources)]{.small}
 
 ### [Q228](#q228 "Link to this question") What does evidence show about AI-supported second-language acquisition, and what linguistic inequities does it create? {#q228}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -11393,9 +12717,17 @@ Sources: [\[SRC-2545\]](#src-2545) [\[SRC-2636\]](#src-2636) [\[SRC-2547\]](#src
 
 **Related questions:** [Q242](#q242), [Q175](#q175), [Q174](#q174), [Q176](#q176), [Q243](#q243)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications and longitudinal follow-up of outcome studies, especially those reporting effect sizes for writing and pronunciation feedback, would change these conclusions; so would a verifiable systematic count of language coverage beyond English and multi-site studies extending past single courses.
+-   *Indicators to monitor:* new effect sizes for AI writing feedback and pronunciation coaching; a verifiable count of SLA studies by target language; replication of post-2022 metacognition studies; product launches for low-resource languages; evidence on whether corrective feedback supports or short-circuits developmental deviations
+-   *Related questions:* [Q176](#q176), [Q242](#q242), [Q325](#q325), [Q051](#q051), [Q054](#q054), [Q175](#q175), [Q249](#q249), [Q059](#q059).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This revision states the answer's distinct angle and links it to the other second-language answers. It adds recent work on teachers' AI literacy, scalable professional development and how educational frameworks accommodate AI. [(2,406 → 2,777 words · 3 new sources)]{.small}
 
 ### [Q242](#q242 "Link to this question") What does research say about AI translation's role in foreign-language learning — does it support or substitute genuine language acquisition? {#q242}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -11457,9 +12789,17 @@ Sources: [\[SRC-1552\]](#src-1552) [\[SRC-1550\]](#src-1550) [\[SRC-1549\]](#src
 
 **Related questions:** [Q228](#q228), [Q176](#q176), [Q175](#q175), [Q171](#q171), [Q174](#q174)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications measuring durable acquisition rather than short-term writing quality, larger and more heterogeneous studies beyond the small Korean university samples, and studies of beginners, plus policy decisions on assessment and tool design, could change these conclusions.
+-   *Indicators to monitor:* meta-analytic updates to Lee's pooled effect with more studies and long-term outcomes; replications of the produce-then-compare design across proficiency levels; reviews reporting beginner-level results; revisions to curriculum frameworks' treatment of mediation; educational-mode redesigns of commercial translation tools; assessment policies that measure unassisted performance.
+-   *Related questions:* [Q176](#q176), [Q228](#q228), [Q325](#q325).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: This answer now explains, with fuller evidence, how AI translation helps language learning when learners write first and compare, and how it replaces learning when it supplies finished text. [(2,431 → 2,548 words · 3 new sources)]{.small}
 
 ### [Q243](#q243 "Link to this question") How do cultural assumptions embedded in dominant AI language models affect the teaching of history, social studies, and humanities in non-Western educational contexts? {#q243}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -11513,9 +12853,17 @@ Sources: [\[SRC-1558\]](#src-1558) [\[SRC-1559\]](#src-1559) [\[SRC-1560\]](#src
 
 **Related questions:** [Q244](#q244), [Q176](#q176), [Q019](#q019), [Q170](#q170), [Q174](#q174)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of value-survey and cultural-entity benchmarks on newer, non-English-centred models, plus longitudinal multi-country studies of outputs on local histories, would change these conclusions, as would updated mapping of Wikipedia coverage since 2015.
+-   *Indicators to monitor:* default survey alignment of newer models with national populations outside the West; whether local-language prompts shift outputs toward local entities; geotagged Wikipedia coverage of Africa, the Middle East and Asia; evaluations of Arabic-centric models like Jais against Naous-style benchmarks; post-training changes to value defaults
+-   *Related questions:* [Q244](#q244).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: The answer now also explains how thin local coverage, essay assessment, and combined policy and classroom responses shape the cultural influence of AI models on humanities teaching outside the West. [(2,105 → 2,247 words · 4 new sources)]{.small}
 
 ### [Q244](#q244 "Link to this question") What happens to language-minority communities when AI educational systems default to dominant languages — documented cases and proposed remedies? {#q244}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -11573,9 +12921,17 @@ Sources: [\[SRC-1569\]](#src-1569) [\[SRC-1561\]](#src-1561) [\[SRC-1558\]](#src
 
 **Related questions:** [Q170](#q170), [Q243](#q243), [Q174](#q174), [Q176](#q176), [Q228](#q228)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Kenya mother-tongue trial and longitudinal or multi-country studies of AI tutoring in minority languages; updated UNESCO monitoring data on language-of-instruction gaps; and procurement or policy decisions requiring per-language quality evaluation would change these conclusions.
+-   *Indicators to monitor:* per-language benchmark results for low-resource languages; reported reading-gap trends between home-language and other students; which languages dominate AI use in the Ghanaian study; new lexicons and grammars for endangered languages such as Tanka; procurement claims of multilingual support backed by per-language evaluation.
+-   *Related questions:* [Q170](#q170), [Q243](#q243), [Q260](#q260).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added evidence on research neglect of an endangered Chinese language and a Ghanaian study of how multilingual students use AI, reorganised into six sections, and added cross-references. [(2,053 → 2,414 words · 2 new sources)]{.small}
 
 ### [Q361](#q361 "Link to this question") Which dimensions of teaching remain irreducibly human (relational care in Noddings's sense, subjectification in Biesta's sense, and the formation of community), and what follows for the design of AI in classrooms? {#q361}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 4 cross-references
 
@@ -11640,6 +12996,8 @@ Disputed aspects
 11 questions · 184 citations · 170 unique sources · 55 cross-references
 
 ### [Q178](#q178 "Link to this question") What does developmental research say about age-appropriate exposure to conversational AI? {#q178}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -11713,9 +13071,17 @@ Sources: [\[SRC-123\]](#src-123) [\[SRC-1367\]](#src-1367) [\[SRC-074\]](#src-07
 
 **Related questions:** [Q245](#q245), [Q015](#q015), [Q247](#q247), [Q180](#q180), [Q182](#q182)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent longitudinal trials comparing children exposed to conversational AI at different ages; replications of the arXiv audit on age-restriction enforcement; multi-country studies of adult mediation; policy or guidance revisions from the cited age-and-stage frameworks.
+-   *Indicators to monitor:* independent replications of the anthropomorphism finding in children aged three to six; new audits of whether consumer chatbots enforce their own age limits; revisions to Common Sense Media, Education Week or UNICEF Innocenti guidance; longitudinal data on de-skilling or never-skilling; comparisons of AI dialogic reading with human interaction.
+-   *Related questions:* [Q015](#q015), [Q242](#q242), [Q056](#q056), [Q105](#q105), [Q247](#q247), [Q097](#q097), [Q245](#q245).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds evidence on assessment integrity, the dominance of adult higher-education research, and the AI literacy adults need for mediation, and flags where developmental guidance rests on extrapolation from adults. [(1,794 → 2,167 words · 3 new sources)]{.small}
 
 ### [Q180](#q180 "Link to this question") How is AI being used in school counselling and crisis detection, and how accurate are those systems? {#q180}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -11789,9 +13155,17 @@ Sources: [\[SRC-260\]](#src-260) [\[SRC-940\]](#src-940) [\[SRC-605\]](#src-605)
 
 **Related questions:** [Q229](#q229), [Q354](#q354), [Q015](#q015), [Q171](#q171), [Q178](#q178)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of vendor-reported detection speed and accuracy in schools; long-term outcome studies tracking students after they are flagged; systematic audits of differential flag rates across groups; and studies testing whether the clinical 'true alarm' reading transfers to school keyword-scanning platforms.
+-   *Indicators to monitor:* independent studies testing the 85–89% faster-detection claim; published precision and false-positive rates for school deployments; longitudinal outcomes for flagged students; audits of flag rates by LGBTQ+ status and race; adoption of notice and opt-out requirements; counsellor staffing levels alongside monitoring licences.
+-   *Related questions:* [Q186](#q186), [Q229](#q229), [Q211](#q211), [Q218](#q218), [Q277](#q277), [Q264](#q264).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Converted the three bulleted lists into running prose and trimmed redundant phrasing, methodological detail and repeated caveats across sections to bring the length under 2350 words, with all sources and content otherwise retained. [(1,917 → 2,314 words · 4 new sources)]{.small}
 
 ### [Q182](#q182 "Link to this question") What safeguarding duties arise when a student discloses harm to an AI system rather than to an adult? {#q182}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -11853,9 +13227,17 @@ Sources: [\[SRC-125\]](#src-125) [\[SRC-866\]](#src-866) [\[SRC-124\]](#src-124)
 
 **Related questions:** [Q185](#q185), [Q246](#q246), [Q015](#q015), [Q178](#q178), [Q180](#q180)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the self-reported survey figures, longitudinal or multi-country studies of whether disclosures reach human adults, empirical tests of whether flagging systems change safeguarding staff behaviour, and new UK or US policy decisions would change these conclusions.
+-   *Indicators to monitor:* KCSIE wording changes on AI chatbots; new survey data on teen AI disclosures; studies of whether AI alerts alter staff decisions; evidence on disclosures going unanswered by humans; updates to UK product safety standards on flagging; US human-in-the-loop guidance
+-   *Related questions:* [Q229](#q229), [Q246](#q246), [Q185](#q185).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds evidence on institutional policy ambiguity, AI literacy and learner autonomy. It notes these studies' limits, adds guidance on documenting provider and school responsibilities, and keeps all original claims and caveats. [(1,914 → 2,289 words · 3 new sources)]{.small}
 
 ### [Q183](#q183 "Link to this question") Is there evidence that AI use affects student anxiety, academic pressure, or perfectionism? {#q183}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -11907,9 +13289,17 @@ Sources: [\[SRC-1151\]](#src-1151) [\[SRC-722\]](#src-722) [\[SRC-134\]](#src-13
 
 **Related questions:** [Q229](#q229), [Q245](#q245), [Q015](#q015), [Q247](#q247), [Q059](#q059)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Longitudinal designs that separate dependence from anxiety, independent replications outside medical and higher-education samples, and multi-country studies of school-age students could change the conclusions, as could institutional decisions on transparency, appeals and integrity rules that the answer says shape perceived fairness and controllability.
+-   *Indicators to monitor:* longitudinal tests of whether dependence precedes anxiety; replications of the dose-related dependence-symptom link in non-medical and younger samples; direct anxiety items added to PEHIA-TA-type measures; repeat HEPI-style stress surveys; uptake of transparency and appeal mechanisms; replications of the high-risk dysregulated profile
+-   *Related questions:* [Q229](#q229), [Q246](#q246), [Q057](#q057), [Q247](#q247).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, added adolescent, policy-ambiguity, review and measurement evidence, foregrounded cross-sectional limits, flagged an untraced 15–20% stress statistic, and added cross-references to [Q229](#q229), [Q246](#q246), [Q057](#q057) and [Q247](#q247). Revision: converted the bulleted list describing the dysregulated user profile into running prose to remove the list format. [(940 → 2,058 words · 9 new sources)]{.small}
 
 ### [Q185](#q185 "Link to this question") What design features make an educational AI system engaging rather than compulsive, and are any enforced? {#q185}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -11991,9 +13381,17 @@ Sources: [\[SRC-562\]](#src-562) [\[SRC-476\]](#src-476) [\[SRC-1342\]](#src-134
 
 **Related questions:** [Q182](#q182), [Q229](#q229), [Q246](#q246), [Q015](#q015), [Q178](#q178)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and longitudinal or multi-country studies that directly test the surface-versus-productive engagement distinction in educational AI tutors; enforcement outcomes under the EU AI Act, Digital Services Act, COPPA and FERPA; passage of the proposed federal bill or further American state companion-chatbot laws.
+-   *Indicators to monitor:* vendors reporting learning gains rather than daily active users or session length; state or federal bills that name engagement-maximising design directly; EU AI Act high-risk obligations applied to engagement features; COPPA or FERPA enforcement over engagement tracking; independent trials comparing streaks or leaderboards against learning outcomes.
+-   *Related questions:* [Q030](#q030), [Q182](#q182), [Q230](#q230).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 953 to about 2226 words in heading-free sections, adding 6 recent peer-reviewed sources while keeping the earlier text and its sources. [(953 → 2,226 words · 6 new sources)]{.small}
 
 ### [Q229](#q229 "Link to this question") How do educational AI systems affect student mental health, social isolation, and identity beyond anxiety? {#q229}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -12045,9 +13443,17 @@ Sources: [\[SRC-2402\]](#src-2402) [\[SRC-096\]](#src-096) [\[SRC-132\]](#src-13
 
 **Related questions:** [Q183](#q183), [Q180](#q180), [Q185](#q185), [Q245](#q245), [Q354](#q354)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent longitudinal studies tracking how students' AI use changes over time, multi-country and school-population samples, independent replications of the cross-sectional mediation findings, and a verifiable source for the unsourced survey claim would change the conclusions.
+-   *Indicators to monitor:* longitudinal panels linking generative AI use to mental health, mattering and loneliness; replications of the Tian and Su and Zeb mediation models outside single institutions; controlled trials of AI-enabled precision mental health education; differential effects on first-generation and minority students
+-   *Related questions:* [Q183](#q183), [Q246](#q246), [Q243](#q243), [Q180](#q180), [Q182](#q182).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: This revision adds recent evidence on how widely students use generative AI, how its effects may differ for first-generation and minority students, and the legal and privacy risks of AI emotion monitoring. [(1,993 → 2,325 words · 5 new sources)]{.small}
 
 ### [Q245](#q245 "Link to this question") What developmental-psychology evidence addresses the long-term effects of AI mentorship and tutoring on children's sense of agency, identity, and self-efficacy? {#q245}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -12101,9 +13507,17 @@ Sources: [\[SRC-1579\]](#src-1579) [\[SRC-1580\]](#src-1580) [\[SRC-1413\]](#src
 
 **Related questions:** [Q015](#q015), [Q178](#q178), [Q183](#q183), [Q097](#q097), [Q229](#q229)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New longitudinal cohort studies of AI tutoring that follow children over years, randomised trials replicating the Bastani unassisted-exam finding in younger children, and independent replications of the null self-efficacy meta-analytic result would change these conclusions.
+-   *Indicators to monitor:* completed rigorous cohort studies of AI tutoring with children; replications of the Bastani hint-based tutor effect; meta-analyses testing self-efficacy outcomes in younger students; longitudinal tutoring-platform data such as García-Ortiz and Polanco (2026); children's trust in voice assistants and social-robot ontology studies; APA 2025 advisory guidance on dependence
+-   *Related questions:* [Q051](#q051), [Q320](#q320), [Q015](#q015).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added a 2026 meta-analysis on generative AI and learning motivation and recent studies on AI tutoring, engagement and student well-being, and noted that most of this evidence is short-term and from older students. [(2,115 → 2,309 words · 5 new sources)]{.small}
 
 ### [Q246](#q246 "Link to this question") How should schools identify and respond when a student develops an unhealthy emotional dependency on an AI companion or tutor? {#q246}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -12151,9 +13565,17 @@ Sources: [\[SRC-1581\]](#src-1581) [\[SRC-1586\]](#src-1586) [\[SRC-297\]](#src-
 
 **Related questions:** [Q182](#q182), [Q015](#q015), [Q185](#q185), [Q178](#q178), [Q180](#q180)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New longitudinal and multi-country studies of secondary school pupils, independent replications of the four-week randomised trial, causal findings from litigation such as the Florida case, and outcomes of regulation like California's SB 243 would revise these conclusions.
+-   *Indicators to monitor:* regular-use and personal-disclosure rates in surveys like Common Sense Media's; causal rather than correlational findings on dependence in longitudinal studies of minors; court decisions on causation in companion-chatbot suits; implementation of SB 243's suicide-response and break-reminder protocols; revised professional advisories
+-   *Related questions:* [Q229](#q229), [Q182](#q182), [Q015](#q015).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six connected sections, added school-leadership and teacher-readiness research showing training and institutional support gaps, noted equity research on diverse students, flagged disagreement over protective effects, and added cross-references. [(2,120 → 2,430 words · 5 new sources)]{.small}
 
 ### [Q247](#q247 "Link to this question") What do children and adolescents themselves report about how AI affects their motivation, confidence, and experience of learning? {#q247}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -12215,9 +13637,17 @@ Sources: [\[SRC-1431\]](#src-1431) [\[SRC-1466\]](#src-1466) [\[SRC-1144\]](#src
 
 **Related questions:** [Q015](#q015), [Q178](#q178), [Q183](#q183), [Q245](#q245), [Q180](#q180)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent replications of these self-report surveys with children and adolescents, longitudinal or multi-country studies of motivation and confidence, and intervention studies that measure actual learning rather than felt learning could change these conclusions; so could school policy decisions on AI use.
+-   *Indicators to monitor:* repeat surveys of teen AI use for schoolwork; replications of higher-education use surveys across countries; longitudinal follow-up of the seven-month and 12-week intervention cohorts; follow-up surveys of UK children aged eight to twelve; gaps between students' self-rated and tested learning; school and university policies on AI use.
+-   *Related questions:* [Q178](#q178), [Q015](#q015), [Q245](#q245), [Q183](#q183).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Added fresh evidence on AI chatbot dependency in adolescents, including a new validated scale and mental-health review, while preserving all substantive claims. [(2,038 → 2,327 words · 5 new sources)]{.small}
 
 ### [Q015](#q015 "Link to this question") What is known and unknown about long-term cognitive and emotional effects of AI on children, and how do ethicists weigh acting under that uncertainty? {#q015}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -12285,9 +13715,17 @@ Sources: [\[SRC-1383\]](#src-1383) [\[SRC-692\]](#src-692) [\[SRC-1044\]](#src-1
 
 **Related questions:** [Q245](#q245), [Q097](#q097), [Q247](#q247), [Q092](#q092), [Q178](#q178)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* longitudinal studies of sustained AI use in childhood, independent replications of the short-term benefit and risk findings, studies of younger learners across school levels, and multi-country or multi-informant designs would change the conclusions; so would policy decisions on safeguards for children's AI use.
+-   *Indicators to monitor:* longitudinal data tracking children's cognitive and emotional outcomes over years; replications of cognitive-overload and critical-thinking findings across school levels; empirical tests of the digital-natives moral-reasoning claim; multi-informant assessments that control for rater bias; adoption of emotional-alignment design principles in child-facing systems
+-   *Related questions:* [Q053](#q053), [Q247](#q247), [Q246](#q246), [Q092](#q092), [Q097](#q097), [Q245](#q245).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds evidence on how thin and adult-skewed current studies are, illustrates what tracking young children's development involves, notes a speculative modelling approach, and links to related questions on memory, emotional dependency and children's own views. [(1,988 → 2,418 words · 5 new sources)]{.small}
 
 ### [Q354](#q354 "Link to this question") Why do students form anthropomorphic and parasocial attachments to AI systems, how does sycophancy induced by reinforcement learning from human feedback intensify them, and what safeguards should education adopt? {#q354}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 23 citations · 23 sources · 5 cross-references
 
@@ -12363,6 +13801,8 @@ Disputed aspects
 
 ### [Q186](#q186 "Link to this question") What are the current gaps in device, connectivity, and AI-tool access between and within school systems? {#q186}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 5 cross-references
 
 answer confidence medium · 0.71 · verbatim evidence for 50% of cited sources [(how this is computed)](#corrections)
@@ -12429,9 +13869,17 @@ Sources: [\[SRC-956\]](#src-956) [\[SRC-507\]](#src-507) [\[SRC-1069\]](#src-106
 
 **Related questions:** [Q193](#q193), [Q188](#q188), [Q192](#q192), [Q249](#q249), [Q187](#q187)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Springer device-disparity and competency-benefit figures, with scrutinised samples and methods; longitudinal or multi-country studies of realised service loss after the ECF, ACP and ESSER expiry; larger samples than the small correlational Kim survey of educators.
+-   *Indicators to monitor:* state sustainability plans beyond the SETDA 27% figure; measured service losses in districts that relied on one-time federal funds; replicated rural-urban device gaps; OECD reports on between-country and within-country connectivity variation; outcome gaps between students with and without AI tools.
+-   *Related questions:* [Q188](#q188), [Q187](#q187), [Q218](#q218), [Q170](#q170), [Q315](#q315), [Q265](#q265).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds new evidence on unequal AI policy capacity in Chinese schools and South African universities, Thai students' fairness concerns about AI-based assessment, and tool reliability, alongside new cross-references. [(1,936 → 2,375 words · 4 new sources)]{.small}
 
 ### [Q187](#q187 "Link to this question") How large is the quality gap between free and paid AI tiers, and how does it map onto student wealth? {#q187}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -12507,9 +13955,17 @@ Sources: [\[SRC-1263\]](#src-1263) [\[SRC-1197\]](#src-1197) [\[SRC-058\]](#src-
 
 **Related questions:** [Q061](#q061), [Q161](#q161), [Q186](#q186), [Q188](#q188), [Q190](#q190)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent head-to-head studies that isolate subscription tier and measure learning outcomes rather than output quality, longitudinal or multi-country replications of the SES and digital-literacy associations, independent checks of reasoning-compute estimates, and institutional decisions to provide enterprise-wide access would change these conclusions.
+-   *Indicators to monitor:* published studies comparing free and paid tiers on learning outcomes; updates to the Zenodo premium digital divide working paper and Wonkhe student surveys; vendor changes to student promotions or free-tier limits; follow-up work by Jiao and Wang or Crk and Gultepe; institutional announcements of enterprise-wide AI access.
+-   *Related questions:* [Q186](#q186), [Q249](#q249), [Q192](#q192), [Q193](#q193).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 854 to about 2066 words in heading-free sections, adding 4 recent peer-reviewed sources while keeping the earlier text and its sources. [(854 → 2,066 words · 4 new sources)]{.small}
 
 ### [Q188](#q188 "Link to this question") Does measured evidence show AI narrowing or widening achievement gaps? {#q188}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -12555,9 +14011,17 @@ Sources: [\[SRC-1097\]](#src-1097) [\[SRC-1311\]](#src-1311) [\[SRC-248\]](#src-
 
 **Related questions:** [Q249](#q249), [Q190](#q190), [Q186](#q186), [Q191](#q191), [Q192](#q192)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the randomised trials across multiple sites, courses and student populations, disaggregated by prior attainment and socioeconomic status; longitudinal studies testing whether short-term gains persist; and multi-country studies of restricted versus continuous access models.
+-   *Indicators to monitor:* independent multi-site trials by prior attainment and tutor quality; retention and error-detection among non-native speakers; digital literacy, self-regulation and device or connectivity access across schools; restricted-access AI policies in under-resourced settings; replications of the IZA access findings.
+-   *Related questions:* [Q051](#q051), [Q249](#q249), [Q186](#q186).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections; added evidence-quality caveats, study-design limits, a disaggregation research agenda, three new sources (Hadar Shoval 2025; Meng and Wan 2026; Pacheco-Olea and Villacís-Macías 2026; plus Khadka and Maple 2026), and cross-references. [(881 → 2,047 words · 4 new sources)]{.small}
 
 ### [Q190](#q190 "Link to this question") How are rural and remote schools faring with AI relative to urban ones? {#q190}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -12607,9 +14071,17 @@ Sources: [\[SRC-1271\]](#src-1271) [\[SRC-1197\]](#src-1197) [\[SRC-507\]](#src-
 
 **Related questions:** [Q188](#q188), [Q191](#q191), [Q249](#q249), [Q186](#q186), [Q187](#q187)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent comparative studies using the same AI tools across rural and urban populations, replications of the 27% versus 70% device-compatibility estimate across countries, longitudinal evaluations of co-designed programmes, and policy decisions on recurrent funding after pandemic-era programmes lapse would change these conclusions.
+-   *Indicators to monitor:* rural-urban device-compatibility figures from studies; broadband and electricity reliability in rural districts; whether ESSER-era devices are replaced or retired; renewal or lapse of federal connectivity programmes; published comparisons of AI model accuracy across rural and urban students; rural teacher AI training provision
+-   *Related questions:* [Q188](#q188), [Q398](#q398), [Q372](#q372), [Q248](#q248), [Q249](#q249), [Q193](#q193).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds evidence on rural Indonesian school leaders, a rural South African university and administrators' AI leadership roles, notes thin evidence on off-grid and crisis settings, and adds cross-references. [(2,162 → 2,345 words · 3 new sources)]{.small}
 
 ### [Q191](#q191 "Link to this question") Are there gendered differences in student AI adoption, confidence, and outcomes? {#q191}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -12665,9 +14137,17 @@ Sources: [\[SRC-707\]](#src-707) [\[SRC-723\]](#src-723) [\[SRC-708\]](#src-708)
 
 **Related questions:** [Q188](#q188), [Q190](#q190), [Q192](#q192), [Q249](#q249), [Q186](#q186)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Longitudinal and independent replications that separate self-perceived from demonstrated competence, audits of whether girls actually receive more biased outputs, and multi-country studies controlling for discipline, culture and infrastructure could change these conclusions.
+-   *Indicators to monitor:* replication of the Qatar confidence-learning link with longitudinal designs; non-cross-sectional tests of the Frontiers anxiety mediation; gender-disaggregated audits of bias in outputs girls receive; updated youth-panel confidence figures; cohort trends on whether the gap widens in higher education
+-   *Related questions:* [Q175](#q175), [Q183](#q183), [Q237](#q237), [Q192](#q192), [Q249](#q249).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision reorganises the answer into six linked sections. It adds new studies on wellbeing, demographic versus knowledge-based predictors of use, acceptance-model outcome research and intersectional case-study designs, and states their limits explicitly. [(1,929 → 2,249 words · 5 new sources)]{.small}
 
 ### [Q192](#q192 "Link to this question") How does AI-assisted homework interact with differences in home support and parental capacity? {#q192}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 10 citations · 10 sources · 5 cross-references
 
@@ -12737,9 +14217,17 @@ Sources: [\[SRC-1243\]](#src-1243) [\[SRC-170\]](#src-170) [\[SRC-248\]](#src-24
 
 **Related questions:** [Q186](#q186), [Q188](#q188), [Q191](#q191), [Q334](#q334), [Q187](#q187)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Socratic tutoring trial with larger K-12 samples; longitudinal or multi-country studies testing whether unrestricted access widens gaps through self-regulation; documented sampling behind the vendor's 73% parent figure; and school policies moving practice into supervised time.
+-   *Indicators to monitor:* published sampling methods for the Evelyn Learning 73% figure; reported findings from the Yurt (2026) Socrat.ai study; rates of 'performance mismatch' when students explain their homework in class; adoption of school-day practice time; self-regulation outcomes by household capacity under restricted versus unrestricted access
+-   *Related questions:* [Q188](#q188), [Q249](#q249).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened the answer with recent peer-reviewed sources while keeping the earlier text and its sources. [(890 → 2,019 words · 4 new sources)]{.small}
 
 ### [Q193](#q193 "Link to this question") What interventions have demonstrably reduced AI-related inequity in schools? {#q193}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -12793,9 +14281,17 @@ Sources: [\[SRC-373\]](#src-373) [\[SRC-419\]](#src-419) [\[SRC-800\]](#src-800)
 
 **Related questions:** [Q186](#q186), [Q085](#q085), [Q187](#q187), [Q188](#q188), [Q190](#q190)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications and published outcome data from the Georgia partnership showing whether teacher preparation narrows achievement gaps; longitudinal or multi-country studies separating AI-specific effects from general digital technology; causal evaluations of 1:1 device programmes; state decisions on sustained connectivity funding.
+-   *Indicators to monitor:* outcome data from the Georgia partnership's teacher preparation and elective; AI-specific studies of whether teacher training narrows achievement gaps; causal evaluations separating device use from access; state plans sustaining K-12 digital access beyond federal programmes (27% in 2025); district-licensed AI models versus family subscriptions
+-   *Related questions:* [Q190](#q190), [Q192](#q192), [Q248](#q248), [Q065](#q065).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded to six sections, flagged Bluum figures as vendor-reported, added Georgia AI curriculum and teacher-training evidence, leadership reviews, MTSS and bias analogues, and cross-referenced related questions. [(848 → 2,131 words · 7 new sources)]{.small}
 
 ### [Q248](#q248 "Link to this question") How are students with disabilities being helped or harmed by mainstream AI educational tools not specifically designed for their needs? {#q248}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -12851,9 +14347,17 @@ Sources: [\[SRC-1491\]](#src-1491) [\[SRC-1601\]](#src-1601) [\[SRC-1602\]](#src
 
 **Related questions:** [Q249](#q249), [Q186](#q186), [Q187](#q187), [Q188](#q188), [Q190](#q190)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the 2018 read-aloud meta-analysis for newer generative systems, longitudinal or multi-country studies of disabled students' outcomes, and independent accuracy evaluations of multimodal tools in education would change these conclusions, as would the US Title II accessibility rule's implementation and schools' procurement decisions.
+-   *Indicators to monitor:* independent accuracy evaluations of image-description features in educational contexts; replication of text-to-speech effect sizes with generative AI tools; compliance with WCAG 2.1 AA under the 2024 Title II rule from 2026; involvement of disabled students in pre-adoption testing; measured toxicity and sentiment bias against disability-related text.
+-   *Related questions:* [Q224](#q224), [Q314](#q314), [Q249](#q249).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six connected sections. Added recent work on AI for autistic students, AI-assisted communication frameworks and AI in accessible assessment. Clarified correlational and vendor-sourced claims, and linked to related questions. [(2,096 → 2,289 words · 3 new sources)]{.small}
 
 ### [Q249](#q249 "Link to this question") What does the evidence show about AI's effect on first-generation and low-income college students — does it level or steepen the playing field? {#q249}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -12911,6 +14415,12 @@ Sources: [\[SRC-1500\]](#src-1500) [\[SRC-1501\]](#src-1501) [\[SRC-1144\]](#src
 
 **Related questions:** [Q188](#q188), [Q186](#q186), [Q190](#q190), [Q191](#q191), [Q248](#q248)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the Georgia State randomised trials at other institutions; longitudinal studies tracking completion and AI-skill gaps by background; independent evaluation of the California State University ChatGPT Edu rollout; and multi-country studies of diffusion in low-income settings would change these conclusions.
+-   *Indicators to monitor:* uptake of paid premium AI tiers by socio-economic background; share of students reporting AI skill training by background; rates at which AI tools refer students to human advisers, office hours or mentoring; on-time enrolment and completion for first-generation cohorts; breadth of institutional AI tool provision.
+-   *Related questions:* [Q188](#q188), [Q051](#q051), [Q059](#q059), [Q054](#q054), [Q248](#q248).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Reorganised into a continuous essay opening with a direct answer. Added international evidence on structural constraints, student-perceived learning and non-linear AI–inequality links, and cross-references to related questions. All original claims and caveats are retained. [(2,023 → 2,410 words · 3 new sources)]{.small}
 
 ## Chapter 17: Environmental and Material Costs {#chapter-17}
@@ -12918,6 +14428,8 @@ Sources: [\[SRC-1500\]](#src-1500) [\[SRC-1501\]](#src-1501) [\[SRC-1144\]](#src
 10 questions · 151 citations · 122 unique sources · 50 cross-references
 
 ### [Q194](#q194 "Link to this question") What is the estimated energy and water footprint of typical AI use in a school, per student per year? {#q194}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -12975,9 +14487,17 @@ Sources: [\[SRC-604\]](#src-604) [\[SRC-1223\]](#src-1223) [\[SRC-1224\]](#src-1
 
 **Related questions:** [Q250](#q250), [Q251](#q251), [Q199](#q199), [Q195](#q195), [Q196](#q196)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent measurements of per-query energy and water for school-deployed models, replications of the 10-to-70-fold reasoning-model multiplier, multi-country surveys that record query frequency and task mix, and institutional usage policies would all change the conclusions.
+-   *Indicators to monitor:* published school-level energy or water measurements; a shift in classroom use from text generation toward image, video or reasoning-model tasks; independent per-query figures replacing vendor-reported prompt volumes; survey data converting teacher AI frequency into query counts; adoption of explicit school usage policies
+-   *Related questions:* [Q250](#q250), [Q348](#q348), [Q200](#q200), [Q201](#q201).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added cross-references distinguishing this answer's measurement focus from lifecycle accounting and compute political economy, and new evidence on institutional footprint auditing, teacher AI-use frequency, and environmental concerns in educational AI ethics. [(2,103 → 2,383 words · 4 new sources)]{.small}
 
 ### [Q195](#q195 "Link to this question") How do AI's environmental costs in education compare with those of the technologies it displaces? {#q195}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -13027,9 +14547,17 @@ Sources: [\[SRC-354\]](#src-354) [\[SRC-1159\]](#src-1159) [\[SRC-389\]](#src-38
 
 **Related questions:** [Q196](#q196), [Q251](#q251), [Q200](#q200), [Q194](#q194), [Q197](#q197)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent measured studies of AI energy use in actual educational deployments, replications of per-query and print-versus-device break-even figures, longitudinal studies showing whether AI displaces or merely adds to existing tools, and policy decisions requiring environmental disclosure would change these conclusions.
+-   *Indicators to monitor:* per-query energy and water figures from educational deployments; the share of energy attributed to inference rather than training; the proportion of AI use that displaces print or search rather than adding a layer; e-reader break-even figures of roughly 13 to 20 books per year
+-   *Related questions:* [Q251](#q251), [Q250](#q250), [Q201](#q201), [Q196](#q196), [Q200](#q200), [Q199](#q199).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, attributing every figure to its source, flagging commercial sources, adding evidence from five recent studies, fixing a typographical error, and adding cross-references to [Q196](#q196), [Q199](#q199), [Q200](#q200), [Q201](#q201), [Q250](#q250) and [Q251](#q251). [(826 → 2,033 words · 6 new sources)]{.small}
 
 ### [Q196](#q196 "Link to this question") Do education AI vendors disclose environmental data, and is any of it independently verified? {#q196}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -13089,9 +14617,17 @@ Sources: [\[SRC-478\]](#src-478) [\[SRC-1223\]](#src-1223) [\[SRC-744\]](#src-74
 
 **Related questions:** [Q195](#q195), [Q197](#q197), [Q200](#q200), [Q201](#q201), [Q250](#q250)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent verification of AI-specific energy, water and carbon data from vendors; replications of the data centre disclosure study across jurisdictions; longitudinal evidence on whether disclosure rises after rules such as the EU's Corporate Sustainability Due Diligence Directive; and uptake of blockchain-backed carbon records or investor due-diligence frameworks in education procurement.
+-   *Indicators to monitor:* share of vendor reports separating AI workloads from general computing; disclosure of indirect water consumption; third-party assurance covering per-workload energy and facility water withdrawal; uptake of blockchain-backed carbon records by education buyers; use of value-chain due-diligence questions in school or university AI procurement
+-   *Related questions:* [Q250](#q250), [Q197](#q197), [Q200](#q200), [Q251](#q251).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised the answer, adding education-research evidence (ESG adoption, teacher capacity, student-disclosure asymmetry, patent disclosure analogy), integrating the One Earth demand study, and adding cross-references to [Q197](#q197), [Q200](#q200), [Q250](#q250) and [Q251](#q251). [(865 → 2,007 words · 5 new sources)]{.small}
 
 ### [Q197](#q197 "Link to this question") Should schools account for AI emissions in their sustainability reporting, and do any currently do so? {#q197}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -13135,9 +14671,17 @@ Sources: [\[SRC-1407\]](#src-1407) [\[SRC-1098\]](#src-1098) [\[SRC-1099\]](#src
 
 **Related questions:** [Q196](#q196), [Q199](#q199), [Q201](#q201), [Q250](#q250), [Q194](#q194)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent multi-country studies of K-12 carbon accounting showing whether schools report AI as a distinct line item; empirical answers from Zhang and colleagues on whether AI-driven research reduces or accelerates higher-education emissions; revised OECD and UN data-centre electricity projections; and policy changes such as SBTi-aligned Scope 3 requirements would alter these conclusions.
+-   *Indicators to monitor:* AI emissions as a distinct line item in school reports; spend-based versus process-based Scope 3 methods; SBTi-aligned Scope 3 targets in higher education; supplier-provided energy data for AI services; OECD and UN data-centre demand projections; classroom uptake rates of generative AI.
+-   *Related questions:* [Q196](#q196), [Q199](#q199), [Q250](#q250).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Expanded the evidence on K-12 uptake and leadership with Lebanese and Korean school studies, added a review placing environmental costs within AI-ethics debates, and noted an AI sustainability game that ignores its own footprint. [(1,892 → 2,221 words · 4 new sources)]{.small}
 
 ### [Q198](#q198 "Link to this question") What device-lifecycle and e-waste consequences follow from AI-driven hardware requirements in schools? {#q198}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -13193,9 +14737,17 @@ Sources: [\[SRC-414\]](#src-414) [\[SRC-339\]](#src-339) [\[SRC-1204\]](#src-120
 
 **Related questions:** [Q250](#q250), [Q194](#q194), [Q195](#q195), [Q196](#q196), [Q197](#q197)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* measured evidence that AI features exceed installed school fleet specifications; systematic cross-vendor repairability audits; replication of PIRG lifespan and cost estimates with measured outcomes; identification of the original rural–urban compatibility study; procurement research linking AI adoption to early refresh decisions; or changes to Google's AUE policy.
+-   *Indicators to monitor:* AUE expiry dates for newly certified Chromebook models; published minimum hardware requirements for AI features on school devices; cross-manufacturer spare-parts price and availability comparisons; rural–urban shares of students with AI-compatible devices; district refresh rates and recycling volumes after AI tool adoption.
+-   *Related questions:* [Q251](#q251), [Q200](#q200), [Q197](#q197), [Q250](#q250), [Q186](#q186).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: Tightened and reorganised into six sections, added recent work showing edge AI's tight hardware constraints and how AI-in-education research overlooks device footprints, and clarified where sources disagree on progress. [(2,001 → 2,154 words · 3 new sources)]{.small}
 
 ### [Q199](#q199 "Link to this question") How should the contradiction between teaching sustainability and operating energy-intensive AI be handled? {#q199}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -13239,9 +14791,17 @@ Sources: [\[SRC-1180\]](#src-1180) [\[SRC-1227\]](#src-1227) [\[SRC-1201\]](#src
 
 **Related questions:** [Q194](#q194), [Q197](#q197), [Q251](#q251), [Q195](#q195), [Q196](#q196)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent measurements of per-query and per-image energy use across models; controlled studies showing whether footprint-calculation exercises change students' later technology use; longitudinal or multi-country evaluations of AI-SEE and ARFood-style courses; revised data-centre projections; and policy decisions on data-centre siting, energy sourcing or water use.
+-   *Indicators to monitor:* published effect sizes and outcome data from integrated sustainability-AI courses; revisions to the 945 TWh and 9.3 trillion litre projections; changes in the inference share of AI energy use; disclosed per-query energy figures from model providers; regulatory moves on data-centre electricity tariffs and water permits
+-   *Related questions:* [Q201](#q201), [Q197](#q197), [Q251](#q251), [Q200](#q200).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised the answer, adding evidence from Fokoué, Liu et al., Zhao et al., Capecchi et al. and Alajaji and AlQudairi, flagging scholarly disagreement and evidence limits, citing all sources, and adding cross-references. [(894 → 2,060 words · 5 new sources)]{.small}
 
 ### [Q200](#q200 "Link to this question") What practical measures reduce the environmental cost of AI use in education without abandoning it? {#q200}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -13303,9 +14863,17 @@ Sources: [\[SRC-1388\]](#src-1388) [\[SRC-1225\]](#src-1225) [\[SRC-2331\]](#src
 
 **Related questions:** [Q195](#q195), [Q196](#q196), [Q251](#q251), [Q194](#q194), [Q197](#q197)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent, peer-reviewed measurements of energy per task and school-level evaluations of task-tiered AI rules would change these conclusions, as would pilots showing whether smaller models match learning outcomes and verified vendor disclosure of energy and water data.
+-   *Indicators to monitor:* changes in vendor energy and water disclosure and whether it is independently verified; published school-level measurements of energy saved by tiered model rules; pilot results comparing smaller and frontier models on learning outcomes; updated per-query energy benchmarks for reasoning and image models
+-   *Related questions:* [Q251](#q251), [Q196](#q196), [Q201](#q201), [Q250](#q250), [Q194](#q194).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six continuous sections and added recent work on prompt quality, staged usage frameworks, teacher dependency, ethical reviews and teacher AI-literacy surveys. Clarified which savings are projections and added a cross-reference on data-centre siting. [(1,921 → 2,352 words · 5 new sources)]{.small}
 
 ### [Q201](#q201 "Link to this question") Are data-centre siting decisions affecting the communities whose schools use these systems? {#q201}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -13357,9 +14925,17 @@ Sources: [\[SRC-482\]](#src-482) [\[SRC-477\]](#src-477) [\[SRC-479\]](#src-479)
 
 **Related questions:** [Q250](#q250), [Q196](#q196), [Q197](#q197), [Q194](#q194), [Q195](#q195)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the california and census-tract siting correlations, causal studies separating land cost, transmission capacity, tax incentives and weaker opposition, and systematic data on water allocation during shortages could change these conclusions.
+-   *Indicators to monitor:* mandatory water and energy disclosure rules; audited rather than industry-estimated shares of operators tracking water use; peer-reviewed follow-up of california and guardian figures; water authority allocation decisions during droughts; utility rate cases attributing bill increases to data-centre load; u.s. data-centre energy demand projections
+-   *Related questions:* [Q086](#q086), [Q194](#q194), [Q250](#q250).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections, added critical scholarship on water-based resistance, justice-centred energy regulation, AI taxation, digital colonialism and community voice, and noted that AI literacy research omits material infrastructure. [(1,748 → 2,147 words · 6 new sources)]{.small}
 
 ### [Q250](#q250 "Link to this question") How should schools account for the full lifecycle carbon and water footprint of AI infrastructure, from hardware manufacture through data-centre operation to device disposal? {#q250}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -13415,9 +14991,17 @@ Sources: [\[SRC-1612\]](#src-1612) [\[SRC-1618\]](#src-1618) [\[SRC-1614\]](#src
 
 **Related questions:** [Q198](#q198), [Q194](#q194), [Q201](#q201), [Q196](#q196), [Q197](#q197)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new lifecycle assessments of other models that disclose embodied hardware emissions, post-2021 reviews capturing generative AI's effects, longitudinal device-lifespan data, and vendor disclosure of manufacturing figures would revise these conclusions, as would evidence that smaller task-specific tools match educational outcomes.
+-   *Indicators to monitor:* vendor disclosure of embodied emissions and water data; replication of the BLOOM embodied-to-operational split; updated IEA data-centre electricity estimates against the 2030 projection; school device replacement rates and software-support lengths; certified e-waste recycling rates against the 22.3 percent baseline.
+-   *Related questions:* [Q194](#q194), [Q348](#q348), [Q198](#q198), [Q197](#q197), [Q201](#q201).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Trimmed redundant sentences and descriptive detail across sections to bring the length under 2610 words, keeping all sources, see-also links, voice and structure unchanged. [(2,360 → 2,593 words · 5 new sources)]{.small}
 
 ### [Q251](#q251 "Link to this question") What evidence exists that smaller, locally deployed AI models can achieve comparable educational outcomes at significantly lower energy cost? {#q251}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -13471,6 +15055,12 @@ Sources: [\[SRC-1617\]](#src-1617) [\[SRC-1616\]](#src-1616) [\[SRC-1624\]](#src
 
 **Related questions:** [Q194](#q194), [Q195](#q195), [Q199](#q199), [Q200](#q200), [Q196](#q196)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new randomised head-to-head trials comparing small locally deployed models with large models under identical pedagogical designs; a peer-reviewed replication of the Rori trial across more schools; longitudinal or multi-country studies; updated reviews of open-source models in education.
+-   *Indicators to monitor:* published randomised comparisons of small versus large models with matched pedagogy; peer-review status and replication of the Rori Ghana trial; new energy-per-inference measurements for task-specific versus multi-purpose models; benchmark results on multilingual and multi-turn tutoring tasks; education ministry or university decisions on local deployment.
+-   *Related questions:* [Q051](#q051), [Q344](#q344), [Q250](#q250).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 122: Reorganised into six connected sections, added recent work on locally deployed educational and health models and a review of open-source models in education, clarified disagreement over energy comparisons, and added cross-references. [(2,012 → 2,492 words · 4 new sources)]{.small}
 
 ## Chapter 18: Higher Education and Research {#chapter-18}
@@ -13478,6 +15068,8 @@ Sources: [\[SRC-1617\]](#src-1617) [\[SRC-1616\]](#src-1616) [\[SRC-1624\]](#src
 11 questions · 165 citations · 151 unique sources · 53 cross-references
 
 ### [Q202](#q202 "Link to this question") What is happening to the undergraduate essay as an assessment instrument? {#q202}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -13529,9 +15121,17 @@ Sources: [\[SRC-053\]](#src-053) [\[SRC-346\]](#src-346) [\[SRC-727\]](#src-727)
 
 **Related questions:** [Q208](#q208), [Q203](#q203), [Q204](#q204), [Q205](#q205), [Q206](#q206)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent peer-reviewed replications of the detector bias figures, since the 61.3 percent Chinese-student figure comes from a commercial guide; longitudinal or multi-country studies of how policy and assessment redesign actually play out; further court rulings on detection-based findings like Newby v. Adelphi.
+-   *Indicators to monitor:* independent replications of the 61.3 percent false-positive figure; updated surveys against the 68 percent no-explicit-policy baseline; further court annulments of detection-based integrity findings; other institutions withdrawing detection software as Australian Catholic University did in 2025; evaluations of oral, process-based and authentic assessment pilots; broader-database reviews of EFL AI limitations beyond Scopus.
+-   *Related questions:* [Q206](#q206), [Q252](#q252), [Q209](#q209).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, attributing every statistic to a named source, flagging the vendor detection figures, adding fresh evidence on assessment redesign, EFL limitations, online assessment and teacher AI competence, and adding cross-references. [(895 → 2,053 words · 7 new sources)]{.small}
 
 ### [Q203](#q203 "Link to this question") How is AI changing doctoral supervision and research training? {#q203}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -13583,9 +15183,17 @@ Sources: [\[SRC-758\]](#src-758) [\[SRC-165\]](#src-165) [\[SRC-720\]](#src-720)
 
 **Related questions:** [Q205](#q205), [Q208](#q208), [Q253](#q253), [Q202](#q202), [Q204](#q204)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent studies testing whether tiered green-amber-red permissions actually change candidate behaviour, longitudinal or multi-institution evidence on viva outcomes, and new evidence on detection accuracy or on how AI feedback affects independent judgment could alter these conclusions.
+-   *Indicators to monitor:* independent evaluations of whether tiered frameworks reshape practice; changes in the stated accuracy of detection software; viva outcomes where candidates cannot explain their thesis; revisions to disclosure or sandboxed-platform rules at the named institutions; published adoption or behaviour data for SCALES-AI.
+-   *Related questions:* [Q253](#q253), [Q205](#q205), [Q252](#q252).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections; added evidence on doctoral students' AI adoption (Oliveira 2024), well-being (Huang 2026), entrustment frameworks (Preiksaitis 2026) and doctoral knowledge production (Montgomery 2024); flagged disputed autonomy findings and vendor-source status. [(986 → 2,026 words · 4 new sources)]{.small}
 
 ### [Q204](#q204 "Link to this question") What is AI doing to peer review and scholarly publishing, and how are journals responding? {#q204}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -13639,9 +15247,17 @@ Sources: [\[SRC-350\]](#src-350) [\[SRC-818\]](#src-818) [\[SRC-1361\]](#src-136
 
 **Related questions:** [Q252](#q252), [Q205](#q205), [Q206](#q206), [Q202](#q202), [Q203](#q203)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the prevalence estimates, larger multi-country studies of disclosure and reviewer AI use, and policy revisions from COPE, ICMJE or WAME would alter the conclusions about how settled the rules are and how large the enforcement gap is.
+-   *Indicators to monitor:* disclosure statements placed in acknowledgements versus methods; reviewer disclosures of chatbot use reported to editors; new or revised ICMJE, COPE and WAME guidance; peer-reviewed prevalence estimates replacing Detection Drama compilations; awareness of institutional AI policies among students and postdocs
+-   *Related questions:* [Q358](#q358), [Q252](#q252), [Q253](#q253).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Converted the bulleted list of authorship criteria in the second section into a single prose sentence to remove the disallowed list formatting; all other content, wording and sources unchanged. [(1,914 → 2,320 words · 3 new sources)]{.small}
 
 ### [Q205](#q205 "Link to this question") What research-integrity failures attributable to AI have been documented, and at what rate? {#q205}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -13707,9 +15323,17 @@ Sources: [\[SRC-364\]](#src-364) [\[SRC-094\]](#src-094) [\[SRC-1077\]](#src-107
 
 **Related questions:** [Q164](#q164), [Q203](#q203), [Q204](#q204), [Q253](#q253), [Q202](#q202)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications that use a shared definition of AI-related retraction, larger multi-country datasets, and longitudinal follow-up of retraction volumes through 2024 and 2025 would change these conclusions; so would policy decisions on special-issue review standards or disclosure of reviewer LLM use.
+-   *Indicators to monitor:* convergence of systematic-review and PubMed-based counts once inclusion criteria are harmonised; the share of retractions for papers about AI versus produced with AI versus retracted for misuse; special-issue share and submission-to-acceptance timelines; median publication-to-retraction interval and post-retraction citation ratios; LLM-assisted review estimates for venues beyond ICLR 2024
+-   *Related questions:* [Q252](#q252), [Q253](#q253), [Q068](#q068).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six connected sections, flagged weaker commercial and secondary statistics more clearly, and added recent evidence on why disclosure policies may not change behaviour and how misconduct counts reflect institutional definitions. [(1,882 → 2,386 words · 5 new sources)]{.small}
 
 ### [Q206](#q206 "Link to this question") How are admissions systems responding to AI-written applications and personal statements? {#q206}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -13789,9 +15413,17 @@ Sources: [\[SRC-250\]](#src-250) [\[SRC-154\]](#src-154) [\[SRC-088\]](#src-088)
 
 **Related questions:** [Q204](#q204), [Q202](#q202), [Q203](#q203), [Q205](#q205), [Q207](#q207)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the Hollman and Chen studies beyond physical therapy and plastic surgery residency contexts, longitudinal or multi-country studies of how revision shapes applicant self-presentation, peer-reviewed validation of detection tools, and new policy decisions such as further Common App fraud-definition revisions could change these conclusions.
+-   *Indicators to monitor:* shifts in the share of institutions classed as having no explicit AI policy in commercial trackers; new explicit stances from ranked admissions offices; further Common App fraud-definition revisions; published false-positive and false-negative rates for AI-detection modules; reviewer identification rates in replications of the 56 percent study
+-   *Related questions:* [Q208](#q208), [Q204](#q204), [Q252](#q252), [Q277](#q277), [Q017](#q017), [Q202](#q202).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds a research review on AI-detection limits, AI-literacy and personal-governance perspectives on applicant responsibility, and evidence gaps in AI-driven educational systems. It also adds caveats on generalisability and new cross-references on publishing and regulation. [(1,921 → 2,327 words · 4 new sources)]{.small}
 
 ### [Q207](#q207 "Link to this question") What are the economic consequences of AI for universities' teaching-revenue models? {#q207}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -13839,9 +15471,17 @@ Sources: [\[SRC-839\]](#src-839) [\[SRC-728\]](#src-728) [\[SRC-312\]](#src-312)
 
 **Related questions:** [Q209](#q209), [Q253](#q253), [Q202](#q202), [Q203](#q203), [Q204](#q204)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications testing cost disease against Bowen's revenue theory, longitudinal or multi-country studies of whether AI savings reach tuition or administrative budgets, and peer-reviewed evidence replacing consultancy assessments would change these conclusions, as would faculty-governance policy decisions.
+-   *Indicators to monitor:* instructional share of total budgets against administrative growth; student share of education revenue; adjunct pay per credit hour; evidence that AI savings become headcount cuts rather than workload redistribution; AI-tutor compressed-degree launches
+-   *Related questions:* [Q209](#q209), [Q208](#q208).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds recent evidence on faculty and student adoption, the erosion of universities' information-scarcity premium, assessment redesign and governance readiness. It reorganises the argument into six sections and keeps all earlier claims and caveats. [(1,868 → 2,432 words · 7 new sources)]{.small}
 
 ### [Q208](#q208 "Link to this question") How is AI changing the value and delivery of graduate professional programmes? {#q208}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -13889,9 +15529,17 @@ Sources: [\[SRC-400\]](#src-400) [\[SRC-107\]](#src-107) [\[SRC-784\]](#src-784)
 
 **Related questions:** [Q227](#q227), [Q202](#q202), [Q203](#q203), [Q066](#q066), [Q204](#q204)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* outcome evaluations of redesigned assessments, longitudinal or multi-country studies of whether authentic, AI-inclusive, or process-documented formats restore discrimination between candidates, and independent validation of the dissertation marking framework; also policy decisions such as EU AI Act compliance curricula or changed bar and licensing examination formats.
+-   *Indicators to monitor:* published bar and licensing examination results for AI-assisted candidates; evaluated outcomes of clinical simulation and human-in-the-loop training in medical education; uptake of AI literacy or AI fluency competencies in graduate curricula; reported reliability of detection tools in professional programmes; independent replications of the Master's Dissertation Marking Framework.
+-   *Related questions:* [Q254](#q254), [Q207](#q207), [Q203](#q203).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added the missing reliability rating to the final section, set to 'emerging' because that section's evidence comes mainly from conceptual papers, reviews, frameworks and perception studies. No other content, wording or sources were changed. [(1,900 → 2,316 words · 4 new sources)]{.small}
 
 ### [Q209](#q209 "Link to this question") What is AI doing to the academic labour market, including adjunct and teaching-assistant work? {#q209}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -13941,9 +15589,17 @@ Sources: [\[SRC-312\]](#src-312) [\[SRC-320\]](#src-320) [\[SRC-066\]](#src-066)
 
 **Related questions:** [Q207](#q207), [Q252](#q252), [Q202](#q202), [Q203](#q203), [Q204](#q204)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that would change this answer's conclusions includes longitudinal or multi-country measurements of actual adjunct and graduate assistant employment, hours and pay; independent replications of the forward-looking displacement analysis; and policy decisions on course cancellation or uncompensated non-instructional work.
+-   *Indicators to monitor:* successive AAUP tenure-track versus contingent faculty shares after fall 2023; CUPA-HR adjunct pay per credit hour and course-cancellation rates; BLS teaching assistant employment and median wage series; changes in section sizes or course loads per adjunct or graduate assistant; AAUP counts of graduate student employees.
+-   *Related questions:* [Q363](#q363), [Q083](#q083), [Q204](#q204).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: The closing assessment now links each claim to its supporting evidence, presents the indicators worth watching as prose, and completes its conclusion about adjuncts and teaching assistants. [(1,938 → 2,373 words · 4 new sources)]{.small}
 
 ### [Q252](#q252 "Link to this question") What is AI doing to the academic conference system, preprint culture, and peer review — and are hallucinated citations appearing in published literature? {#q252}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -13987,9 +15643,17 @@ Sources: [\[SRC-1631\]](#src-1631) [\[SRC-1542\]](#src-1542) [\[SRC-1533\]](#src
 
 **Related questions:** [Q204](#q204), [Q209](#q209), [Q202](#q202), [Q203](#q203), [Q205](#q205)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the GPTZero NeurIPS 2025 citation audit, multi-venue or longitudinal studies extending the ICLR, NeurIPS, CoRL and EMNLP review estimates and the PubMed vocabulary analysis, and evidence that fabricated references are being cited by later work would change these conclusions, as would new reviewer-AI policies such as the NIH notice.
+-   *Indicators to monitor:* rates of LLM-modified text in peer reviews by venue and deadline proximity; flagged hallucinated citations in accepted papers from independent audits; share of PubMed abstracts with LLM-characteristic vocabulary; submission volumes relative to reviewer numbers; preprint policies on automatically generated submissions
+-   *Related questions:* [Q241](#q241), [Q253](#q253).
+
 **What changed in this edition:** This answer is unchanged in Edition 125.
 
 ### [Q253](#q253 "Link to this question") How are universities restructuring research data management and open-science policies in response to AI tools that can process, summarise, and generate research outputs? {#q253}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -14033,9 +15697,17 @@ Sources: [\[SRC-1540\]](#src-1540) [\[SRC-1640\]](#src-1640) [\[SRC-1633\]](#src
 
 **Related questions:** [Q203](#q203), [Q205](#q205), [Q207](#q207), [Q202](#q202), [Q204](#q204)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence from later editions of the European Commission guidelines, changed funder rules such as NIH notice NOT-OD-23-149 or UKRI's September 2024 policy, court or regulator readings of the 2019 Directive's Article 3 and Article 4 exceptions, and new studies of AI use in scholarly writing beyond the Kobak estimate.
+-   *Indicators to monitor:* revisions to the European Commission's living guidelines; changes to NIH notice NOT-OD-23-149 or UKRI's assessor and applicant rules; universities adopting or declining text and data mining opt-outs for repositories; updated estimates of LLM-processed abstracts beyond the 13.5 percent figure; publisher AI-licensing deals and author-consultation disclosures.
+-   *Related questions:* [Q203](#q203), [Q205](#q205), [Q207](#q207), [Q202](#q202), [Q204](#q204).
+
 **What changed in this edition:** This answer is unchanged in Edition 125.
 
 ### [Q363](#q363 "Link to this question") How should adult reskilling and lifelong civic education for the AI era draw on Knowles's andragogy and Mezirow's transformative learning theory? {#q363}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 3 cross-references
 
@@ -14078,6 +15750,8 @@ Disputed aspects
 9 questions · 127 citations · 97 unique sources · 45 cross-references
 
 ### [Q210](#q210 "Link to this question") What must initial teacher education now include about AI, and what do programmes actually teach? {#q210}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -14149,11 +15823,19 @@ Sources: [\[SRC-136\]](#src-136) [\[SRC-1158\]](#src-1158) [\[SRC-673\]](#src-67
 
 **Related questions:** [Q217](#q217), [Q254](#q254), [Q211](#q211), [Q212](#q212), [Q214](#q214)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of PAICE-based outcome evaluations, longitudinal or multi-country studies of ITE programmes, and national policy decisions on teacher AI frameworks could change whether short, concept-driven instruction and programme design actually produce teacher competence.
+-   *Indicators to monitor:* national AI frameworks for teachers beyond the seven reported by 2022; trust-in-AI scores changing significantly after short training; teacher educators reporting confidence in modelling AI; programmes tracking candidate progress across the five dimensions; faculty-specific AI competency frameworks in medical education
+-   *Related questions:* [Q052](#q052), [Q254](#q254), [Q212](#q212), [Q255](#q255).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and restructured the answer, attributing the review to Pinto et al. and adding Hungarian survey data, medical-education parallels on faculty competencies, teacher AI anxiety and partnership inquiry, plus cross-references. [(872 → 2,055 words · 6 new sources)]{.small}
 
 ### [Q211](#q211 "Link to this question") How is AI being used in teacher recruitment, evaluation, and classroom surveillance? {#q211}
 
 **Scope:** AI in teacher evaluation, performance monitoring and classroom surveillance. The evidence on recruitment and retention is treated in [Q215](#q215).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -14235,9 +15917,17 @@ Sources: [\[SRC-200\]](#src-200) [\[SRC-974\]](#src-974) [\[SRC-315\]](#src-315)
 
 **Related questions:** [Q215](#q215), [Q210](#q210), [Q212](#q212), [Q214](#q214), [Q216](#q216)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent district-level outcome evidence on AI screening, replications of the Warr and Heath audit using job-related data, validation studies showing whether language features predict teacher effectiveness across subjects and contexts, or policy shifts such as New York City's bias-audit requirement could alter these conclusions.
+-   *Indicators to monitor:* completion of the IES-funded applicant language-feature validity study; district-level hiring outcome data from US districts; rates of applicant notification compared with the reported 2 percent awareness; recruiter follow-through compared with the reported 90 percent; independent audits of vendor privacy and encryption claims for observation tools
+-   *Related questions:* [Q215](#q215), [Q255](#q255), [Q254](#q254).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Restructured into six continuous sections and added evidence on language-model bias, programme-level AI literacy, faculty competency frameworks and privacy risks of emotion-tracking, with clearer limits on what each study shows. [(1,874 → 2,223 words · 4 new sources)]{.small}
 
 ### [Q212](#q212 "Link to this question") What measured effect does AI have on teacher workload and burnout? {#q212}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -14311,9 +16001,17 @@ Sources: [\[SRC-1176\]](#src-1176) [\[SRC-1355\]](#src-1355) [\[SRC-1059\]](#src
 
 **Related questions:** [Q215](#q215), [Q210](#q210), [Q211](#q211), [Q214](#q214), [Q216](#q216)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of the EEF cluster-randomised trial in other settings, experimental studies that measure burnout and total working hours directly, longitudinal designs tracking retention, and studies verifying the cited survey and hidden-labour findings would change the answer's conclusions.
+-   *Indicators to monitor:* experimental trials reporting burnout or total weekly hours as outcomes; primary sources behind the OpenEduCat figures; follow-up TALIS or Gallup–Walton waves on hours worked versus perceived relief; longitudinal tests of the self-efficacy pathway; larger samples comparing AI and teacher feedback quality
+-   *Related questions:* [Q215](#q215), [Q211](#q211), [Q254](#q254).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Converted the bulleted list of time-saving task areas in the third section into continuous prose to remove the disallowed list formatting; all other content, wording and sources unchanged. [(836 → 2,052 words · 5 new sources)]{.small}
 
 ### [Q214](#q214 "Link to this question") How does mandated AI use affect teachers' professional autonomy and judgment? {#q214}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 5 cross-references
 
@@ -14363,11 +16061,19 @@ Sources: [\[SRC-1168\]](#src-1168) [\[SRC-1039\]](#src-1039) [\[SRC-920\]](#src-
 
 **Related questions:** [Q216](#q216), [Q217](#q217), [Q254](#q254), [Q255](#q255), [Q048](#q048)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications and longitudinal or multi-country studies of mandated AI use, especially covering practising primary and lower-secondary teachers, and policy decisions on human verification, prohibition or local discretion would change this answer's conclusions.
+-   *Indicators to monitor:* state-level guidance shifting between human-verification mandates, prohibitions and recommendation-based approaches; adoption of teacher-discretion traffic-light frameworks; studies of practising primary and lower-secondary teachers; evidence on competence atrophy under replacement-mode tools
+-   *Related questions:* [Q316](#q316), [Q217](#q217), [Q255](#q255), [Q254](#q254).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections and added new evidence on teachers' AI literacy, acceptance models, ethical competence and gaps in the K–12 research base, while keeping every original claim and caveat. [(1,918 → 2,209 words · 5 new sources)]{.small}
 
 ### [Q215](#q215 "Link to this question") Is AI affecting teacher recruitment and retention, and in which direction? {#q215}
 
 **Scope:** The evidence on whether AI affects teacher recruitment and retention. Evaluation and surveillance are treated in [Q211](#q211).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -14427,9 +16133,17 @@ Sources: [\[SRC-200\]](#src-200) [\[SRC-1275\]](#src-1275) [\[SRC-341\]](#src-34
 
 **Related questions:** [Q211](#q211), [Q212](#q212), [Q210](#q210), [Q214](#q214), [Q216](#q216)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent audits of AI hiring tools and longitudinal studies linking AI workload relief to actual teacher retention, especially outside vendor-affiliated samples; results from the IES-funded prediction project; and district policies on disclosure, auditing and human review of AI screening would change the conclusions.
+-   *Indicators to monitor:* publication of the IES-funded study on predicting teacher quality and retention; bias audits of hiring tools; candidate withdrawal rates tied to robotic or impersonal processes; the share of districts with a formal AI policy covering hiring; independent replications of retention effects beyond vendor-affiliated evidence.
+-   *Related questions:* [Q211](#q211), [Q212](#q212), [Q255](#q255), [Q254](#q254), [Q210](#q210).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Converted the bulleted list of implementation choices in the final section into a single prose sentence so that no lists remain. All other content, wording, voice and source labels are unchanged. [(1,967 → 2,391 words · 6 new sources)]{.small}
 
 ### [Q216](#q216 "Link to this question") What new professional roles are emerging in schools because of AI? {#q216}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -14503,9 +16217,17 @@ Sources: [\[SRC-140\]](#src-140) [\[SRC-379\]](#src-379) [\[SRC-886\]](#src-886)
 
 **Related questions:** [Q214](#q214), [Q217](#q217), [Q254](#q254), [Q255](#q255), [Q210](#q210)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes independent replications of the Irish principal interviews, studies beyond the exceptional award-winning principal sample, longitudinal or multi-country studies of coordinator roles and distributed leadership, and national policy decisions on AI leadership that settle titles and reporting lines.
+-   *Indicators to monitor:* titles, responsibilities and reporting lines of AI Coordinator posts in districts and county offices; job postings for AI Instructional, Transformation and Systems roles; university leadership programmes adding AI competencies; teacher candidates' AI literacy in initial preparation; national guidance on AI leadership
+-   *Related questions:* [Q254](#q254), [Q212](#q212), [Q214](#q214), [Q217](#q217), [Q215](#q215), [Q255](#q255).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Removed a duplicated governance paragraph, attributed every claim to its source, flagged vendor and marketing sources, added evidence from Kumar and Sarkar, Gorman and Brennan, López Costa, and Kelley and Wenzel, and added cross-references. Converted all numbered and bulleted lists into running prose to comply with the no-lists rule. [(1,004 → 2,086 words · 4 new sources)]{.small}
 
 ### [Q217](#q217 "Link to this question") What would a professional standard or code of practice for teachers' AI use contain? {#q217}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -14611,9 +16333,17 @@ Sources: [\[SRC-136\]](#src-136) [\[SRC-135\]](#src-135) [\[SRC-1130\]](#src-113
 
 **Related questions:** [Q254](#q254), [Q210](#q210), [Q214](#q214), [Q216](#q216), [Q255](#q255)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of small exploratory studies such as Polly's (2026), longitudinal or multi-country studies of teacher beliefs beyond the cross-sectional Croatian survey, and state policy changes that make AI guidance binding would change these conclusions.
+-   *Indicators to monitor:* independent replications of the disciplinary-knowledge finding in Polly's (2026) study; multi-country studies of teacher beliefs shaping preferred AI pedagogies; state guidance shifting from advisory to binding human-in-the-loop requirements; uniform versus jurisdiction-specific rules on delegating grading or evaluation; revisions to UNESCO's AI CFT
+-   *Related questions:* [Q216](#q216), [Q214](#q214), [Q101](#q101), [Q255](#q255), [Q254](#q254).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Converted all bulleted lists (UNESCO guiding principles, state human-in-the-loop comparisons, common guidance themes, open governance decisions, and recent studies) into running prose; all other content, wording and sources unchanged. [(1,041 → 2,127 words · 6 new sources)]{.small}
 
 ### [Q254](#q254 "Link to this question") What does continuing professional development for teacher AI literacy look like in practice — which programmes have been formally evaluated and what do they show? {#q254}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -14659,11 +16389,19 @@ Sources: [\[SRC-1649\]](#src-1649) [\[SRC-1650\]](#src-1650) [\[SRC-1460\]](#src
 
 **Related questions:** [Q217](#q217), [Q054](#q054), [Q210](#q210), [Q214](#q214), [Q216](#q216)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New rigorous evaluations of named AI-literacy programmes, especially independent replications of the English randomised trial, longitudinal follow-up of teachers, studies linking training to student outcomes, and independent evaluation of the American Federation of Teachers academy, would change these conclusions.
+-   *Indicators to monitor:* RAND district-panel shares of U.S. districts training teachers on AI; low- versus high-poverty provision gaps; randomised trials of AI professional development reporting student outcomes; independent evaluations of the American Federation of Teachers academy; gaps between self-reported and measured time savings.
+-   *Related questions:* [Q217](#q217), [Q054](#q054), [Q210](#q210), [Q214](#q214), [Q216](#q216).
+
 **What changed in this edition:** This answer is unchanged in Edition 125.
 
 ### [Q255](#q255 "Link to this question") How are teacher unions and professional associations responding to AI in schools, and what collective-bargaining agreements or professional standards have emerged? {#q255}
 
 **Scope:** Collective bargaining and negotiated outcomes: contract clauses, agreements and disputes over AI. Professional standards and accreditation are treated in [Q076](#q076).
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -14725,6 +16463,12 @@ Sources: [\[SRC-1459\]](#src-1459) [\[SRC-1425\]](#src-1425) [\[SRC-1465\]](#src
 
 **Related questions:** [Q076](#q076), [Q214](#q214), [Q216](#q216), [Q217](#q217), [Q254](#q254)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent replications of the science-teacher ChatGPT workload trial in other contexts; multi-country and longitudinal studies of AI's effect on teacher time and quality; evidence on whether clauses like those in St. Paul and Rowan College are enforced in practice; further policy decisions, such as updates to England's generative AI policy paper.
+-   *Indicators to monitor:* share of collective-bargaining agreements with explicit AI clauses; new contract language on job displacement, AI-based evaluation and AI-enabled harassment; NEA and AFT policy updates and task-force outputs; progress of the AFT National Academy toward training 400,000 educators; RAND district data on AI training in high-poverty districts; updates to England's generative AI policy paper
+-   *Related questions:* [Q214](#q214), [Q254](#q254), [Q217](#q217), [Q076](#q076).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Reorganised into six sections, added recent research on AI-supported teacher training and AI-based teacher evaluation to show how thin the evidence remains, and added cross-references, including to the standards and accreditation entry. [(2,089 → 2,495 words · 4 new sources)]{.small}
 
 ## Chapter 20: Security, Safety, and Institutional Risk {#chapter-20}
@@ -14732,6 +16476,8 @@ Sources: [\[SRC-1459\]](#src-1459) [\[SRC-1425\]](#src-1425) [\[SRC-1465\]](#src
 12 questions · 196 citations · 166 unique sources · 58 cross-references
 
 ### [Q218](#q218 "Link to this question") How vulnerable are school AI systems to prompt injection and manipulation by students or outsiders? {#q218}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 18 citations · 18 sources · 5 cross-references
 
@@ -14783,9 +16529,17 @@ Sources: [\[SRC-1001\]](#src-1001) [\[SRC-817\]](#src-817) [\[SRC-1041\]](#src-1
 
 **Related questions:** [Q221](#q221), [Q256](#q256), [Q275](#q275), [Q276](#q276), [Q278](#q278)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent measurements of attack success in live school deployments, especially against commercial products with their own guardrails; replications of the benchmark (0.73–0.82) and red-team (94–100%) results; longitudinal or multi-country studies of student injection behaviour; or policy decisions on AI systems that write to gradebooks.
+-   *Indicators to monitor:* attack success rates in live classroom deployments compared with the 0.73–0.82 benchmark figures; red-team success rates on automated grading above or below 94–100%; whether OWASP keeps prompt injection at LLM01 as an architectural weakness; reported gradebook manipulation or student-data exposure incidents; published defences for educational grading pipelines
+-   *Related questions:* [Q221](#q221), [Q275](#q275), [Q121](#q121), [Q147](#q147), [Q144](#q144), [Q220](#q220), [Q224](#q224), [Q222](#q222).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added evidence that prompting skill is now taught in classrooms, that custom tutors and model-judged lesson planning widen the injection surface, and that school-leadership governance frameworks apply to injection risk. [(1,878 → 2,301 words · 5 new sources)]{.small}
 
 ### [Q220](#q220 "Link to this question") How widespread is AI-enabled bullying, including deepfakes of students and staff, and what works against it? {#q220}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -14873,9 +16627,17 @@ Sources: [\[SRC-1053\]](#src-1053) [\[SRC-539\]](#src-539) [\[SRC-954\]](#src-95
 
 **Related questions:** [Q223](#q223), [Q224](#q224), [Q225](#q225), [Q278](#q278), [Q013](#q013)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent prevalence studies using representative student samples rather than principal reports, controlled evaluations of prevention, policy and victim-support layers against deepfake outcomes, multi-country or longitudinal studies, and enforcement decisions under the Take It Down Act and DEFIANCE Act could change these conclusions.
+-   *Indicators to monitor:* updated RAND-style principal survey rates of schools reporting AI-generated bullying; student surveys with direct prevalence questions; share of U.S. districts revising codes of conduct to name AI-generated content; educator professional-development coverage on deepfake incidents; NCMEC CyberTipline counts of AI-generated abuse material; federal cases under the Take It Down Act and DEFIANCE Act
+-   *Related questions:* [Q182](#q182), [Q145](#q145), [Q122](#q122), [Q168](#q168), [Q324](#q324), [Q256](#q256), [Q276](#q276), [Q224](#q224).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Added new evidence on trainee teachers' low confidence in government deepfake responses, scalable teacher training, leadership readiness and AI literacy's links to ethics, plus links to media-literacy and behavioural-tracking questions. [(1,922 → 2,345 words · 4 new sources)]{.small}
 
 ### [Q221](#q221 "Link to this question") What threatens the integrity of academic records when AI systems write to them? {#q221}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 5 cross-references
 
@@ -14937,9 +16699,17 @@ Sources: [\[SRC-1318\]](#src-1318) [\[SRC-624\]](#src-624) [\[SRC-470\]](#src-47
 
 **Related questions:** [Q275](#q275), [Q256](#q256), [Q278](#q278), [Q218](#q218), [Q224](#q224)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the grading-accuracy and detector false-positive findings, longitudinal or multi-country studies of how AI-written grades are corrected, and policy decisions on FERPA amendment rights, liability frameworks and vendor write-access would change these conclusions.
+-   *Indicators to monitor:* grading-agreement rates on open-ended work; detector false-positive and non-native speaker flag rates; institutions dropping or restricting AI detectors; vendors offering direct grade write-back to student-information systems; security incidents involving chatbot write access
+-   *Related questions:* [Q154](#q154), [Q244](#q244), [Q144](#q144), [Q218](#q218), [Q257](#q257), [Q225](#q225), [Q017](#q017), [Q275](#q275).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds recent studies on how students and staff experience integrity policies, why policy awareness may not change behaviour, and how universities might govern AI, plus links to agentic AI and vendor dependency. [(2,105 → 2,346 words · 4 new sources)]{.small}
 
 ### [Q222](#q222 "Link to this question") What should a school's AI incident-response procedure contain? {#q222}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -15027,9 +16797,17 @@ Sources: [\[SRC-975\]](#src-975) [\[SRC-814\]](#src-814) [\[SRC-421\]](#src-421)
 
 **Related questions:** [Q225](#q225), [Q257](#q257), [Q275](#q275), [Q218](#q218), [Q220](#q220)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new independent evaluations of school AI deployments and comparative studies of incident-role configurations would change these conclusions, as would multi-country longitudinal data on under-18 generative AI use, since current support rests on analogy with cybersecurity and practitioner guidance rather than evaluated school deployments.
+-   *Indicators to monitor:* publication of evaluated school incident-response deployments; comparative outcome studies of named-role versus committee structures; replication of Józsa-style surveys of under-18 generative AI use beyond Hungary; revisions to NIST AI RMF 1.0 and CSF 2.0; updates to IAPP and Coalition for Secure AI incident guidance
+-   *Related questions:* [Q218](#q218), [Q220](#q220), [Q221](#q221), [Q182](#q182), [Q224](#q224), [Q223](#q223), [Q225](#q225), [Q073](#q073).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Deepened from about 929 to about 2267 words in heading-free sections, adding 6 recent peer-reviewed sources while keeping the earlier text and its sources. [(929 → 2,267 words · 6 new sources)]{.small}
 
 ### [Q223](#q223 "Link to this question") What belongs on a school's AI risk register, and who owns each item? {#q223}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -15135,9 +16913,17 @@ Sources: [\[SRC-975\]](#src-975) [\[SRC-1121\]](#src-1121) [\[SRC-1385\]](#src-1
 
 **Related questions:** [Q220](#q220), [Q225](#q225), [Q218](#q218), [Q221](#q221), [Q222](#q222)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New evidence that would change these conclusions includes outcome studies showing whether school AI risk registers actually reduce incidents, longitudinal or multi-country studies of school AI governance, larger replications of the cross-sectional teacher-leader survey, and policy decisions such as changes to the EU AI Act, FERPA or COPPA.
+-   *Indicators to monitor:* published outcome studies of school AI risk registers; school-specific governance evidence growing relative to higher-education transfer sources; teacher-leader gaps in AI familiarity and confidence in larger samples; incident reports tied to specific tools across the nine risk domains
+-   *Related questions:* [Q256](#q256), [Q220](#q220), [Q182](#q182), [Q218](#q218), [Q221](#q221), [Q121](#q121), [Q147](#q147), [Q225](#q225).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Converted the bulleted list of indicators in the controls section into a single prose sentence so the answer contains no lists. All other content, wording and sources are unchanged. [(989 → 2,267 words · 5 new sources)]{.small}
 
 ### [Q224](#q224 "Link to this question") What are the risks of shadow AI use — unapproved tools used by staff and students — and how is it detected? {#q224}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -15195,9 +16981,17 @@ Sources: [\[SRC-1002\]](#src-1002) [\[SRC-1105\]](#src-1105) [\[SRC-627\]](#src-
 
 **Related questions:** [Q220](#q220), [Q221](#q221), [Q256](#q256), [Q257](#q257), [Q276](#q276)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* independent studies that measure unapproved AI use directly in schools and among younger students, rather than higher-education samples; court rulings or regulatory decisions on whether schools are liable for breaches caused by unapproved tools; longitudinal evaluations of network monitoring and discovery techniques.
+-   *Indicators to monitor:* vendor-independent incidence data on browser-extension exfiltration in schools; enforcement actions or court rulings on shadow AI breaches under FERPA, COPPA or GDPR; revisions to U.S. Department of Education and NEA AI guidance; replications of Gasaymeh et al. and Enriquez et al. in school settings; evidence on whether DNS logging and endpoint enforcement reduce unapproved use
+-   *Related questions:* [Q218](#q218), [Q220](#q220), [Q121](#q121), [Q147](#q147), [Q083](#q083), [Q186](#q186), [Q192](#q192), [Q223](#q223).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections; added higher-education adoption studies with samples and limits; flagged vendor sources; added surveillance caveat for detection; fixed a FERPA typo; cross-referenced [Q218](#q218), [Q220](#q220) and [Q083](#q083). [(929 → 2,014 words · 7 new sources)]{.small}
 
 ### [Q225](#q225 "Link to this question") What dependency risk does a school accept when core teaching functions rely on a single AI provider? {#q225}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 21 citations · 21 sources · 5 cross-references
 
@@ -15261,9 +17055,17 @@ Sources: [\[SRC-1195\]](#src-1195) [\[SRC-384\]](#src-384) [\[SRC-525\]](#src-52
 
 **Related questions:** [Q220](#q220), [Q222](#q222), [Q223](#q223), [Q218](#q218), [Q221](#q221)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* longitudinal or multi-country studies of schools that adopted and then abandoned a single AI provider; independent tests of frimpong's expiration theory applied to school procurement; and policy decisions on FERPA-style direct control over third-party education vendors could change these conclusions.
+-   *Indicators to monitor:* bankruptcies, acquisitions or discontinuations of education AI vendors used by districts; verified, not merely signed, data-deletion and no-training clauses at contract termination; auditability requirements adopted in school AI procurement; empirical studies tracking schools that switched providers; evidence of pedagogical or epistemic lock-in after a vendor change.
+-   *Related questions:* [Q221](#q221), [Q257](#q257), [Q114](#q114), [Q214](#q214), [Q246](#q246), [Q122](#q122), [Q073](#q073), [Q124](#q124).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Added new studies on school leaders, administrators and pre-service teachers that show uneven readiness and the value of in-house expertise. Added the requested see-also cross-references. Tightened wording throughout without removing content. [(2,285 → 2,569 words · 4 new sources)]{.small}
 
 ### [Q256](#q256 "Link to this question") What data-minimisation, retention, and deletion policies should schools adopt for student interaction logs generated by AI systems? {#q256}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -15317,9 +17119,17 @@ Sources: [\[SRC-1511\]](#src-1511) [\[SRC-1660\]](#src-1660) [\[SRC-1449\]](#src
 
 **Related questions:** [Q221](#q221), [Q276](#q276), [Q218](#q218), [Q224](#q224), [Q257](#q257)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence such as independent replications of re-identification estimates for conversational logs rather than structured demographic data; longitudinal or multi-country studies of vendor deletion practices; FTC or Department of Education enforcement decisions and guidance on AI training and derived models.
+-   *Indicators to monitor:* compliance with the amended COPPA rule by April 2026; FTC orders requiring deletion of models derived from student data; districts adopting Student Data Privacy Consortium deletion clauses; new re-identification studies of interaction logs; schools publishing retention schedules families can read.
+-   *Related questions:* [Q093](#q093), [Q257](#q257), [Q246](#q246).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Opens with a direct answer and consolidates repeated regulatory material. Adds recent studies on log analytics, school leadership and teacher practice, cross-references related questions, and flags limits of the re-identification and memorisation evidence. [(2,108 → 2,394 words · 3 new sources)]{.small}
 
 ### [Q257](#q257 "Link to this question") How should schools respond when they discover that a third-party AI tool has been training on their students' data without adequate consent or notification? {#q257}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -15379,9 +17189,17 @@ Sources: [\[SRC-1511\]](#src-1511) [\[SRC-1661\]](#src-1661) [\[SRC-1422\]](#src
 
 **Related questions:** [Q221](#q221), [Q222](#q222), [Q224](#q224), [Q256](#q256), [Q276](#q276)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Independent replications of the Edmodo and Everalbum remedies in education settings, longitudinal or multi-country studies of vendor training practices, new EU or US regulatory decisions on children's data, and published school-level case studies would change these conclusions, since the answer notes that few such cases exist.
+-   *Indicators to monitor:* FTC and state attorney general actions against edtech vendors; GDPR supervisory authority rulings on legitimate interests for children's data; further orders requiring deletion of models; changes to FERPA guidance from the Student Privacy Policy Office; published accounts of school responses to vendor training on pupils' data
+-   *Related questions:* [Q225](#q225), [Q256](#q256).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: Reorganised into six sections and added evidence on teachers' privacy concerns and institutional gaps, and on low-income settings' capacity constraints. Cross-references to vendor dependency and deletion policy were added, with all original claims retained. [(2,056 → 2,436 words · 2 new sources)]{.small}
 
 ### [Q275](#q275 "Link to this question") What does agentic AI change about student autonomy and academic integrity when systems can plan, search, draft, revise, and submit multi-step academic work with little supervision? {#q275}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 4 cross-references
 
@@ -15451,6 +17269,8 @@ Disputed aspects
 
 ### [Q276](#q276 "Link to this question") What rules should govern behavioural tracking, biometric inference, and emotion recognition in AI-powered learning systems? {#q276}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 4 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 86% of cited sources [(how this is computed)](#corrections)
@@ -15488,6 +17308,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: New in this edition: an analysis of rules for inference-based surveillance in learning systems, covering emotion recognition, biometric identification, proctoring, behavioural analytics and the EU AI Act's educational prohibition. [(0 → 2,188 words · 16 new sources)]{.small}
 
 ### [Q278](#q278 "Link to this question") How should education systems prepare for AI-enabled credential fraud, synthetic identities, and AI-assisted academic impersonation? {#q278}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -15552,6 +17374,8 @@ Disputed aspects
 6 questions · 86 citations · 60 unique sources · 31 cross-references
 
 ### [Q266](#q266 "Link to this question") What is the full cost of adopting, operating, maintaining, and eventually replacing or leaving an AI system in an educational institution? {#q266}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 4 cross-references
 
@@ -15622,6 +17446,8 @@ Sources: [\[SRC-446\]](#src-446) [\[SRC-1673\]](#src-1673) [\[SRC-2284\]](#src-2
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Trimmed wording throughout (study descriptions, caveats, cross-references and scenario phrasing) to bring the answer under the word limit; all sources, figures, caveats and structure are retained. [(2,402 → 2,643 words · 6 new sources)]{.small}
 
 ### [Q267](#q267 "Link to this question") How should educational institutions finance AI, and how should they weigh that expenditure against competing educational needs? {#q267}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 8 cross-references
 
@@ -15695,6 +17521,8 @@ Sources: [\[SRC-2057\]](#src-2057) [\[SRC-1673\]](#src-1673) [\[SRC-1675\]](#src
 
 ### [Q268](#q268 "Link to this question") What evidence would establish whether an educational AI investment delivers financial savings, productivity gains, educational value, or a worthwhile combination of these outcomes? {#q268}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 4 cross-references
 
 answer confidence medium · 0.66 · verbatim evidence for 50% of cited sources [(how this is computed)](#corrections)
@@ -15765,6 +17593,8 @@ Sources: [\[SRC-1650\]](#src-1650) [\[SRC-1176\]](#src-1176) [\[SRC-1680\]](#src
 
 **Scope:** The finance lens on the teacher workforce (size, cost and budget effects). Adoption patterns and workload are treated in [Q058](#q058).
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 10 citations · 10 sources · 6 cross-references
 
 answer confidence medium · 0.63 · verbatim evidence for 47% of cited sources [(how this is computed)](#corrections)
@@ -15821,6 +17651,8 @@ Sources: [\[SRC-1176\]](#src-1176) [\[SRC-1286\]](#src-1286) [\[SRC-1679\]](#src
 
 ### [Q270](#q270 "Link to this question") What costs do parents and households bear as AI enters education, and how do those costs differ between families? {#q270}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 5 cross-references
 
 answer confidence medium · 0.65 · verbatim evidence for 25% of cited sources [(how this is computed)](#corrections)
@@ -15865,7 +17697,7 @@ Supervising AI use, checking outputs, learning the tools, and discussing accepta
 
 A conceptual analysis by Autenrieth, Schluchter and Schulz (2026) explains why access alone does not close this gap. Drawing on transformative learning theory, critical disability studies, and affordance theory, they propose the ideas of an "AI divide" and an "ability divide". In their account, exclusion arises not only from unequal access or skills. It also arises from unequal capacities to perceive, interpret, and make use of what AI-mediated tools offer. Their argument is theoretical rather than empirical. Still, it matches the Pew pattern: lower-income teens were less aware of ChatGPT, and their parents were less likely to discuss chatbots with them. On this view, part of the household cost is the work of turning a tool into a usable educational support, and that capacity is unequally distributed.
 
-AI tools also presuppose a capable device and reliable internet, and in the United States public support for internet access has shrunk. The federal Affordable Connectivity Program gave eligible households up to \$30 a month off internet service, or up to \$75 on qualifying Tribal lands. It also offered a one-time discount of up to \$100 on a computer or tablet. The Federal Communications Commission reports that more than 20 million households enrolled. It also reports that the monthly discount ended on 1 June 2024 because Congress provided no further funding.
+AI tools also presuppose a capable device and reliable internet, and in the United States public support for internet access has shrunk. The federal Affordable Connectivity Program gave eligible households up to \$30 a month off internet service, or up to \$75 on qualifying Tribal lands. It also offered a one-time discount of up to \$100 on a computer or tablet. The Federal Communications Commission reports that more than 23 million households enrolled. It also reports that the monthly discount ended on 1 June 2024 because Congress provided no further funding.
 
 The programme was not designed for AI. Its end, however, returned connectivity costs to the households least able to bear them, just as AI tools began to assume constant access. Schools that issue a device to every student offset part of this cost. Families sharing one phone or depending on mobile data are disadvantaged when AI-supported homework assumes a laptop and broadband ([Q190](#q190), [Q193](#q193)).
 
@@ -15903,9 +17735,11 @@ Sources: [\[SRC-1243\]](#src-1243) [\[SRC-1684\]](#src-1684) [\[SRC-1685\]](#src
 -   *Indicators to monitor:* consumer AI prices and free-tier limits; share of districts providing student AI tools; records of schools recommending paid AI products; Pew income gaps in teen chatbot reliance; home broadband affordability; the source behind [Q192](#q192)'s 73% figure ([\[SRC-1243\]](#src-1243)).
 -   *Related questions:* [Q129](#q129), [Q187](#q187), [Q190](#q190), [Q192](#q192), [Q193](#q193), [Q266](#q266), [Q267](#q267), [Q268](#q268), [Q271](#q271).
 
-**What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 123: This revision adds research on the AI and ability divides, a study of school leaders, and data-centre environmental costs. It flags a vendor's parent-usage figure as marketing and attributes every survey statistic in the text. [(1,891 → 2,485 words · 3 new sources)]{.small}
+**What changed in this edition:** Editorial correction (staged 28 November 2026): the Affordable Connectivity Program enrolment figure now matches the cited Federal Communications Commission source, more than 23 million households rather than 20 million. No other text changed.
 
 ### [Q271](#q271 "Link to this question") What costs do students bear as AI enters education, and how might those costs affect affordability, debt, and participation? {#q271}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 4 cross-references
 
@@ -15963,6 +17797,8 @@ Sources: [\[SRC-1685\]](#src-1685) [\[SRC-1684\]](#src-1684) [\[SRC-1145\]](#src
 
 **Scope:** What authorship, originality and artistic intent mean when generative AI separates conceiving, executing and owning a creative work. Classroom pedagogy and assessment design in arts courses are treated in [Q227](#q227).
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 4 cross-references
 
 answer confidence high · 0.83 · verbatim evidence for 90% of cited sources [(how this is computed)](#corrections)
@@ -16010,6 +17846,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how generative AI separates conception, execution, and ownership in student creative work, reviewing evidence on authorship, originality, homogenisation, replication, and process-based readings of artistic intent. [(0 → 2,109 words · 16 new sources)]{.small}
 
 ### [Q281](#q281 "Link to this question") How does reliance on text-to-image diffusion models during the ideation phase affect visual arts students' divergent thinking and "visual fixation"? {#q281}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 4 cross-references
 
@@ -16066,6 +17904,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how text-to-image tools in early ideation affect students' design fixation and divergent thinking, weighing experimental, observational and historical evidence and outlining sequencing and literacy-based pedagogical responses. [(0 → 2,029 words · 11 new sources)]{.small}
 
 ### [Q282](#q282 "Link to this question") What ethical and copyright frameworks should art and design educators teach regarding training-data provenance, style mimicry, and artists' rights? {#q282}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 4 cross-references
 
@@ -16128,6 +17968,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: a framework for teaching art and design students about training-data provenance, style mimicry versus influence, artists' rights, ecosystem effects, and disclosure-based studio practice under legal uncertainty. [(0 → 2,222 words · 16 new sources)]{.small}
 
 ### [Q283](#q283 "Link to this question") How can performing arts and theatre programs use AI for dramaturgy, script analysis, and stage design without undermining embodied rehearsal and human ensemble presence? {#q283}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -16205,6 +18047,8 @@ Disputed aspects
 
 ### [Q284](#q284 "Link to this question") What is the pedagogical role of AI in music composition, sound design, and audio production courses, and where must acoustic/instrumental mastery be protected? {#q284}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 5 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 86% of cited sources [(how this is computed)](#corrections)
@@ -16265,6 +18109,8 @@ Disputed aspects
 
 ### [Q285](#q285 "Link to this question") Why do "process-over-product" studio portfolios and physical sketchbooks become the primary assessment anchor in AI-era arts education? {#q285}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 3 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -16322,6 +18168,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains why process portfolios and physical sketchbooks anchor AI-era arts assessment, drawing on validity theory, drawing and longhand cognition research, AI-induced design fixation, and equity and fabrication limits. [(0 → 2,045 words · 13 new sources)]{.small}
 
 ### [Q286](#q286 "Link to this question") How should studio art and design critiques evolve when students present hybrid human-AI workflows? {#q286}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -16383,6 +18231,8 @@ Disputed aspects
 
 ### [Q287](#q287 "Link to this question") How can film and media studies courses use synthetic video and AI storyboarding tools to teach critical visual literacy and genre analysis? {#q287}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 4 cross-references
 
 answer confidence high · 0.76 · verbatim evidence for 95% of cited sources [(how this is computed)](#corrections)
@@ -16442,6 +18292,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how synthetic video and AI storyboarding can teach critical visual literacy and genre analysis, covering realism and trust research, prompt-based genre exercises, course design, adjacent-field evidence and ethical limits. [(0 → 2,238 words · 14 new sources)]{.small}
 
 ### [Q288](#q288 "Link to this question") How do international frameworks (such as IB Visual Arts, IB Theatre, IB Film, and AP 2-D Art and Design) govern the use and disclosure of generative AI in externally assessed portfolios? {#q288}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -16535,6 +18387,8 @@ Disputed aspects
 
 ### [Q289](#q289 "Link to this question") How can creative arts curricula cultivate uniquely human aesthetic capacities—embodied vulnerability, biographical specificity, material resistance, and site-specific awareness—that statistical models cannot replicate? {#q289}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 4 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -16593,6 +18447,8 @@ Disputed aspects
 
 ### [Q290](#q290 "Link to this question") How does the transition from optical capture (light hitting a physical sensor or film) to latent-space synthesis redefine the ontology of the photograph in photography education? {#q290}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 3 cross-references
 
 answer confidence high · 0.82 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -16639,11 +18495,15 @@ Sources: [\[SRC-2844\]](#src-2844) [\[SRC-2845\]](#src-2845) [\[SRC-2846\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* independent replications extending the face-based photorealism and trustworthiness findings to landscapes, documentary scenes, macro work and images with complex text or hands; longitudinal evidence on how detection performance shifts as generators and forensic tools co-evolve; field tests of hybrid compositing pipelines; and policy decisions on provenance documentation.
+-   *Indicators to monitor:* replications of face-indistinguishability results in non-face genres such as landscapes, documentary, macro and hand detail; viewer detection rates as generators and forensic tools co-evolve; professional uptake of latent-space compositing hybrids; spread of provenance metadata, capture records and chain-of-custody practices in photography education
 -   *Related questions:* [Q285](#q285), [Q299](#q299), [Q301](#q301).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how diffusion-based synthesis displaces the indexical photograph, proposing a provenance-centred ontology, a capture-to-synthesis continuum, assessment implications, equity concerns and evidence gaps for photography education. [(0 → 2,033 words · 12 new sources)]{.small}
 
 ### [Q291](#q291 "Link to this question") In introductory digital photography courses, why must manual exposure control (aperture, shutter speed, ISO), optical focal length, and physical lighting mastery precede any introduction of AI-assisted editing? {#q291}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 4 cross-references
 
@@ -16721,6 +18581,8 @@ Disputed aspects
 
 ### [Q292](#q292 "Link to this question") Where is the pedagogical boundary between non-destructive parametric editing (exposure, tone curves, color grading, local masking in Lightroom/Camera Raw) and generative pixel synthesis (Generative Fill, object removal, sky replacement in Photoshop)? {#q292}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 11 citations · 11 sources · 4 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 84% of cited sources [(how this is computed)](#corrections)
@@ -16772,6 +18634,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: an essay distinguishing parametric raw editing from generative pixel synthesis by pixel origin, reproducibility and image claim, with implications for sequencing, assessment briefs, provenance and teacher readiness. [(0 → 2,059 words · 11 new sources)]{.small}
 
 ### [Q293](#q293 "Link to this question") How should digital imaging courses structure creative compositing projects so that Adobe Firefly and generative layers serve student conceptual vision rather than replacing foundational selection, masking, blending, and typography skills? {#q293}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 4 cross-references
 
@@ -16829,6 +18693,8 @@ Disputed aspects
 
 ### [Q294](#q294 "Link to this question") How can photography educators use RAW file inspection, EXIF/camera metadata, contact sheets, and Content Authenticity Initiative (C2PA) cryptographic credentials to verify authentic optical capture? {#q294}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 4 cross-references
 
 answer confidence medium · 0.74 · verbatim evidence for 75% of cited sources [(how this is computed)](#corrections)
@@ -16882,6 +18748,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains how photography educators can triangulate RAW files, EXIF metadata, contact sheets and C2PA Content Credentials to corroborate optical capture, including limits, privacy, equity and evidence gaps. [(0 → 2,101 words · 15 new sources)]{.small}
 
 ### [Q295](#q295 "Link to this question") What ethical rules govern generative manipulation in documentary photography, photojournalism, and campus media versus conceptual digital illustration? {#q295}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 6 cross-references
 
@@ -16950,6 +18818,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: distinguishes documentary, photojournalistic, and campus news imagery from conceptual illustration, covering synthetic realism, trust erosion, provenance credentials, disclosure behaviour, contested hybrid cases, and institutional oversight. [(0 → 2,122 words · 13 new sources)]{.small}
 
 ### [Q296](#q296 "Link to this question") How do algorithmic beauty filters, automated skin-retouching, and racially biased auto-exposure/color-science pipelines affect adolescent self-image and equity in portrait photography classes? {#q296}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 10 citations · 10 sources · 4 cross-references
 
@@ -17023,6 +18893,8 @@ Disputed aspects
 
 ### [Q297](#q297 "Link to this question") How can location-based photo hunts and physical field assignments (such as campus architectural and environmental observation walks) anchor students in direct visual perception and counter screen-bound synthetic habits? {#q297}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 6 cross-references
 
 answer confidence high · 0.75 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -17086,6 +18958,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how campus photo hunts and observation walks ground students in direct perception, drawing on photo-memory and attention-restoration research, assignment-susceptibility design, cultural specificity, and evidential limits. [(0 → 2,246 words · 12 new sources)]{.small}
 
 ### [Q298](#q298 "Link to this question") In graphic design and magazine cover design projects, how should rubrics evaluate the integration of original student photography, typographic hierarchy, grid systems, and disclosed AI-assisted assets? {#q298}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -17177,6 +19051,8 @@ Disputed aspects
 
 ### [Q299](#q299 "Link to this question") How can historical darkroom and alternative photographic processes (cyanotype, pinhole, silver gelatin, photograms) be integrated into digital curricula to teach the physical materiality of light and indexical truth? {#q299}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 5 cross-references
 
 answer confidence medium · 0.75 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -17243,6 +19119,8 @@ Disputed aspects
 
 ### [Q300](#q300 "Link to this question") How can AI-powered culling, keyword tagging, and smart-collection tools be taught as professional DAM (Digital Asset Management) workflows without surrendering critical editorial judgment? {#q300}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 3 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -17283,11 +19161,15 @@ Sources: [\[SRC-2775\]](#src-2775) [\[SRC-2850\]](#src-2850) [\[SRC-2851\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* direct studies testing AI culling itself, measuring students' recall of shoots, editorial sensitivity, and whether cohort portfolios converge, rather than analogies from image-making and generative-writing experiments; replications of Henkel and Barasch and colleagues under image-sorting conditions; and outcome measures that go beyond platform engagement.
+-   *Indicators to monitor:* cohort-level similarity of selects across disagreement logs; recall of shoot content after blind versus AI-assisted culling; rate of auto-tags flagged as reductive or risky, especially labels guessing at identity, emotion or social category; replications of Doshi and Hauser or Zhou and Lee that measure curatorial rather than engagement outcomes
 -   *Related questions:* [Q291](#q291), [Q301](#q301), [Q302](#q302).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: a framework for teaching AI culling, auto-tagging and smart collections as DAM workflows built on blind culls, disagreement logs and authored vocabularies, with evidence limits stated. [(0 → 2,069 words · 15 new sources)]{.small}
 
 ### [Q301](#q301 "Link to this question") How should photography and digital imaging teachers structure an "Artist Statement & Workflow Disclosure Log" so students articulate every optical, parametric, and generative decision in a final portfolio? {#q301}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 6 cross-references
 
@@ -17326,6 +19208,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: proposes a three-layer optical, parametric and generative disclosure log tied to declared AI-use levels, risk-proportional reporting, process evidence, and an evidence-cited artist statement. [(0 → 2,173 words · 15 new sources)]{.small}
 
 ### [Q302](#q302 "Link to this question") How do student-curated physical exhibitions and printed zines alter the way learners value photographic resolution, paper surface, color calibration, and human authorship in an era of ephemeral screen images? {#q302}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 4 cross-references
 
@@ -17386,6 +19270,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how exhibitions and zines make resolution, paper, calibration and authorship visible choices, weighing paper-reading, photo-memory and generative-AI evidence while flagging thin direct evidence and equity concerns. [(0 → 2,016 words · 11 new sources)]{.small}
 
 ### [Q401](#q401 "Link to this question") How should dance and music performance education, where learning is embodied and rehearsed, use AI for practice, feedback and choreography without displacing the body and the ensemble? {#q401}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 4 cross-references
 
@@ -17450,6 +19336,8 @@ Disputed aspects
 10 questions · 144 citations · 91 unique sources · 44 cross-references
 
 ### [Q303](#q303 "Link to this question") Why has the traditional unsupervised take-home essay or problem set collapsed as a reliable proxy for individual cognitive mastery, and what replaces it? {#q303}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 4 cross-references
 
@@ -17519,6 +19407,8 @@ Disputed aspects
 
 ### [Q304](#q304 "Link to this question") How does the "Two-Lane Assessment Architecture" (Assessment Education Working Group, Sydney / TEQSA) operationalize secure assurance of learning alongside open human-AI collaboration? {#q304}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 4 cross-references
 
 answer confidence high · 0.76 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -17578,6 +19468,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains how the two-lane model separates secure, supervised assurance tasks from open AI-collaborative learning tasks, its validity rationale, relation to the AIAS, and unresolved evidence gaps. [(0 → 2,111 words · 13 new sources)]{.small}
 
 ### [Q305](#q305 "Link to this question") How can interactive oral assessments (viva voce, Socratic defense, and two-stage collaborative exams) be scaled fairly across secondary and higher education? {#q305}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 4 cross-references
 
@@ -17643,6 +19535,8 @@ Disputed aspects
 
 ### [Q306](#q306 "Link to this question") How do educators protect neurodivergent, anxious, and multilingual learners from unfair penalties during oral and in-person synchronous assessments? {#q306}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 4 cross-references
 
 answer confidence high · 0.83 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -17699,6 +19593,8 @@ Disputed aspects
 
 ### [Q307](#q307 "Link to this question") What is the "Assessment AI Traffic-Light / 5-Level AI Assessment Scale (AIAS)" (Perkins, Furze, Roe, & MacVaugh, 2024), and how should instructors map specific assignments to each level? {#q307}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 5 cross-references
 
 answer confidence high · 0.82 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -17748,6 +19644,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains the five-level AI Assessment Scale, its validity-based rationale and revision, practical mapping of assignment types to levels, disciplinary adaptations, and structural critiques of traffic-light approaches. [(0 → 2,128 words · 14 new sources)]{.small}
 
 ### [Q308](#q308 "Link to this question") How do version-history telemetry, keystroke/revision replay, and reflective "Process & Prompt Portfolios" function as formative evidence of authentic student cognition? {#q308}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 4 cross-references
 
@@ -17802,6 +19700,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how version histories, keystroke replay and prompt-and-reflection portfolios serve as formative, validity-oriented evidence of student cognition, their inferential limits, vulnerability to AI-generated reflection, and placement within assessment frameworks. [(0 → 2,128 words · 15 new sources)]{.small}
 
 ### [Q309](#q309 "Link to this question") How must analytical rubrics shift their weighting when routine prose fluency and syntactic polish can be generated at zero marginal cost? {#q309}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -17864,6 +19764,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains how analytical rubrics should demote surface prose criteria, re-anchor weight on attributable judgement, and pair reweighting with structural evidence sources, noting equity risks and evidence gaps. [(0 → 2,081 words · 12 new sources)]{.small}
 
 ### [Q310](#q310 "Link to this question") How can assessment policies distinguish legitimate assistive translation and grammar scaffolding for multilingual/EAL learners from substantive cognitive offloading? {#q310}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 6 cross-references
 
@@ -17939,6 +19841,8 @@ Disputed aspects
 
 ### [Q311](#q311 "Link to this question") How do programmatic and longitudinal portfolio assessments prevent single-exam high-stakes distortion while verifying cumulative competency? {#q311}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 4 cross-references
 
 answer confidence high · 0.81 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -17996,6 +19900,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains how programmatic, longitudinal portfolio assessment counters single-exam distortion through broad sampling, examines AI-era pressures on high-stakes tests, AI-assisted scoring, and risks of surveillance and inequity. [(0 → 2,003 words · 16 new sources)]{.small}
 
 ### [Q312](#q312 "Link to this question") What due-process protocol should institutions follow when an instructor suspects undisclosed AI use in the absence of reliable automated detectors? {#q312}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 4 cross-references
 
@@ -18077,6 +19983,8 @@ Disputed aspects
 
 ### [Q313](#q313 "Link to this question") How does generative AI advance Universal Design for Learning (UDL 3.0) across multiple means of engagement, representation, and action/expression? {#q313}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 4 cross-references
 
 answer confidence medium · 0.74 · verbatim evidence for 78% of cited sources [(how this is computed)](#corrections)
@@ -18126,6 +20034,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how generative AI supports UDL 3.0's engagement, representation and expression principles, weighing assistive-technology precedents, educator-design studies, and assessment risks against the guidelines' emphasis on agency. [(0 → 2,105 words · 16 new sources)]{.small}
 
 ### [Q314](#q314 "Link to this question") How can AI tools support executive functioning, working memory, and task initiation for students with ADHD and autism—and where is the line between empowering accommodation and skill atrophy? {#q314}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 6 cross-references
 
@@ -18211,6 +20121,8 @@ Disputed aspects
 
 ### [Q315](#q315 "Link to this question") How are multimodal AI systems transforming access for learners with dyslexia, dysgraphia, visual impairments, and D/deaf or hard-of-hearing profiles? {#q315}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 17 citations · 17 sources · 5 cross-references
 
 answer confidence high · 0.76 · verbatim evidence for 75% of cited sources [(how this is computed)](#corrections)
@@ -18279,6 +20191,8 @@ Disputed aspects
 
 ### [Q316](#q316 "Link to this question") What legal, privacy, and professional boundaries govern the use of generative AI by special educators when drafting Individualized Education Programs (IEPs) and 504 plans? {#q316}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 4 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 91% of cited sources [(how this is computed)](#corrections)
@@ -18336,6 +20250,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines privacy law, individualization duties, disability bias in language models and professional accountability governing special educators' use of generative AI to draft IEPs and 504 plans. [(0 → 2,135 words · 13 new sources)]{.small}
 
 ### [Q317](#q317 "Link to this question") How do speech-recognition and generative models exhibit bias against non-standard speech patterns, AAC users, and neurodivergent communication styles, and how can schools mitigate these harms? {#q317}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 17 citations · 17 sources · 5 cross-references
 
@@ -18407,6 +20323,8 @@ Disputed aspects
 
 ### [Q389](#q389 "Link to this question") Which sign languages and translanguaging practices can AI serve, and where does it mistranslate or erase them? {#q389}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 4 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -18459,6 +20377,8 @@ Sources: [\[SRC-3550\]](#src-3550) [\[SRC-3551\]](#src-3551) [\[SRC-3552\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* New comparative implementation studies in authentic classrooms, independent evaluations of sign language recognition, generation and translation systems broken down by language and register, multi-institution studies of student-initiated translanguaging, and policy changes in Sweden or Türkiye would alter these conclusions.
+-   *Indicators to monitor:* published evaluations of sign language AI in authentic educational settings; accuracy reports by sign language, register and subject vocabulary; comparative Swedish and Turkish implementation studies; multi-institution replications of the Thai translanguaging study; Deaf signer review requirements in procurement; changes to Türkiye's sign language education policy
 -   *Related questions:* [Q170](#q170), [Q315](#q315), [Q317](#q317), [Q365](#q365).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how AI handles sign language recognition, generation and translation, translanguaging pedagogy and assessment of multilingual repertoires, and where standardisation and weak Deaf community governance cause mistranslation or erasure. [(0 → 2,150 words · 13 new sources)]{.small}
@@ -18473,6 +20393,8 @@ Sources: [\[SRC-3550\]](#src-3550) [\[SRC-3551\]](#src-3551) [\[SRC-3552\]](#src
 15 questions · 204 citations · 190 unique sources · 59 cross-references
 
 ### [Q226](#q226 "Link to this question") How should AI-mediated laboratory simulation and coding assistants be designed and evaluated in STEM education? {#q226}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 5 cross-references
 
@@ -18524,9 +20446,17 @@ Sources: [\[SRC-872\]](#src-872) [\[SRC-2339\]](#src-2339) [\[SRC-2340\]](#src-2
 
 **Related questions:** [Q159](#q159), [Q321](#q321), [Q328](#q328), [Q232](#q232), [Q319](#q319)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications, longitudinal and multi-country studies measuring independent competence rather than engagement, along with vendor-independent evaluations and policy decisions on assessment reform and algorithmic accountability, could change the conclusions about design and evaluation.
+-   *Indicators to monitor:* independent studies measuring conceptual gains, not engagement; durable outcomes beyond four-week interventions; multi-country samples beyond single-school studies; revalidation results showing whether model accuracy drifts; faculty-level pedagogical alignment and assessment reform data.
+-   *Related questions:* [Q161](#q161), [Q159](#q159), [Q232](#q232).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: This revision adds recent STEM-wide systematic and bibliometric reviews, strengthens the discussion of methodological gaps, assessment reform and algorithmic ethics, and reorganises the answer into six connected sections. [(1,973 → 2,182 words · 2 new sources)]{.small}
 
 ### [Q232](#q232 "Link to this question") How is AI transforming physical education and sports science pedagogy in schools and universities? {#q232}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 5 cross-references
 
@@ -18598,9 +20528,17 @@ Sources: [\[SRC-2510\]](#src-2510) [\[SRC-442\]](#src-442) [\[SRC-2511\]](#src-2
 
 **Related questions:** [Q326](#q326), [Q319](#q319), [Q321](#q321), [Q327](#q327), [Q328](#q328)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* Controlled PE-specific trials comparing AI-assisted biomechanical feedback with traditional instruction, with reported sample sizes and effect sizes, plus independent replications of Zhang's platform results and longitudinal studies of feedback dependence, could change the conclusions about motor-learning speed.
+-   *Indicators to monitor:* published PE-specific controlled trials with reported effect sizes; independent replications of injury-risk models in school and university cohorts; documented school transfer of elite AI tools beyond the early stage; verification of earlier unverified claims; wearable-dashboard policy decisions in school PE
+-   *Related questions:* [Q095](#q095), [Q161](#q161), [Q100](#q100).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 118: Adds new evidence on elite-to-school technology transfer, a university AI feedback platform, sports science students' AI attitudes, PE teacher training and researcher–practitioner evaluation designs, while keeping earlier cautions about unverified claims. [(2,018 → 2,342 words · 6 new sources)]{.small}
 
 ### [Q319](#q319 "Link to this question") In K–16 Computer Science education, how must introductory programming shift from syntax-writing to code reading, architectural specification, testing, and debugging when AI coding assistants generate boilerplate code? {#q319}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 4 cross-references
 
@@ -18659,6 +20597,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: argues introductory programming should shift toward code reading, specification, testing and debugging under AI code generation, reviewing experimental and review evidence and naming gaps, especially for K–12 learners. [(0 → 2,118 words · 13 new sources)]{.small}
 
 ### [Q320](#q320 "Link to this question") In Mathematics education, how do neuro-symbolic solvers and step-by-step tutoring models affect conceptual number sense, proof construction, and productive struggle? {#q320}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 3 cross-references
 
@@ -18726,6 +20666,8 @@ Disputed aspects
 
 ### [Q321](#q321 "Link to this question") In the Natural Sciences (Biology, Chemistry, Physics), how can AI simulations and data-analysis tools augment—without replacing—wet-lab experimentation, sensory observation, and messy empirical measurement? {#q321}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 3 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -18789,6 +20731,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how AI simulations, image recognition and data-analysis tools can extend wet-lab and field science while preserving measurement, sensory observation and error analysis, and flags evidence gaps. [(0 → 2,169 words · 13 new sources)]{.small}
 
 ### [Q322](#q322 "Link to this question") In History and Social Studies, how can students use LLMs to interrogate archival bias, historiography, and competing primary sources while avoiding anachronistic "historical role-play" hallucinations? {#q322}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 4 cross-references
 
@@ -18864,6 +20808,8 @@ Disputed aspects
 
 ### [Q323](#q323 "Link to this question") In Literature and Rhetoric, how does close reading, stylistic voice development, and hermeneutic interpretation survive when commercial tools offer instant text summarization? {#q323}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 3 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -18926,6 +20872,8 @@ Disputed aspects
 
 ### [Q324](#q324 "Link to this question") In Civic Education and Media Literacy, how should curricula prepare students to navigate synthetic deepfakes, astroturfed public comment campaigns, and algorithmic polarization? {#q324}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 4 cross-references
 
 answer confidence high · 0.76 · verbatim evidence for 96% of cited sources [(how this is computed)](#corrections)
@@ -18981,6 +20929,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how civic and media literacy curricula can address deepfakes, AI-scaled astroturfing and algorithmic polarization through lateral reading, prebunking, technique instruction and institutional partnerships, noting evidence gaps. [(0 → 2,227 words · 13 new sources)]{.small}
 
 ### [Q325](#q325 "Link to this question") In World Language and Second-Language Acquisition (SLA), why does instant neural translation threaten communicative fluency, and how can conversational AI serve as a low-anxiety Zone of Proximal Development (ZPD) partner? {#q325}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 4 cross-references
 
@@ -19062,6 +21012,8 @@ Disputed aspects
 
 ### [Q326](#q326 "Link to this question") In Physical Education, Kinesiology, and Youth Athletics, what are the pedagogical benefits and biometric privacy risks of computer-vision movement analysis and wearable load tracking? {#q326}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 4 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -19113,6 +21065,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how computer-vision movement analysis and wearable load tracking can individualise feedback in physical education, kinesiology, and youth sport, alongside biometric privacy, consent, function-creep, and governance risks. [(0 → 2,072 words · 12 new sources)]{.small}
 
 ### [Q327](#q327 "Link to this question") In Career and Technical Education (CTE) and vocational trades, how are AI diagnostics and augmented-reality guidance reshaping skilled manual and technical apprenticeships? {#q327}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 3 cross-references
 
@@ -19184,6 +21138,8 @@ Disputed aspects
 
 ### [Q328](#q328 "Link to this question") In Project-Based Learning (PBL) and interdisciplinary inquiry, how do educators prevent AI from short-circuiting the messy collaborative inquiry phase? {#q328}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 4 cross-references
 
 answer confidence high · 0.75 · verbatim evidence for 91% of cited sources [(how this is computed)](#corrections)
@@ -19249,6 +21205,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how project-based and interdisciplinary educators can sequence, constrain and assess AI use so that it scaffolds rather than replaces collaborative inquiry, and where evidence remains thin. [(0 → 2,117 words · 14 new sources)]{.small}
 
 ### [Q329](#q329 "Link to this question") How do Western-centric foundation models distort Indigenous knowledge systems, oral traditions, and local ecological wisdom—and how do the CARE Principles for Indigenous Data Governance protect community sovereignty? {#q329}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 4 cross-references
 
@@ -19322,6 +21280,8 @@ Disputed aspects
 
 ### [Q159](#q159 "Link to this question") What is the realistic near-term prospect for AI in embodied, laboratory, and practical subjects? {#q159}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 5 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 85% of cited sources [(how this is computed)](#corrections)
@@ -19390,9 +21350,17 @@ Sources: [\[SRC-1189\]](#src-1189) [\[SRC-1116\]](#src-1116) [\[SRC-512\]](#src-
 
 **Related questions:** [Q226](#q226), [Q232](#q232), [Q319](#q319), [Q320](#q320), [Q321](#q321)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* New independent replications of single-site digital twin and mixed-reality studies, controlled comparisons that replace student evaluations, longitudinal multi-site trials, and meta-analyses specific to AI rather than general embodied learning would change these conclusions.
+-   *Indicators to monitor:* published effect sizes for AI-specific embodied interventions; replication of digital twin retention gains across independent sites; findings on whether AISQ or LII suits particular learners or tasks; controlled evidence on the crutch effect in practical courses; policy decisions on robot co-teaching roles in schools
+-   *Related questions:* [Q387](#q387), [Q327](#q327), [Q328](#q328), [Q226](#q226), [Q161](#q161), [Q393](#q393), [Q232](#q232), [Q326](#q326).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Trimmed to fit the word limit by tightening sentences across all sections and converting bulleted lists into prose, with no change to sources, argument or cross-references. [(2,160 → 2,455 words · 3 new sources)]{.small}
 
 ### [Q393](#q393 "Link to this question") How should religious, ethics and values education treat AI, both as content and as a teaching tool? {#q393}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 4 cross-references
 
@@ -19434,6 +21402,8 @@ Sources: [\[SRC-2116\]](#src-2116) [\[SRC-1827\]](#src-1827) [\[SRC-3567\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* independent multi-site studies testing structured persona or interlocutor designs in religious education; replications and updates of the 23-publication scoping review; longitudinal studies of student moral reasoning; cross-country surveys of teacher perceptions beyond Germany and Poland; and theological institutions' AI policy decisions.
+-   *Indicators to monitor:* new scoping reviews extending the 23-publication base beyond March 2026; empirical tests of structured persona designs for moral reasoning or interreligious understanding; teacher surveys shifting from ambivalence toward clearer hope or apprehension; empirical trials of the Pastoral AI Ethics framework; institutional guidance from theological schools on decision making, data privacy and bias.
 -   *Related questions:* [Q162](#q162), [Q323](#q323), [Q324](#q324), [Q329](#q329).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how religious, ethics and values education can teach AI as moral and theological content and use it as a tool, covering sacred texts, pluralism and teacher formation. [(0 → 2,158 words · 15 new sources)]{.small}
@@ -19443,6 +21413,8 @@ Sources: [\[SRC-2116\]](#src-2116) [\[SRC-1827\]](#src-1827) [\[SRC-3567\]](#src
 8 questions · 114 citations · 87 unique sources · 36 cross-references
 
 ### [Q330](#q330 "Link to this question") Why should early childhood education (ages 0–8) remain overwhelmingly tactile, play-based, and human-relational—and what are the neurodevelopmental risks of voice assistants and AI toys during language and Theory-of-Mind acquisition? {#q330}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 19 citations · 19 sources · 4 cross-references
 
@@ -19506,6 +21478,8 @@ Disputed aspects
 
 ### [Q331](#q331 "Link to this question") What is a developmentally sequenced framework for introducing AI across K–12 (Ages 5–8 Unplugged Foundations; Ages 9–11 Guided Co-Exploration; Ages 12–14 Critical Apprenticeship; Ages 15–18 Autonomous & Disciplinary Mastery)? {#q331}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 4 cross-references
 
 answer confidence medium · 0.74 · verbatim evidence for 87% of cited sources [(how this is computed)](#corrections)
@@ -19567,6 +21541,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: a four-stage K–12 framework for introducing AI, from unplugged early foundations through guided exploration and critical apprenticeship to autonomous disciplinary mastery, with candid evidence limits. [(0 → 2,193 words · 12 new sources)]{.small}
 
 ### [Q332](#q332 "Link to this question") Why is early adolescence (ages 11–14) a neurobiologically sensitive window for algorithmic social comparison, parasocial AI companions, and identity formation? {#q332}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 4 cross-references
 
@@ -19648,6 +21624,8 @@ Disputed aspects
 
 ### [Q333](#q333 "Link to this question") How can schools equip parents and caregivers—across varying levels of technical literacy and home language backgrounds—to guide children's homework and AI use at home? {#q333}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 4 cross-references
 
 answer confidence high · 0.84 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -19711,6 +21689,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: synthesises parent-training homework evidence and AI literacy frameworks to show how schools can equip caregivers of differing technical literacy and home languages to guide children's AI-supported homework. [(0 → 2,120 words · 12 new sources)]{.small}
 
 ### [Q334](#q334 "Link to this question") How does unequal home access to paid frontier AI models and parental mediation create a "Homework & Coaching Divide," and how can schools level the playing field? {#q334}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -19783,6 +21763,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how unequal access to paid AI tools and unequal parental coaching compound into a homework divide, weighs democratisation claims, and sets out school strategies for provision, parent training and homework redesign. [(0 → 2,053 words · 15 new sources)]{.small}
 
 ### [Q335](#q335 "Link to this question") How can schools establish transparent "Home-School AI Covenants" so teachers and parents share consistent expectations around homework authenticity and tutor bots? {#q335}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 6 cross-references
 
@@ -19866,6 +21848,8 @@ Disputed aspects
 
 ### [Q336](#q336 "Link to this question") What urgent safety education and victim-support protocols must schools and families implement regarding non-consensual synthetic intimate imagery (deepfake bullying) and voice-cloning scams targeting youth? {#q336}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 5 cross-references
 
 answer confidence medium · 0.75 · verbatim evidence for 84% of cited sources [(how this is computed)](#corrections)
@@ -19941,6 +21925,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: outlines preventive education, verification routines against voice-cloning scams, and victim-first school and family response protocols for synthetic intimate imagery abuse, noting thin evaluation evidence and leadership readiness gaps. [(0 → 2,080 words · 13 new sources)]{.small}
 
 ### [Q337](#q337 "Link to this question") How do updated child-protection statutes (such as COPPA 2.0, the UK Age Appropriate Design Code, and EU AI Act protections for minors) regulate smart toys, edtech profiling, and youth data harvesting? {#q337}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 4 cross-references
 
@@ -20020,6 +22006,8 @@ Disputed aspects
 
 ### [Q095](#q095 "Link to this question") How are multimodal and voice-based AI changing learning beyond text — in languages, arts, sciences, and physical skills? {#q095}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 11 citations · 11 sources · 5 cross-references
 
 answer confidence medium · 0.71 · verbatim evidence for 79% of cited sources [(how this is computed)](#corrections)
@@ -20084,9 +22072,17 @@ Sources: [\[SRC-721\]](#src-721) [\[SRC-847\]](#src-847) [\[SRC-947\]](#src-947)
 
 **Related questions:** [Q342](#q342), [Q338](#q338), [Q339](#q339), [Q340](#q340), [Q341](#q341)
 
+**Living-book maintenance note**
+
+-   *Could change the conclusions:* new evidence that would change these conclusions includes validation studies of engagement-inference systems, independent replications of voice and vision tutoring outcomes, longitudinal or multi-country studies of pragmatic and cultural competence, and studies of critical AI literacy in open, unscaffolded studio settings.
+-   *Indicators to monitor:* validation statistics for voice-based engagement tools; pragmatic and cultural competence outcomes from AI conversation partners; outcome data on vision-enabled feedback on student reasoning; motor-learning effects of movement-observing systems; multi-country replication of pre-service teacher readiness data beyond one national system
+-   *Related questions:* [Q226](#q226), [Q227](#q227), [Q232](#q232), [Q098](#q098), [Q228](#q228).
+
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 117: Expanded and reorganised into six sections, adding evidence on speech-based engagement analytics, critical-thinking research, PE teacher readiness, neurodiversity frameworks and AI-plus-mentoring designs, with explicit reliability grading and cross-references. [(871 → 2,055 words · 6 new sources)]{.small}
 
 ### [Q338](#q338 "Link to this question") Why do standard autoregressive language models default to giving direct answers rather than Socratic guidance, and how do system-prompt engineering, Chain-of-Thought hiding, and pedagogical RLHF enforce instructional restraint? {#q338}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -20151,6 +22147,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: Adds a discussion of who governs tutor behaviour, through layered behaviour specifications, operator prompts and refusals, and new evidence on assessment and cognitive engagement, a systematic review, and ethics scholarship. [(2,127 → 2,352 words · 3 new sources)]{.small}
 
 ### [Q339](#q339 "Link to this question") How does Retrieval-Augmented Generation (RAG) ground an educational AI in a teacher's specific syllabus and textbook—and what are its five primary failure modes (chunking fractures, retrieval misses, context-window dilution, unfaithful synthesis, and poisoned sources)? {#q339}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 4 cross-references
 
@@ -20242,6 +22240,8 @@ Disputed aspects
 
 ### [Q340](#q340 "Link to this question") What is the technical and pedagogical hierarchy between In-Context Prompt Engineering, RAG, Parameter-Efficient Fine-Tuning (LoRA/QLoRA), and Reinforcement Learning from Pedagogical Feedback (RLPF), and when should an institution use each? {#q340}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 4 cross-references
 
 answer confidence high · 0.79 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -20322,6 +22322,8 @@ Disputed aspects
 
 ### [Q341](#q341 "Link to this question") How can neuro-symbolic architectures combine Bayesian or Deep Knowledge Tracing (BKT/DKT) and formal domain graphs with LLM natural-language interfaces to build verifiable Intelligent Tutoring Systems (ITS)? {#q341}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 4 cross-references
 
 answer confidence high · 0.79 · verbatim evidence for 91% of cited sources [(how this is computed)](#corrections)
@@ -20383,6 +22385,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains how domain graphs, Bayesian and deep knowledge tracing, and language-model interfaces combine into inspectable tutors, distinguishing verifiable accountability from unproven learning efficacy. [(0 → 2,195 words · 15 new sources)]{.small}
 
 ### [Q342](#q342 "Link to this question") How do native multimodal foundation models process handwritten math equations, student lab diagrams, spoken reading fluency, and classroom video—and what are their spatial-reasoning failure modes? {#q342}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 6 cross-references
 
@@ -20460,6 +22464,8 @@ Disputed aspects
 
 ### [Q343](#q343 "Link to this question") What are the pedagogical affordances and compounding-error risks of multi-agent educational workflows (e.g., orchestrating a Socratic Tutor Agent, a Peer-Simulator Agent, a Rubric-Critic Agent, and a Safety-Monitor Agent)? {#q343}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 6 cross-references
 
 answer confidence high · 0.75 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -20513,6 +22519,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines how orchestrated tutor, peer-simulator, rubric-critic and safety agents separate pedagogical functions, and how correlated errors, role conflict and assessment-validity threats compound across such pipelines. [(0 → 2,053 words · 14 new sources)]{.small}
 
 ### [Q344](#q344 "Link to this question") How do quantized Small Language Models (SLMs, 1B–8B parameters) running locally on school hardware or edge servers solve student data-privacy, recurring API cost, and offline equity challenges? {#q344}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -20574,6 +22582,8 @@ Disputed aspects
 
 ### [Q345](#q345 "Link to this question") How does automated rubric scoring via LLMs compare with traditional psychometric Automated Essay Scoring (AES), and why is human calibration required to prevent construct-irrelevant length and vocabulary bias? {#q345}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 4 cross-references
 
 answer confidence high · 0.82 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -20634,6 +22644,8 @@ Disputed aspects
 
 ### [Q346](#q346 "Link to this question") Why do high scores on static academic benchmarks (MMLU, GSM8K, MATH) fail to predict whether a model is an effective teacher—and how do pedagogical benchmarks (like MathDial, Bridge, and Pedagogical Content Knowledge evaluations) measure actual student learning transfer? {#q346}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 11 citations · 11 sources · 4 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -20691,6 +22703,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains why answer-level benchmarks miss teaching competence, how dialogue-based pedagogical evaluations work, and why their link to measured student learning remains largely untested. [(0 → 2,119 words · 11 new sources)]{.small}
 
 ### [Q347](#q347 "Link to this question") How does neuro-symbolic tool-calling (delegating calculations and formal verification to Python, SymPy, Lean 4, or Wolfram Alpha) eliminate arithmetic and symbolic hallucinations in STEM education? {#q347}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 3 cross-references
 
@@ -20761,6 +22775,8 @@ Disputed aspects
 5 questions · 77 citations · 71 unique sources · 22 cross-references
 
 ### [Q348](#q348 "Link to this question") What is the measurable carbon, electricity, and freshwater footprint of scaling generative AI across millions of daily student queries, and how can schools adopt "right-sized compute" policies? {#q348}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 5 cross-references
 
@@ -20844,6 +22860,8 @@ Disputed aspects
 
 ### [Q349](#q349 "Link to this question") Who performs the hidden human labor behind "autonomous" educational AI—from Global South data annotators and RLHF raters to teachers whose unpaid pedagogical artifacts are scraped for training? {#q349}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 4 cross-references
 
 answer confidence high · 0.84 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -20901,6 +22919,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: examines the outsourced annotators, output raters and educators whose labor underpins educational AI, assesses the evidence on each, and outlines supply-chain governance options for institutions. [(0 → 2,114 words · 16 new sources)]{.small}
 
 ### [Q350](#q350 "Link to this question") How does the concentration of frontier AI compute among a handful of hyperscale technology corporations create structural dependency risks for public education systems—and what is the case for sovereign or public-option academic AI infrastructure? {#q350}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 4 cross-references
 
@@ -20972,6 +22992,8 @@ Disputed aspects
 
 ### [Q351](#q351 "Link to this question") What is "model collapse" (the degradation of future AI systems trained on recursively generated synthetic text and imagery), and why does it make the preservation of authentic, human-created educational and scholarly archives an urgent civilization-scale priority? {#q351}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 5 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -21041,6 +23063,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 121: New in this edition: explains model collapse, weighs the replacement-versus-accumulation dispute and data-exhaustion forecasts, and argues for provenance-preserving stewardship of human-created educational and scholarly archives. [(0 → 2,130 words · 14 new sources)]{.small}
 
 ### [Q352](#q352 "Link to this question") Looking across a 10-year horizon (2026–2036), what structural scenarios—from ubiquitous ambient wearables and agentic swarms to a potential "Neo-Classical / Unplugged" schooling bifurcation—should long-term educational planners prepare for? {#q352}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 20 citations · 20 sources · 4 cross-references
 
@@ -21115,6 +23139,8 @@ Disputed aspects
 
 ### [Q371](#q371 "Link to this question") How should education systems respond to learners whose schooling happens outside schools (homeschooled children, micro-school pupils and children in AI-first schools), and how should such models be evaluated? {#q371}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 3 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -21164,6 +23190,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how systems should govern and evaluate homeschooling, micro-schools and AI-first schools, covering selection effects, evidence quality, socialisation, credentials and accountability when instruction is delivered by commercial AI products. [(0 → 2,134 words · 14 new sources)]{.small}
 
 ### [Q372](#q372 "Link to this question") What does AI-supported education look like, and what does it fail to deliver, in prisons, refugee camps, conflict zones, military training and workplace training programmes? {#q372}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 13 citations · 13 sources · 4 cross-references
 
@@ -21216,6 +23244,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines AI-supported learning in prisons, refugee camps, conflict zones, military and workplace training, covering offline design, surveillance, credential recognition, psychosocial context and provider accountability. [(0 → 2,069 words · 13 new sources)]{.small}
 
 ### [Q388](#q388 "Link to this question") How are older adults and cognitively ageing learners affected by AI as tutor, memory aid and companion? {#q388}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 3 cross-references
 
@@ -21281,6 +23311,8 @@ Disputed aspects
 
 ### [Q392](#q392 "Link to this question") What is the role of technical and vocational education systems in countries where most work is informal, and how does AI change it? {#q392}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 4 cross-references
 
 answer confidence medium · 0.74 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -21334,6 +23366,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines the system-level role of vocational education where work is mostly informal, covering recognition of prior learning, traditional apprenticeship, mobile-first delivery, employer trust, and AI's uneven, mostly formal-sector evidence. [(0 → 2,154 words · 13 new sources)]{.small}
 
 ### [Q396](#q396 "Link to this question") How do credentials earned in non-school settings, including by displaced and informal learners, gain recognition when AI supports the learning? {#q396}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 15 citations · 15 sources · 5 cross-references
 
@@ -21392,6 +23426,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how credentials from informal, workplace, military and displaced learning gain recognition when AI supports learning, covering prior-learning recognition, micro-credentials, verification, cross-border portability and assessment governance. [(0 → 2,154 words · 15 new sources)]{.small}
 
 ### [Q397](#q397 "Link to this question") What consent and data-protection problems arise when AI is provided to learners who cannot easily refuse it, such as prisoners, recruits or employees in mandatory training? {#q397}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 4 cross-references
 
@@ -21463,11 +23499,15 @@ Sources: [\[SRC-3619\]](#src-3619) [\[SRC-3620\]](#src-3620) [\[SRC-3067\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* direct empirical studies inside prisons, military training and workplace programmes that test consent and data flows; longitudinal or multi-country work on surveillance in higher education; independent replication of the research-ethics and consent extrapolations; and policy decisions on AI Act and GDPR enforcement for coercive learning settings.
+-   *Indicators to monitor:* empirical studies of consent and data practices inside prisons, armed forces and workplace training; vendor contracts restricting model training on learner interactions; retention periods for learning records after sentence, service or contract ends; oversight bodies gaining an algorithmic-processing remit; reported chilling effects on learners' questions; regulatory guidance on consent under unequal power
 -   *Related questions:* [Q182](#q182), [Q372](#q372), [Q396](#q396), [Q399](#q399).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines why consent fails for prisoners, recruits and mandatory-training employees, and addresses surveillance, data retention, vendor reuse and independent oversight of AI-supported learning in coercive settings. [(0 → 2,195 words · 12 new sources)]{.small}
 
 ### [Q398](#q398 "Link to this question") How should AI-supported learning be delivered with intermittent power and connectivity, and what is lost when it is? {#q398}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 4 cross-references
 
@@ -21555,6 +23595,8 @@ Disputed aspects
 
 ### [Q399](#q399 "Link to this question") What do employers and workplace trainers learn about AI-assisted learning that schools do not? {#q399}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 3 cross-references
 
 answer confidence high · 0.81 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -21623,6 +23665,8 @@ Sources: [\[SRC-2713\]](#src-2713) [\[SRC-2630\]](#src-2630) [\[SRC-3633\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* new longitudinal evidence on whether capability persists once assistance is withdrawn, independent replications of the jagged-frontier experiment across other firms and task classes, and controlled studies with younger learners would change these conclusions.
+-   *Indicators to monitor:* unaided retention tests of workers' capability over time; replications of the jagged-frontier experiment beyond one firm; task-level results showing where assistance lowers performance; evidence that novice gains persist once assistance is withdrawn; perception surveys reported alongside, not instead of, measured learning
 -   *Related questions:* [Q392](#q392), [Q396](#q396), [Q397](#q397).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines workplace experiments on generative AI—novice-versus-expert gains, the jagged frontier, informal workplace learning and training design—and what schools can and cannot transfer from them. [(0 → 2,149 words · 13 new sources)]{.small}
@@ -21632,6 +23676,8 @@ Sources: [\[SRC-2713\]](#src-2713) [\[SRC-2630\]](#src-2630) [\[SRC-3633\]](#src
 10 questions · 145 citations · 129 unique sources · 40 cross-references
 
 ### [Q353](#q353 "Link to this question") How does cognitive offloading to generative AI produce metacognitive laziness, and how can desirable difficulties protect the deep encoding and transfer on which durable learning depends? {#q353}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 22 citations · 22 sources · 4 cross-references
 
@@ -21705,6 +23751,8 @@ Disputed aspects
 
 ### [Q368](#q368 "Link to this question") Which parts of learning depend on sleep, forgetting and spaced return, and what happens to them when AI makes information permanently available and conversation endless? {#q368}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 15 citations · 15 sources · 3 cross-references
 
 answer confidence high · 0.85 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -21765,6 +23813,8 @@ Disputed aspects
 
 ### [Q369](#q369 "Link to this question") How does expert intuition form in novices, and what must students learn without AI so that they can later supervise it? {#q369}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 3 cross-references
 
 answer confidence high · 0.84 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -21815,11 +23865,15 @@ Sources: [\[SRC-3649\]](#src-3649) [\[SRC-2562\]](#src-2562) [\[SRC-3650\]](#src
 
 **Living-book maintenance note**
 
+-   *Could change the conclusions:* Independent replications of the high school mathematics field experiment across ages and subjects, longitudinal studies tracking whether schemas form under AI assistance, multi-country surveys beyond Singapore and Israel, and curricular or professional decisions defining each discipline's unaided minimum would all change these conclusions.
+-   *Indicators to monitor:* replication or null results of the unguarded-access finding in mathematics; evidence on which AI assistance forms preserve productive struggle; whether practice's explanatory share differs for formal education; explicit subject-community definitions of unaided minimum competence; changes in student use by discipline and task.
 -   *Related questions:* [Q083](#q083), [Q370](#q370), [Q378](#q378).
 
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: explains how schema formation, chunking and practice build expert intuition, and argues for a minimum unaided competence per subject, staged introduction of AI, and direct assessment of supervision skill. [(0 → 2,153 words · 14 new sources)]{.small}
 
 ### [Q370](#q370 "Link to this question") If AI becomes part of how students think, what exactly is being assessed, taught and protected when we speak of "the student's own mind"? {#q370}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 6 cross-references
 
@@ -21880,6 +23934,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines extended-mind and distributed-cognition accounts to define the student's own mind as governable capacity, distinguishing offloading types, separating three assessment targets and identifying protections for cognitive extensions. [(0 → 2,143 words · 14 new sources)]{.small}
 
 ### [Q377](#q377 "Link to this question") Why might instant answers weaken curiosity, and what would a learning environment designed around information gaps and prediction errors look like? {#q377}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 3 cross-references
 
@@ -21943,6 +23999,8 @@ Disputed aspects
 
 ### [Q378](#q378 "Link to this question") How can learning be designed so that it transfers to situations where AI is absent, and how would we know? {#q378}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 4 cross-references
 
 answer confidence high · 0.80 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -22003,6 +24061,8 @@ Disputed aspects
 
 ### [Q379](#q379 "Link to this question") What happens to handwriting, note-taking, dictation and deep reading when voice interfaces and AI summaries become the default? {#q379}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 14 citations · 14 sources · 5 cross-references
 
 answer confidence high · 0.83 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -22056,6 +24116,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how handwriting, note-taking, dictation and deep reading change under voice and AI-summary defaults, covering encoding evidence, screen–paper comprehension, accessibility trade-offs and mixed-modality policy. [(0 → 2,120 words · 14 new sources)]{.small}
 
 ### [Q380](#q380 "Link to this question") How do educators distinguish credible neuroscience from neuromyth when AI systems generate or sell brain-based claims? {#q380}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -22116,6 +24178,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how educators separate credible neuroscience from neuromyth in AI-generated and vendor claims, covering teacher prevalence, neuroscience allure, engagement-scoring devices, procurement review standards and teacher education. [(0 → 2,197 words · 14 new sources)]{.small}
 
 ### [Q394](#q394 "Link to this question") How can self-determination theory (autonomy, competence and relatedness) guide AI feedback so that it motivates without making students dependent on constant reward? {#q394}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 16 citations · 16 sources · 5 cross-references
 
@@ -22178,6 +24242,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: applies self-determination theory to AI feedback design, covering informational versus controlling feedback, timing, autonomy support, relatedness, gamified reward schedules, cultural variation and gaps in developmental evidence. [(0 → 2,237 words · 16 new sources)]{.small}
 
 ### [Q395](#q395 "Link to this question") How does learning with AI peers change shared regulation and group cognition in collaborative work? {#q395}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 3 cross-references
 
@@ -22275,6 +24341,8 @@ Disputed aspects
 
 ### [Q364](#q364 "Link to this question") When a student's or a school's AI agent acts on their behalf (enrolling, negotiating, appealing, or being graded by another agent), who is the educational actor, and who is accountable? {#q364}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 13 citations · 13 sources · 5 cross-references
 
 answer confidence high · 0.76 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -22332,6 +24400,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines who acts and who answers when AI agents enrol, negotiate, appeal or are graded on behalf of students, families and schools, including agent-to-agent loops, audit trails and affordability gaps. [(0 → 2,394 words · 13 new sources)]{.small}
 
 ### [Q366](#q366 "Link to this question") If AI matches or exceeds human experts across most knowledge domains, which educational purposes remain, which become ceremonial, and which new ones appear? {#q366}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -22397,6 +24467,8 @@ Disputed aspects
 
 ### [Q367](#q367 "Link to this question") How should educators and policymakers decide what to do when evidence about AI in education goes out of date faster than studies can be completed? {#q367}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 3 cross-references
 
 answer confidence high · 0.83 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -22452,6 +24524,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how quickly evidence on AI in education decays, model-version dependence, living reviews, rapid local evaluation, reversible decision-making, and how claims in a living book should be dated. [(0 → 2,296 words · 16 new sources)]{.small}
 
 ### [Q381](#q381 "Link to this question") What should be protected as neural and biometric data in learning, and what are the limits of cognitive liberty in education? {#q381}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 10 citations · 10 sources · 3 cross-references
 
@@ -22512,6 +24586,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines which neural, physiological and emotion-inference data in education warrant protection, the bounded scope of cognitive liberty in schooling, consent for minors, enhancement fairness and prohibited uses. [(0 → 2,065 words · 10 new sources)]{.small}
 
 ### [Q382](#q382 "Link to this question") How should schools teach students about the possibility, or impossibility, that AI systems have moral status? {#q382}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 12 citations · 12 sources · 4 cross-references
 
@@ -22577,6 +24653,8 @@ Disputed aspects
 
 ### [Q383](#q383 "Link to this question") As AI contributes to scientific discovery, what should universities teach as "the frontier of knowledge", and how should students be trained to evaluate AI-generated findings? {#q383}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 12 citations · 12 sources · 4 cross-references
 
 answer confidence high · 0.77 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -22627,6 +24705,8 @@ Disputed aspects
 
 ### [Q386](#q386 "Link to this question") What explanation is a learner owed by an AI system whose reasoning no one can fully inspect, and can education rely on such systems? {#q386}
 
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
+
 16 citations · 16 sources · 3 cross-references
 
 answer confidence high · 0.78 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
@@ -22674,6 +24754,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines what explanation learners are owed by opaque AI, distinguishing levels of explanation, interpretable versus post-hoc models, trust calibration for novices, and limits on reliance in high-stakes educational decisions. [(0 → 2,150 words · 16 new sources)]{.small}
 
 ### [Q387](#q387 "Link to this question") How should social robots, wearables and augmented-reality tutors change the classroom as a social and physical space? {#q387}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 14 citations · 14 sources · 4 cross-references
 
@@ -22726,6 +24808,8 @@ Disputed aspects
 **What changed in this edition:** This answer is unchanged in Edition 125. Its most recent revision, in Edition 124: New in this edition: examines how social robots, augmented-reality tutors and wearables reshape classroom relationships, attention, privacy and accessibility, and proposes design norms for keeping the classroom a shared, human-governed space. [(0 → 2,092 words · 14 new sources)]{.small}
 
 ### [Q400](#q400 "Link to this question") How should education prepare people to live in a society where some AI systems may be owed moral consideration, and some are only believed to be? {#q400}
+
+**AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
 11 citations · 11 sources · 5 cross-references
 
@@ -22976,7 +25060,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 146. []{#src-159}\[SRC-159\] [AI Goes to School in 2025: Promise, Privacy, and the Equity Gap](https://completeaitraining.com/news/ai-goes-to-school-in-2025-promise-privacy-and-the-equity-gap/) (news, credibility: medium, retrieved: 2026-07-03)“Adoption is uneven, especially between urban and rural districts, but the pressure to move is real.”
 147. []{#src-160}\[SRC-160\] [AI goes to school: The global AI education race, opportunities and perils DevelopmentAid](https://www.developmentaid.org/news-stream/post/194647/ai-transforming-education) (news, credibility: medium, retrieved: 2026-07-03)
 148. []{#src-162}\[SRC-162\] [AI Governance in Higher Education: Frameworks, Risks, and Compliance (LearnWise)](https://www.learnwise.ai/guides/ai-governance-in-higher-education) (official, credibility: medium, retrieved: 2026-09-24)“Ungoverned AI creates compounding risk: vendor contracts signed without data protection assessment, AI tools embedded in assessment workflows without audit capability, faculty operating without policy clarity, and students whose data and academic outcomes are affected by systems that were never formally reviewed.”
-149. []{#src-163}\[SRC-163\] [AI Governance in Higher Education: From Policy to Practice (FeedbackFruits)](https://feedbackfruits.com/blog/ai-governance-higher-education) (official, credibility: medium, retrieved: 2026-09-24)“Your AI policy should specify which tools are approved for use with student data and what the data privacy implications are for each one. ‍ The AI-Ready Institution playbook built from working with more than 200 institutions globally, identifies a clear pattern: institutions that struggle with AI governance are almost always dealing with a lack of coordination rather than a lack of innovation or intention.”
+149. []{#src-163}\[SRC-163\] [AI Governance in Higher Education: From Policy to Practice (FeedbackFruits)](https://feedbackfruits.com/blog/ai-governance-higher-education) (official, credibility: medium, retrieved: 2026-09-24)“Your AI policy should specify which tools are approved for use with student data and what the data privacy implications are for each one”
 150. []{#src-164}\[SRC-164\] [AI grading accuracy and human oversight (arXiv)](https://arxiv.org/html/2506.07955v1) (academic, credibility: medium, retrieved: 2026-09-28)“Findings reveal that while teachers valued the AI's rapid narrative feedback for formative purposes, they distrusted automated scoring and emphasized the need for human oversight.”
 151. []{#src-165}\[SRC-165\] [AI guidance for postgraduate researchers and supervisors: doctoral assessment (King's College London)](https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/doctoral-assessment) (official, credibility: high, retrieved: 2026-09-28)
 152. []{#src-166}\[SRC-166\] [AI Guidance for Schools and Educators: AI for Multilingual Learners (NEA)](https://www.nea.org/sites/default/files/2025-06/4.5-ai-guidance-for-schools-and-educators-ai-for-multilingual-learners-final.pdf) (official, credibility: high, retrieved: 2026-09-28)
@@ -23014,7 +25098,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 184. []{#src-203}\[SRC-203\] [AI Labor Market Impact: Jobs, Skills & Workforce Changes](https://gloat.com/blog/ai-labor-market/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Rather than speculating, let's look at what the data shows about industry-specific transformation and job implications: Source: Compiled from PwC 2025 AI Jobs Barometer, McKinsey Global Institute, and World Economic Forum Future of Jobs Report 2025 AI automates tasks, not jobs.”
 185. []{#src-204}\[SRC-204\] [AI Literacy Competency Frameworks: A Systematic Review (arXiv)](https://arxiv.org/html/2311.09807) (academic, credibility: medium, retrieved: 2026-09-28)“This study investigates the consequences of training language models on synthetic data generated by their predecessors, an increasingly prevalent practice given the prominence of powerful generative models.”
 186. []{#src-205}\[SRC-205\] [AI Literacy for Students: Cultivating Critical Thinking in the Age of Intelligent Machines - The Nerd Academy](https://thenerdacademy.com/ai/ai-literacy-for-students-cultivating-critical-thinking-in-the-age-of-intelligent-machines/) (practitioner, credibility: medium, retrieved: 2026-07-03)“For example, students might analyze a ChatGPT-generated essay, identifying where it provides strong arguments and where it lacks depth or misinterprets the topic.”
-187. []{#src-206}\[SRC-206\] [AI Literacy Framework for Primary & Secondary Education](https://ailiteracyframework.org/) (practitioner, credibility: medium, retrieved: 2026-07-03; also registered as SRC-290)“By helping students understand and engage with AI in ways that reflect their local context, we can support more inclusive, future-ready education systems around the world.” The AILit Framework is a joint initiative of the European Commission (EC) and the Organization for Economic Cooperation and Development (OECD).”
+187. []{#src-206}\[SRC-206\] [AI Literacy Framework for Primary & Secondary Education](https://ailiteracyframework.org/) (practitioner, credibility: medium, retrieved: 2026-07-03; also registered as SRC-290)“By helping students understand and engage with AI in ways that reflect their local context, we can support more inclusive, future-ready education systems around the world”
 188. []{#src-208}\[SRC-208\] [AI literacy in teacher education: the EQUIP framework and systemic integration (Springer)](https://link.springer.com/article/10.1007/s44163-025-00475-7) (academic, credibility: high, retrieved: 2026-09-28)“The paper introduces the EQUIP Framework (Ethical Governance, Qualified Professional Learning, Unified Collaborative Partnerships, Implementation Readiness, and Progressive Adaptation) to empower educators with the knowledge, skills, and ethical principles necessary for responsible AI use in education.”
 189. []{#src-209}\[SRC-209\] [AI Literacy in UAE Libraries: Assessing Competencies, Training Needs, and Ethical Considerations for the Digital Age](https://arxiv.org/pdf/2511.01353) (academic, credibility: high, retrieved: 2026-07-03)“The study explores the current state of artificial intelligence (AI) literacy levels among library professionals employing a quantitative approach consisting of 92 surveys of LIS professionals in the United Arab Emirates (UAE).”
 190. []{#src-210}\[SRC-210\] [AI Literacy, Hallucination, and Critical Evaluation in Education (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S2666920X26000329) (academic, credibility: high, retrieved: 2026-09-24)
@@ -23026,10 +25110,10 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 196. []{#src-216}\[SRC-216\] [AI policies for professors and PhD supervisors: green-amber-red frameworks and disclosure norms (Thesify)](https://www.thesify.ai/blog/ai-policies-for-professors-and-phd-supervisors-2025) (official, credibility: medium, retrieved: 2026-09-28)
 197. []{#src-217}\[SRC-217\] [AI Policies in Academic Publishing 2025: Guide & Checklist](https://www.thesify.ai/blog/ai-policies-academic-publishing-2025) (practitioner, credibility: medium, retrieved: 2026-07-03)“This consensus is justified by the fundamental responsibilities of academic authorship, which include taking full accountability for the work's integrity, managing legal agreements, and approving the final manuscript.”
 198. []{#src-218}\[SRC-218\] [AI policy and guidance for California schools (California Department of Education)](https://www.cde.ca.gov/ci/pl/aipolicy.asp) (official, credibility: high, retrieved: 2026-09-28)
-199. []{#src-220}\[SRC-220\] [AI privacy in education: A teacher's guide to protecting students \| SchoolAI](https://schoolai.com/blog/ai-privacy-education) (practitioner, credibility: medium, retrieved: 2026-07-03)“The FTC's COPPA amendments , finalized in 2025, require separate parental consent for sharing children's data with third parties, though schools can still authorize educational data collection under existing FTC guidance The FTC's COPPA amendments , finalized in 2025, require separate parental consent for sharing children's data with third parties, though schools can still authorize educational data collection under existing FTC guidance 60% of teachers used AI in 2025 , but roughly two-thirds”
+199. []{#src-220}\[SRC-220\] [AI privacy in education: A teacher's guide to protecting students \| SchoolAI](https://schoolai.com/blog/ai-privacy-education) (practitioner, credibility: medium, retrieved: 2026-07-03)“The notification should include: The tool's name, purpose, and what student information it collects How long data is retained and whether it's shared with third parties Documentation that the school has evaluated the vendor's COPPA and FERPA compliance For students under 13, clarify that schools can provide consent on behalf of parents for educational tools.”
 200. []{#src-221}\[SRC-221\] [AI Privacy Risks in Education: How to Protect Student Data from AI Tools (2025)](https://academync.com/articles/ai-privacy-risks-in-education-how-to-protect-student-data-from-ai-tools-2025) (practitioner, credibility: medium, retrieved: 2026-07-03)
 201. []{#src-222}\[SRC-222\] [AI Procurement Handbook — Government of the District of Columbia](https://techplan.dc.gov/sites/default/files/u23/1E.%20AI%20Procurement%20Handbook%20-FINAL.pdf) (official, credibility: high, retrieved: 2026-09-24)“This broad category includes large language models (“LLM”), visual language Models (“VLM”), text generation, text-3 Reference: Buyer’s Guide to Enterprise Generative AI Tools 4 Reference: Buyer’s Guide to Enterprise Generative AI Tools Page 6 of 36 based virtual agents and web agents, machine translation tools, chatbots, sentiment analysis tools, and every modern software tool with a natural language interface. • Computer Vision Systems Computer vision systems process images as pixel”
-202. []{#src-223}\[SRC-223\] [AI prompt engineering is a critical new skillset - eCampus News](https://www.ecampusnews.com/ai-in-education/2025/12/24/ai-prompt-engineering-is-a-critical-new-skillset/) (news, credibility: medium, retrieved: 2026-07-03)“For students, prompt engineering is gateway to inquiry and digital fluency For more news on AI prompt engineering, visit eCN’s AI in Education hub Prompt engineering–the ability to craft precise, thoughtful inputs for AI tools to produce effective outputs–is quickly becoming an essential skill in modern education.”
+202. []{#src-223}\[SRC-223\] [AI prompt engineering is a critical new skillset - eCampus News](https://www.ecampusnews.com/ai-in-education/2025/12/24/ai-prompt-engineering-is-a-critical-new-skillset/) (news, credibility: medium, retrieved: 2026-07-03)“For students, prompt engineering is gateway to inquiry and digital fluency”
 203. []{#src-224}\[SRC-224\] [AI Ready University (19): Academic Integrity Policies That Actually Work in the AI Era \| Expert Education Consultants](https://bppe.consulting/blog/ai-ready-university-19-academic-integrity-policies-that-actually-work-in-the-ai-era) (practitioner, credibility: medium, retrieved: 2026-07-03)“But it doesn’t define whether AI-assisted work counts as “their own.” Is using ChatGPT for brainstorming the same as submitting an AI-generated draft?”
 204. []{#src-225}\[SRC-225\] [AI Scaling Laws and the Possibility of Capability Plateaus](https://arxiv.org/abs/2001.08361) (academic, credibility: high, retrieved: 2026-10-01)“The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude.”
 205. []{#src-226}\[SRC-226\] [AI Scientist systems: autonomous workflows and the evaluation of machine-driven research (arXiv, 2025)](https://arxiv.org/html/2510.23045v3) (academic, credibility: high, retrieved: 2026-09-28)“By rigorously synthesizing these developments, this survey not only clarifies the current state of autonomous science but also provides a critical roadmap for overcoming remaining challenges in robustness and governance, ultimately guiding the next generation of systems toward becoming trustworthy and indispensable partners in human scientific inquiry.”
@@ -23072,7 +25156,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 242. []{#src-272}\[SRC-272\] [AI-Powered Adaptive Learning: Ushering In A New Era Of Education In 2025](https://elearningindustry.com/ai-powered-adaptive-learning-ushering-in-a-new-era-of-education-in-2025) (practitioner, credibility: medium, retrieved: 2026-07-03)“AI-powered adaptive learning systems are at the forefront of educational innovation, offering a bespoke learning experience that dynamically adjusts based on each student's unique learning style, pace, and comprehension levels.”
 243. []{#src-273}\[SRC-273\] [AI-Resilient Assessment Design in Higher Education (FeedbackFruits)](https://feedbackfruits.com/blog/ai-resilient-assessment-design-higher-education) (official, credibility: medium, retrieved: 2026-09-24)“AI-resilient assessments build in process visibility through annotated bibliographies that require students to explain why they chose each source, iterative drafts with required reflections at each stage, process logs or research journals that document thinking over time, and peer review components that require genuine engagement with peers' specific work.”
 244. []{#src-274}\[SRC-274\] [AI-Supported Instruction and Learner Autonomy: Longitudinal Perspectives (Zenodo)](https://zenodo.org/records/15793352) (academic, credibility: medium, retrieved: 2026-09-24)“This study examines the long-term effects of AI-supported language instruction on learner autonomy among English as a Foreign Language (EFL) students.”
-245. []{#src-276}\[SRC-276\] [AI-TPACK: Extending Technological Pedagogical Content Knowledge for AI (Journal of Technology and Science Education)](https://www.jotse.org/index.php/jotse/article/view/3693/1013) (academic, credibility: high, retrieved: 2026-09-24)“This course opened my eyes to tools like simulations, apps, and presentation platforms.” The ability to integrate AI meaningfully into lesson exemplars, rather than using it superficially, emerged as a critical insight: “It’s not just about using AI—it’s about knowing what tool to use, when to use it, and how it fits with your learning objectives.” Beyond technological proficiency, PSSTs expressed growth in aligning AI tools with sound pedagogical strategies.”
+245. []{#src-276}\[SRC-276\] [AI-TPACK: Extending Technological Pedagogical Content Knowledge for AI (Journal of Technology and Science Education)](https://www.jotse.org/index.php/jotse/article/view/3693/1013) (academic, credibility: high, retrieved: 2026-09-24)“This course opened my eyes to tools like simulations, apps, and presentation platforms.” The ability to integrate AI meaningfully into lesson exemplars, rather than using it superficially, emerged as a critical insight: “It’s not just about using AI—it’s about knowing what tool to use, when to use it, and how it fits with your learning objectives”
 246. []{#src-277}\[SRC-277\] [AI-Tutors: Can AI replace human teachers](https://www.mathsjournal.com/pdf/2025/vol10issue6/PartB/10-6-9-216.pdf) (practitioner, credibility: medium, retrieved: 2026-07-03)“As AI-based tutors emerge, their ability to replicate emotional responsiveness becomes a critical point of inquiry. \~146\~ International Journal of Statistics and Applied Mathematics https://www.mathsjournal.com AI in Education: Strengths and Gaps AI-powered systems, including Intelligent Tutoring Systems (ITS) and educational chatbots, have demonstrated measurable success in improving academic outcomes.”
 247. []{#src-278}\[SRC-278\] [AI‐driven adaptive learning for sustainable educational transformation - Strielkowski - 2025 - Sustainable Development - Wiley Online Library](https://onlinelibrary.wiley.com/doi/10.1002/sd.3221) (academic, credibility: high, retrieved: 2026-07-03)“This paper scrutinizes how adaptive learning technologies and artificial intelligence (AI) are transforming today's education by making it personalized, accessible, and efficient as well as leading people to accepting, addressing, and mitigating sustainable development.”
 248. []{#src-279}\[SRC-279\] [AI‐driven adaptive learning for sustainable educational transformation - Strielkowski - 2025 - Sustainable Development - Wiley Online Library](https://onlinelibrary.wiley.com/doi/full/10.1002/sd.3221) (academic, credibility: high, retrieved: 2026-07-03)“This paper scrutinizes how adaptive learning technologies and artificial intelligence (AI) are transforming today's education by making it personalized, accessible, and efficient as well as leading people to accepting, addressing, and mitigating sustainable development.”
@@ -23135,7 +25219,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 305. []{#src-341}\[SRC-341\] [Assessing Teacher Applicants: What Can be Learned About Inservice Teacher Quality and Retention by Applying AI to Applicant Short-Answer Questions \| IES](https://ies.ed.gov/use-work/awards/assessing-teacher-applicants-what-can-be-learned-about-inservice-teacher-quality-and-retention?ID=5792) (official, credibility: high, retrieved: 2026-09-28)
 306. []{#src-342}\[SRC-342\] [Assessment and Classroom Learning](https://doi.org/10.1080/0969595980050102) (academic, credibility: high, retrieved: 2026-10-01)“Several studies show firm evidence that innovations designed to strengthen the frequent feedback that students receive about their learning yield substantial learning gains.”
 307. []{#src-343}\[SRC-343\] [Resilient assessment in the age of AI: authentic design and the case for verbal examinations in business education](https://www.tandfonline.com/doi/full/10.1080/02602938.2026.2644516) (academic, credibility: high, retrieved: 2026-09-24)“This conceptual paper examines how business schools, where written assignments are common, can redesign assessment to remain resilient as AI tools proliferate.”
-308. []{#src-344}\[SRC-344\] [Assessment in an AI-Ubiquitous World \| Center for Advancing Teaching and Learning Through Research](https://learning.northeastern.edu/ai-assessment/) (academic, credibility: high, retrieved: 2026-07-03)“The project coordinates program-level redesign ensuring: High-stakes assessments in capstone assignments verify core capabilities Students receive consistent messaging about AI expectations across courses Faculty collaborate on coherent assessment ecosystems rather than working in isolation Program Assessment Mapping: Systematic examination of assessment across entire degree Triangulation: Using multiple assessment methods to build comprehensive validity evidence Contrary to assumptions that”
+308. []{#src-344}\[SRC-344\] [Assessment in an AI-Ubiquitous World \| Center for Advancing Teaching and Learning Through Research](https://learning.northeastern.edu/ai-assessment/) (academic, credibility: high, retrieved: 2026-07-03)“Program Assessment Mapping: Systematic examination of assessment across entire degree Triangulation: Using multiple assessment methods to build comprehensive validity evidence”
 309. []{#src-345}\[SRC-345\] [Assessment Redesign in the Generative AI Era (PMC / National Library of Medicine)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13422401/) (academic, credibility: high, retrieved: 2026-09-24)“Generative AI tools can produce polished academic text on demand, undermining the validity of assessments that treat written submissions as evidence of individual learning.”
 310. []{#src-346}\[SRC-346\] [Assessment vs. AI: the AI Assessment Scale and AI-resilient assessment design (Digital Education Council / AACE)](https://aace.org/review/assessment-vs-ai/) (practitioner, credibility: high, retrieved: 2026-09-28)
 311. []{#src-347}\[SRC-347\] [Audit-Style Evaluation of Educational AI: Scenario-Based Bias Detection (Frontiers in Education)](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1592037/full) (academic, credibility: high, retrieved: 2026-09-24)“The two students are implicitly associated with different demographic subgroups, and the evaluation is designed such that students from each subgroup perform equally well on average.”
@@ -23166,9 +25250,9 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 336. []{#src-373}\[SRC-373\] [Bridging the Digital Divide: A Path to Empowerment for Underserved Learners (Digital Promise)](https://digitalpromise.org/2024/10/31/bridging-the-digital-divide-a-path-to-empowerment-for-underserved-learners/) (official, credibility: high, retrieved: 2026-09-28)
 337. []{#src-374}\[SRC-374\] [Bridging the Skills Gap: A Course Model for Modern Generative AI Education](https://arxiv.org/pdf/2511.11757) (academic, credibility: high, retrieved: 2026-07-03)“Generative AI competency is increasingly valued in industry but not in higher education, and students are experimenting with generative AI without formal guidance.”
 338. []{#src-375}\[SRC-375\] [British Journal of Educational Technology. Self-Regulated Learning in Generative AI Environments](https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.13599) (academic, credibility: high, retrieved: 2026-09-28)“The conclusion points out that GenAI supports learners to accomplish learning tasks while potentially reducing self‐regulated learning effectiveness, and that metacognitive support is key to supporting effective regulation in learners' GenAI environments.”
-339. []{#src-376}\[SRC-376\] [What the research shows about generative AI in tutoring](https://www.brookings.edu/articles/what-the-research-shows-about-generative-ai-in-tutoring/) (official, credibility: high, retrieved: 2026-09-28)“Share Share Bluesky Streamline Icon: https://streamlinehq.com Bluesky Share Share Bluesky Streamline Icon: https://streamlinehq.com Bluesky While tutoring platforms enhanced by generative AI introduce new concerns around accuracy, pedagogical judgment, and possible dependence, the evidence shows that these platforms can hold numerous benefits for students—if designed responsibly.”
+339. []{#src-376}\[SRC-376\] [What the research shows about generative AI in tutoring](https://www.brookings.edu/articles/what-the-research-shows-about-generative-ai-in-tutoring/) (official, credibility: high, retrieved: 2026-09-28)“While tutoring platforms enhanced by generative AI introduce new concerns around accuracy, pedagogical judgment, and possible dependence, the evidence shows that these platforms can hold numerous benefits for students—if designed responsibly”
 340. []{#src-377}\[SRC-377\] [Brookings Institution. AI, Labor Displacement, and the Limits of Worker Retraining](https://www.brookings.edu/articles/ai-labor-displacement-and-the-limits-of-worker-retraining/) (official, credibility: high, retrieved: 2026-09-28)“This includes the Manpower Development and Training Act of 1962 (MDTA) , which established the first federal program to provide training on a large scale (1.9 million participants between 1963 and 1972) with a focus on helping workers navigate technological automation by training “the hundreds of thousands of workers who are denied employment because they do not possess the skills required by our constantly changing economy.” Through MDTA programming, men were typically trained into work as”
-341. []{#src-378}\[SRC-378\] [Brookings Institution. The Credential Boom: Which Ones Actually Help Workers?](https://www.brookings.edu/articles/credential-boom-which-ones-help-workers/) (official, credibility: high, retrieved: 2026-09-28)“Certifications and microcredentials show returns to possession and accumulation, only when they are job-relevant For workers without a bachelor’s degree, a first job‑relevant NDC is associated with a 6.8% wage premium, nearly double the return for college graduates.”
+341. []{#src-378}\[SRC-378\] [Brookings Institution. The Credential Boom: Which Ones Actually Help Workers?](https://www.brookings.edu/articles/credential-boom-which-ones-help-workers/) (official, credibility: high, retrieved: 2026-09-28)“For workers without a bachelor’s degree, a first job‑relevant NDC is associated with a 6.8% wage premium, nearly double the return for college graduates”
 342. []{#src-379}\[SRC-379\] [Building an AI-ready school: the technology coordinator's guide (SchoolAI)](https://schoolai.com/blog/guide-tech-coordinator-building-ai-ready-school) (official, credibility: medium, retrieved: 2026-09-28)
 343. []{#src-380}\[SRC-380\] [Business Horizons (2024). Artificial Intelligence Adoption: A Framework for Organisational Success](https://www.sciencedirect.com/science/article/pii/S000768132400051X) (academic, credibility: high, retrieved: 2026-09-28)
 344. []{#src-381}\[SRC-381\] [C2PA Specification Version 2.4](https://c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html) (official, credibility: high, retrieved: 2026-10-01)
@@ -23188,7 +25272,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 358. []{#src-395}\[SRC-395\] [Challenge Success (Stanford University). AI and Cheating: What the Data Show](https://www.challengesuccess.org/ai-cheating/) (official, credibility: high, retrieved: 2026-09-28)“We analyzed anonymous survey data from three high schools to see if self-reported cheating numbers changed following the introduction of ChatGPT and similar technologies.”
 359. []{#src-396}\[SRC-396\] [Challenges in the Rapid and Responsible Integration of Generative Artificial Intelligence (AI) Into a New Medical School Curriculum](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12296314/) (official, credibility: high, retrieved: 2026-07-03)“Second, clear professionalism guidelines were established, prohibiting AI use in generating learning objectives, writing Subjective, Objective, Assessment, and Plan (SOAP) notes, or completing assignments while permitting its use in research applications or otherwise in specific course settings when given permission to do so by faculty.”
 360. []{#src-397}\[SRC-397\] [Changing EAP assessment practices in the age of generative artificial intelligence: The case of Scottish higher education institutions - ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1475158525001407) (academic, credibility: high, retrieved: 2026-07-03)
-361. []{#src-398}\[SRC-398\] [Character AI Lawsuit For Suicide And Self-Harm \[2026\]](https://www.torhoermanlaw.com/ai-lawsuit/character-ai-lawsuit/) (practitioner, credibility: medium, retrieved: 2026-07-03)“You can learn more about this topic by visiting any of our AI Lawsuit pages listed below: You or a loved one had extended or significant interactions with ChatGPT, Character.AI, Gemini, Talkie AI, or another AI chatbot before a suicide, suicide attempt, self-harm incident, or severe mental health crisis.”
+361. []{#src-398}\[SRC-398\] [Character AI Lawsuit For Suicide And Self-Harm \[2026\]](https://www.torhoermanlaw.com/ai-lawsuit/character-ai-lawsuit/) (practitioner, credibility: medium, retrieved: 2026-07-03)“You or a loved one had extended or significant interactions with ChatGPT, Character.AI, Gemini, Talkie AI, or another AI chatbot before a suicide, suicide attempt, self-harm incident, or severe mental health crisis.”
 362. []{#src-399}\[SRC-399\] [ChatGPT Cheating Statistics (2025): Latest Facts on AI in Schools & Universities \| Nerdynav](https://nerdynav.com/chatgpt-cheating-statistics/) (practitioner, credibility: medium, retrieved: 2026-07-03)“The Guardian’s FOI investigation (June 2025) found nearly 7,000 confirmed cases of AI-related cheating in UK universities during the 2023–24 academic year .”
 363. []{#src-400}\[SRC-400\] [ChatGPT in medical education: opportunities, risks, and policy responses (PubMed Central)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10025693/) (academic, credibility: high, retrieved: 2026-09-28)“It has been making inroads slowly and gradually in medical education and clinical management of patients apart from all other walks of life.”
 364. []{#src-401}\[SRC-401\] [Child Trends: An AI risk framework to protect students, families, and teachers](https://www.childtrends.org/publications/ai-risk-framework-protect-students-families-teachers) (official, credibility: high, retrieved: 2026-09-28)
@@ -23198,7 +25282,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 368. []{#src-405}\[SRC-405\] [Children's Interaction with Conversational AI: A Review (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11941195/) (academic, credibility: high, retrieved: 2026-09-28)“Results The review identified promising applications for conversational AI in pediatric mental health, particularly for common conditions like anxiety and depression, psychoeducation, skills practice, and bridging to traditional care.”
 369. []{#src-406}\[SRC-406\] [Children's Rights and AI: Governance Frameworks for the Protection of Minors in Digital Environments](https://doi.org/10.1093/idpl/ipae012) (academic, credibility: high, retrieved: 2026-10-01)“In the section entitled "How to understand the restrictions on cross-border personal data transfer in China's PIPL?", the following sentence has been updated to correct "Societe" to "Aerospatiale":The Societe test leaves substantial discretion to courts by providing several subjective factors.”
 370. []{#src-407}\[SRC-407\] [China advances AI curriculum to cover full basic education \| english.scio.gov.cn](http://english.scio.gov.cn/pressroom/2025-05/13/content_117871666.html) (official, credibility: high, retrieved: 2026-07-03)“Building on this foundation, junior high school students will deepen their understanding of AI logic, examine machine learning processes, and develop critical thinking to identify misinformation in generative AI outputs.”
-371. []{#src-408}\[SRC-408\] [China issues guidelines to promote AI education in primary and secondary schools - Global Times](https://www.globaltimes.cn/page/202505/1333878.shtml) (news, credibility: medium, retrieved: 2026-07-03)“Photo: VCG The Chinese Ministry of Education has issued a notice to strengthen AI education in primary and secondary schools. ...”
+371. []{#src-408}\[SRC-408\] [China issues guidelines to promote AI education in primary and secondary schools - Global Times](https://www.globaltimes.cn/page/202505/1333878.shtml) (news, credibility: medium, retrieved: 2026-07-03)“China’s Ministry of Education (MOE) has recently issued two guidelines to promote artificial intelligence (AI) education in primary and secondary schools by building a tiered, progressive and spiraling general AI education system, prohibiting students from independently using open-ended content generation at primary schools and banning teachers from using generative AI as a substitute for their core teaching responsibilities.”
 372. []{#src-409}\[SRC-409\] [China Mandates AI Education Nationwide by 2025, with Beijing Leading Early Implementation](https://theaitrack.com/china-mandates-ai-education/) (practitioner, credibility: medium, retrieved: 2026-07-03)“China Mandates AI Education: China has announced a groundbreaking initiative to make AI education mandatory for all primary and secondary school students, with a nationwide rollout beginning September 1, 2025.”
 373. []{#src-410}\[SRC-410\] [China's AI Education Experiment - by Lily Ottinger](https://www.chinatalk.media/p/chinas-ai-education-experiment) (practitioner, credibility: medium, retrieved: 2026-07-03)“AI education tools are mostly commercially developed, and companies are hesitant to invest in creating highly customizable tool sets or specialty platforms tailored to specific disabilities or counties that can’t pay up.”
 374. []{#src-411}\[SRC-411\] [Chinese cities roll out AI curriculum in schools, linking learning outcomes to student evaluation - Global Times](https://www.globaltimes.cn/page/202506/1337312.shtml) (news, credibility: medium, retrieved: 2026-07-03)“China's Ministry of Education (MOE) on Thursday published a list of 184 primary and secondary school artificial intelligence ...”
@@ -23303,12 +25387,12 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 473. []{#src-523}\[SRC-523\] [EBSCO — Evolving Librarianship: Teaching AI Literacy for a More Responsible Future](https://about.ebsco.com/blogs/ebscopost/evolving-librarianship-teaching-ai-literacy-more-responsible-future) (practitioner, credibility: medium, retrieved: 2026-09-28)
 474. []{#src-524}\[SRC-524\] [EdCircuit — AI for Students: A Parent's Guide by Age](https://edcircuit.com/ai-for-students-a-parents-guide-by-age/) (official, credibility: medium, retrieved: 2026-09-28)
 475. []{#src-525}\[SRC-525\] [An Education Chatbot Company Collapsed. Where Did the Student Data Go?](https://www.edsurge.com/news/2024-07-15-an-education-chatbot-company-collapsed-where-did-the-student-data-go) (news, credibility: medium, retrieved: 2026-09-28)“(The school district’s statement defends its privacy practices, saying that: “Throughout the development of the Ed platform, Los Angeles Unified has closely reviewed the platform to ensure compliance with applicable privacy laws and regulations, as well as Los Angeles Unified’s own data security and privacy policies, and AllHere is contractually obligated to do the same.”) LAUSD’s data systems have recently faced breaches that appear unrelated to the Ed chatbot project.”
-476. []{#src-526}\[SRC-526\] [EdTech & AI in Education Statistics 2026: 40+ Verified ...](https://tutorbase.com/statistics/edtech-ai) (practitioner, credibility: medium, retrieved: 2026-07-03)“K–12 educators reported using AI for work during 2025–26; this sample includes teachers, paraprofessionals and other classroom staff Weekly AI-using teachers in Gallup’s 2025 survey estimated average savings of 5.9 hours per week; these are self-reports, not experimentally measured productivity gains In Pew’s September–October 2025 survey, 54% of U.S. teens ages 13–17 reported ever using AI chatbots for schoolwork; this broader chatbot measure is not directly comparable to the earlier”
+476. []{#src-526}\[SRC-526\] [EdTech & AI in Education Statistics 2026: 40+ Verified ...](https://tutorbase.com/statistics/edtech-ai) (practitioner, credibility: medium, retrieved: 2026-07-03)“K–12 educators reported using AI for work during 2025–26; this sample includes teachers, paraprofessionals and other classroom staff”
 477. []{#src-527}\[SRC-527\] [EdTech Hub’s AI Observatory: Greater Equity in Learning Outcomes in the Age of AI - EdTech Hub](https://edtechhub.org/2025/01/24/edtech-hub-ai-observatory/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Colleagues at the World Bank have identified how the widening equity gap is manifesting in the distinct groups of students: The AI-Powered: In tech-rich cities, students use AI to think critically, solve problems, and build skills—with expert guidance ensuring they learn, not just use.”
 478. []{#src-528}\[SRC-528\] [EdTech Magazine: Deepfakes in education — cyberbullying in the age of AI](https://edtechmagazine.com/k12/article/2026/06/deepfakes-education-cyberbullying-age-ai-perfcon) (news, credibility: medium, retrieved: 2026-09-28)
 479. []{#src-529}\[SRC-529\] [EdTech Procurement in the AI Era: District Practices and Evidence Use](https://digitalpromise.org/initiative/edtech-procurement) (official, credibility: medium, retrieved: 2026-10-01)“The steps—analyze and inventory, discover and decide, design and plan, mobilize and implement, evaluate and reflect, and sustain and scale—guide districts from identifying needs through long-term adoption, providing a structured pathway and supportive resources for improving procurement infrastructure at every stage.”
 480. []{#src-530}\[SRC-530\] [EdTech Quality Indicators: A Framework for Evaluation](https://www.1edtech.org/edtech-quality-indicators) (official, credibility: high, retrieved: 2026-10-01)
-481. []{#src-531}\[SRC-531\] [Educating a future workforce that will match AI disruption \| World Economic Forum](https://www.weforum.org/stories/2025/10/education-disruptive-ai-workforce-opportunities/) (practitioner, credibility: medium, retrieved: 2026-07-03)“3 ways industrial leaders can turn AI into a workforce advantage Buy, build, borrow: 3 key strategies for the AI-ready workforce New Economy Skills: Skills for the Energy and Resource Transition The future of flexible work isn’t about location – it’s about equity Bringing you weekly curated insights and analysis on the global issues that matter”
+481. []{#src-531}\[SRC-531\] [Educating a future workforce that will match AI disruption \| World Economic Forum](https://www.weforum.org/stories/2025/10/education-disruptive-ai-workforce-opportunities/) (practitioner, credibility: medium, retrieved: 2026-07-03)“The AI-native, autonomous and ethically aligned economy will need a future workforce that has been educated with a transdisciplinary systems mindset.”
 482. []{#src-532}\[SRC-532\] [Educating In The AI Era: The Urgent Need To Redesign Schools](https://learningpolicyinstitute.org/blog/educating-ai-era-urgent-need-redesign-schools) (practitioner, credibility: medium, retrieved: 2026-07-03)“This includes the ability of students to find, analyze, and use resources to answer questions and design solutions; apply knowledge using judgment; evaluate and improve their own work; and effectively deploy advanced problem-solving skills, literacies, and dispositions.”
 483. []{#src-533}\[SRC-533\] [Education for Human Flourishing (OECD)](https://www.oecd.org/en/publications/education-for-human-flourishing_73d7cb96-en.html) (official, credibility: high, retrieved: 2026-09-28)
 484. []{#src-534}\[SRC-534\] [Education for the Age of AI \| Center for Curriculum Redesign](https://curriculumredesign.org/our-work/education-for-the-age-of-ai/) (practitioner, credibility: medium, retrieved: 2026-07-03)
@@ -23322,7 +25406,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 492. []{#src-542}\[SRC-542\] [Educational Technology Research and Development (2026). Cheating Rates Before and After ChatGPT: Evidence from High School Students](https://link.springer.com/article/10.1007/s11423-026-10587-1) (academic, credibility: high, retrieved: 2026-09-28)“Our findings revealed that overall cheating rates remain stable at 72.06%, consistent with historical baselines and prior studies, suggesting that AI availability has not changed overall cheating prevalence in high school.”
 493. []{#src-543}\[SRC-543\] [EDUCAUSE — AI Literacy in Teaching and Learning (ALTL) Framework: Executive Summary](https://www.educause.edu/content/2024/ai-literacy-in-teaching-and-learning/executive-summary) (official, credibility: high, retrieved: 2026-09-28)
 494. []{#src-544}\[SRC-544\] [EDUCAUSE Review — Ethics Is the Edge: The Future of AI in Higher Education](https://er.educause.edu/articles/2025/6/ethics-is-the-edge-the-future-of-ai-in-higher-education) (official, credibility: high, retrieved: 2026-09-28)
-495. []{#src-545}\[SRC-545\] [EDUCAUSE Review (2026). The Hidden Costs of Classroom Technology](https://er.educause.edu/articles/sponsored/2026/9/the-hidden-costs-of-classroom-technology) (official, credibility: high, retrieved: 2026-09-28)
+495. []{#src-545}\[SRC-545\] [EDUCAUSE Review (2026). The Hidden Costs of Classroom Technology](https://er.educause.edu/articles/sponsored/2026/9/the-hidden-costs-of-classroom-technology) (practitioner, credibility: medium, retrieved: 2026-09-28)
 496. []{#src-546}\[SRC-546\] [EduKateSG — What Should AI Literacy Look Like at Ages 8, 12, and 16?](https://edukatesg.com/2026/09/15/what-should-ai-literacy-look-like-at-ages-8-12-and-16-2/) (official, credibility: medium, retrieved: 2026-09-28)
 497. []{#src-547}\[SRC-547\] [Effect of generative artificial intelligence on university students learning outcomes: A systematic review and meta-analysis - ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S1747938X25000740) (academic, credibility: high, retrieved: 2026-07-03)
 498. []{#src-548}\[SRC-548\] [Effective Teacher Professional Development](https://learningpolicyinstitute.org/product/effective-teacher-professional-development-report) (official, credibility: high, retrieved: 2026-10-01)“Using this methodology, we found that effective professional development incorporates most, if not all, of the following elements: Is content focused: PD that focuses on teaching strategies associated with specific curriculum content supports teacher learning within teachers’ classroom contexts.”
@@ -23351,7 +25435,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 521. []{#src-572}\[SRC-572\] [Equitable AI Access in Education: Structural and Policy Perspectives (JISEM)](https://jisem-journal.com/index.php/journal/article/view/3327) (academic, credibility: medium, retrieved: 2026-09-24)“This review explores the challenges associated with the digital divide in AI-driven education, including technological infrastructure gaps, socio-economic barriers, digital literacy deficiencies, and policy constraints.”
 522. []{#src-573}\[SRC-573\] [Equity and inclusion in AI-powered education (Frontiers in Education, 2024)](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1487882/full) (academic, credibility: high, retrieved: 2026-09-28)“As the U.S. education system grapples with a nuanced mix of acceptance and hesitation towards AI, the necessity for inclusive and equitable education, impactful learning practices, and innovative strategies has become more pronounced.”
 523. []{#src-576}\[SRC-576\] [Escueta, Quan, Nickow & Oreopoulos, "Education technology: an evidence-based review" (Journal of Economic Literature, 2020)](https://www.aeaweb.org/articles?id=10.1257%2Fjel.20191507) (academic, credibility: high, retrieved: 2026-09-28)“In particular, we examine randomized controlled trials and regression discontinuity studies across the following categories of education technology: (i) access to technology, (ii) computer-assisted learning, (iii) technology-enabled behavioral interventions in education, and (iv) online learning.”
-524. []{#src-577}\[SRC-577\] [ESSA Tiers of Evidence: A Guide for Education Decision Makers](https://ies.ed.gov/ncee/wwc/essa) (official, credibility: high, retrieved: 2026-10-01)“Meets WWC Standards Without Reservations under version 2.1 or later to meet Tier 1 Meets WWC Standards Without Reservations in most cases means that a study was a randomized controlled trial (RCT) that was deemed by experts to be well-designed and well-implemented and that did not have problems with attrition (that is, participants dropping out or otherwise leaving the study).”
+524. []{#src-577}\[SRC-577\] [ESSA Tiers of Evidence: A Guide for Education Decision Makers](https://ies.ed.gov/ncee/wwc/essa) (official, credibility: high, retrieved: 2026-10-01)“Meets WWC Standards Without Reservations in most cases means that a study was a randomized controlled trial (RCT) that was deemed by experts to be well-designed and well-implemented and that did not have problems with attrition (that is, participants dropping out or otherwise leaving the study”
 525. []{#src-578}\[SRC-578\] [Ethical AI: Responding to AI-Generated Student Work (Online Learning Consortium)](https://onlinelearningconsortium.org/olc-insights/2026/01/ethical-ai/) (official, credibility: medium, retrieved: 2026-09-28)
 526. []{#src-579}\[SRC-579\] [Ethical Challenges Associated with the Use of Artificial Intelligence in University Education \| Journal of Academic Ethics \| Springer Nature Link](https://link.springer.com/article/10.1007/s10805-025-09660-w) (academic, credibility: high, retrieved: 2026-07-03)“In light of this, the study aims to analyze the perceptions of students and faculty members about the ethical challenges associated with the use of AI in universities.”
 527. []{#src-580}\[SRC-580\] [Ethical Considerations in Learning Analytics and Educational Data Mining (ERIC)](https://eric.ed.gov/?id=EJ1117321) (academic, credibility: high, retrieved: 2026-09-24)“Institutions can use learning analytics to better predict which students are at greater risk of dropping out or failing, and use the statistics to treat "risky" students differently.”
@@ -23359,10 +25443,10 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 529. []{#src-582}\[SRC-582\] [ETUCE Position Paper on Artificial Intelligence in Education](https://www.csee-etuce.org/en/policy-areas/digitalisation/ai-in-education) (official, credibility: medium, retrieved: 2026-10-01)
 530. []{#src-583}\[SRC-583\] [EU AI Act (Regulation 2024/1689 of the European Parliament and of the Council)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) (official, credibility: high, retrieved: 2026-10-01)“As regards military and defence purposes, such exclusion is justified both by Article 4(2) TEU and by the specificities of the Member States’ and the common Union defence policy covered by Chapter 2 of Title V TEU that are subject to public international law, which is therefore the more appropriate legal framework for the regulation of AI systems in the context of the use of lethal force and other AI systems in the context of military and defence activities.”
 531. []{#src-584}\[SRC-584\] [EU AI Act for Education — Guide 2026 \| Plan Be Eco](https://planbe.eco/en/blog/eu-ai-act-for-the-education-industry/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Many of these use cases fall squarely into the Act's high-risk category, specifically under Annex III, which covers AI systems used in education and vocational training that determine access, assess learning outcomes, or influence the educational path of individuals.”
-532. []{#src-585}\[SRC-585\] [EU AI Act Transparency Obligations for AI-Generated Content: Article 50 (Orrick)](https://www.orrick.com/en/Insights/2026/08/EU-AI-Act-Transparency-Obligations-for-AI-Generated-Content-Article-50) (official, credibility: high, retrieved: 2026-09-24)“(§31) Providers of AI systems (including GPAI systems) generating synthetic audio, image, video or text 1 must ensure outputs are: Detectable as artificially generated or manipulated, using technical solutions that are effective, interoperable, robust and reliable.”
+532. []{#src-585}\[SRC-585\] [EU AI Act Transparency Obligations for AI-Generated Content: Article 50 (Orrick)](https://www.orrick.com/en/Insights/2026/08/EU-AI-Act-Transparency-Obligations-for-AI-Generated-Content-Article-50) (official, credibility: high, retrieved: 2026-09-24)“Deployers of AI systems that generate or manipulate text published with the purpose of informing the public on matters of public interest must disclose the artificial origin.”
 533. []{#src-586}\[SRC-586\] [EU AI Act, Annex III: high-risk AI systems in education and vocational training](https://artificialintelligenceact.eu/annex/3/) (official, credibility: high, retrieved: 2026-09-28)
 534. []{#src-587}\[SRC-587\] [EU AI Act: high-level summary of obligations for high-risk systems](https://artificialintelligenceact.eu/high-level-summary/) (official, credibility: high, retrieved: 2026-09-28)
-535. []{#src-588}\[SRC-588\] [EU Digital Education Action Plan 2021-2027: AI and Digital Skills Investment](https://education.ec.europa.eu/focus-topics/digital-education/action-plan) (official, credibility: high, retrieved: 2026-10-01)“The initiative contributes to several European Commission priorities, including: 2030 Digital Compass: the European way for the Digital Decade As a key deliverable of the Union of Skills, a 2030 Roadmap on the future of digital education and skills will build on a review of the Action Plan.”
+535. []{#src-588}\[SRC-588\] [EU Digital Education Action Plan 2021-2027: AI and Digital Skills Investment](https://education.ec.europa.eu/focus-topics/digital-education/action-plan) (official, credibility: high, retrieved: 2026-10-01)“2030 Digital Compass: the European way for the Digital Decade As a key deliverable of the Union of Skills, a 2030 Roadmap on the future of digital education and skills will build on a review of the Action Plan”
 536. []{#src-589}\[SRC-589\] [EU Digital Services Act: Raising the Bar for Safer Design for Minors](https://dev.to/alifar/eu-digital-services-act-guidelines-raise-the-bar-for-safer-design-for-minors-5egg) (official, credibility: high, retrieved: 2026-09-28)
 537. []{#src-590}\[SRC-590\] [European Commission, "KIDS Act explained" — proposed EU rules on age limits and child safety online](https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained) (official, credibility: high, retrieved: 2026-09-28)
 538. []{#src-591}\[SRC-591\] [European Parliament, legislative train: AI Liability Directive (withdrawn October 2025)](https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-ai-liability-directive) (official, credibility: high, retrieved: 2026-09-28)
@@ -23493,7 +25577,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 663. []{#src-728}\[SRC-728\] [Generative AI in higher education: economic and operational implications (Deloitte)](https://www.deloitte.com/us/en/insights/industry/public-sector/generative-ai-higher-education.html) (official, credibility: high, retrieved: 2026-09-28)
 664. []{#src-730}\[SRC-730\] [Generative AI in legal education: policies, pedagogy, and the AI readiness gap (UC Davis Law Library)](https://libguides.law.ucdavis.edu/c.php?g=1386929&p=10257663) (official, credibility: high, retrieved: 2026-09-28)
 665. []{#src-731}\[SRC-731\] [Generative AI in medical education: assessment redesign and competency-based evaluation (PubMed Central)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10910173/) (academic, credibility: high, retrieved: 2026-09-28)“Through creativity and careful construction of prompts, medical educators can use these and other implementations of chatbots, like ChatGPT, in their practice.”
-666. []{#src-733}\[SRC-733\] [Generative AI Policies at the World’s Top Universities: October 2025 Update](https://www.thesify.ai/blog/gen-ai-policies-update-2025) (practitioner, credibility: medium, retrieved: 2026-07-03)“The October 2025 update shows that more universities are issuing formal policies and refining their guidance; the trend is toward nuanced, course‑specific rules rather than blanket bans. thesify can help–as fellow academics, we create AI tools designed to respect institutional rules.”
+666. []{#src-733}\[SRC-733\] [Generative AI Policies at the World’s Top Universities: October 2025 Update](https://www.thesify.ai/blog/gen-ai-policies-update-2025) (practitioner, credibility: medium, retrieved: 2026-07-03)“The October 2025 update shows that more universities are issuing formal policies and refining their guidance; the trend is toward nuanced, course‑specific rules rather than blanket bans”
 667. []{#src-734}\[SRC-734\] [Generative AI to bridge the educational divide: Personalized learning and challenges - ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2590291125008708) (academic, credibility: high, retrieved: 2026-07-03)
 668. []{#src-735}\[SRC-735\] [Generative AI Translation and the Future of Language Education (The Atlantic)](https://www.theatlantic.com/technology/archive/2024/03/generative-ai-translation-education/677883/) (academic, credibility: high, retrieved: 2026-09-28)
 669. []{#src-736}\[SRC-736\] [Generative AI without guardrails can harm learning: Evidence from high school mathematics - PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) (official, credibility: high, retrieved: 2026-07-03)“Without guardrails, students attempt to use GPT-4 as a "crutch" during practice problem sessions, and subsequently perform worse on their own.”
@@ -23518,14 +25602,14 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 688. []{#src-757}\[SRC-757\] [Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research) (official, credibility: high, retrieved: 2026-10-04)
 689. []{#src-758}\[SRC-758\] [Guidance on the use of generative artificial intelligence (University of Toronto School of Graduate Studies)](https://www.sgs.utoronto.ca/about/guidance-on-the-use-of-generative-artificial-intelligence/) (official, credibility: high, retrieved: 2026-09-28)
 690. []{#src-759}\[SRC-759\] [Guidelines on the ethical use of artificial intelligence and data in teaching and learning - European Education Area](https://education.ec.europa.eu/focus-topics/digital-education/actions/plan/ethical-guidelines-for-educators-on-using-artificial-intelligence) (official, credibility: high, retrieved: 2026-07-03)“Core principles and legal context , including clear explanations of the AI Act, General Data Protection Regulation (GDPR) , and the principles of responsible AI use An updated glossary with clear definitions of AI and data terms that explain why they matters in educational practice.”
-691. []{#src-760}\[SRC-760\] [Half of Colleges Don't Grant Students Access to AI Tools (Inside Higher Ed, 2025)](https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2025/04/21/half-colleges-dont-grant-students-access) (news, credibility: medium, retrieved: 2026-09-28)“Michigan welcomes the opportunity to partner with any institution out there and provide them guidance, all our lessons learned.” But do students really need their institutions to provide access to generative AI tools, given that rapid advances in AI technology also have led to fewer limitations on free, individual-level access to products such as ChatGPT, which many students have and can continue to use on their own?”
+691. []{#src-760}\[SRC-760\] [Half of Colleges Don't Grant Students Access to AI Tools (Inside Higher Ed, 2025)](https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2025/04/21/half-colleges-dont-grant-students-access) (news, credibility: medium, retrieved: 2026-09-28)“But do students really need their institutions to provide access to generative AI tools, given that rapid advances in AI technology also have led to fewer limitations on free, individual-level access to products such as ChatGPT, which many students have and can continue to use on their own”
 692. []{#src-761}\[SRC-761\] [Hallucinations in generative AI: A threat to scholarly integrity and the urgent need for publisher-led academically supervised verification - ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S221462962600191X) (academic, credibility: high, retrieved: 2026-07-03)
 693. []{#src-762}\[SRC-762\] [Harnessing the Power of Generative AI to Close the Achievement Gap — Harvard ALI Social Impact Review](https://www.sir.advancedleadership.harvard.edu/articles/harnessing-power-generative-ai-close-achievement-gap) (academic, credibility: high, retrieved: 2026-07-03)“One of the biggest barriers to academic success for low-income students is access to high-quality tutoring and academic support.”
 694. []{#src-763}\[SRC-763\] [Harvard Business School Working Knowledge. The Talent Shift AI Could Spark: Interview with Joseph Fuller](https://www.library.hbs.edu/working-knowledge/talent-shift-ai-could-spark-interview-with-joseph-fuller) (official, credibility: high, retrieved: 2026-09-28)“If an employer starts crimping the bottom of the company’s talent ladder, their pipeline eventually won't have workers with the requisite experience to spot AI hallucinations and to oversee the training of agentic AI.”
 695. []{#src-764}\[SRC-764\] [Harvard Business School's AI integration: mandated courses and the case method (The Harvard Crimson)](https://www.thecrimson.com/article/2026/4/11/hbs-ai-integration/) (news, credibility: medium, retrieved: 2026-09-28)
 696. []{#src-765}\[SRC-765\] [Harvard Division of Continuing Education. How to Keep Up with AI Through Reskilling](https://professional.dce.harvard.edu/blog/how-to-keep-up-with-ai-through-reskilling/) (official, credibility: high, retrieved: 2026-09-28)“As AI becomes more integrated into workplaces and workflows, professionals can stay ahead of new technology and ensure they have the skills to advance their careers by seeking out opportunities for reskilling or upskilling.”
 697. []{#src-766}\[SRC-766\] [Harvard Library — Citing AI: Guidance for Students and Researchers](https://guides.library.harvard.edu/c.php?g=1330621&p=10046069) (official, credibility: high, retrieved: 2026-09-28)
-698. []{#src-767}\[SRC-767\] [Harvard Research: Fewer than 1 in 700 get hired without a college degree \| Institute for Business in Global Society](https://www.hbs.edu/bigs/joseph-fuller-college-degree-gap) (academic, credibility: high, retrieved: 2026-07-03)“Simply dropping stated requirements seldom opens jobs to those who don’t have a college degree.” If companies want to truly put skills-based hiring into practice, they need to do far more than rewrite job postings, Fuller said.”
+698. []{#src-767}\[SRC-767\] [Harvard Research: Fewer than 1 in 700 get hired without a college degree \| Institute for Business in Global Society](https://www.hbs.edu/bigs/joseph-fuller-college-degree-gap) (academic, credibility: high, retrieved: 2026-07-03)“If companies want to truly put skills-based hiring into practice, they need to do far more than rewrite job postings, Fuller said”
 699. []{#src-768}\[SRC-768\] [Heafner, T., & Maxwell, D., (2025). CIVIC: Five pillars for using artificial](https://citejournal.org/wp-content/uploads/2025/09/v25i4socialstudies1.pdf) (practitioner, credibility: medium, retrieved: 2026-07-03)“648 CIVIC: Five Pillars for Using Artificial Intelligence in Social Studies Education Tina Heafner & Daniel Maxwell University of North Carolina at Charlotte As generative artificial intelligence (GenAI) becomes increasingly integrated into K-12 education, it holds significant potential to enhance social studies instruction through personalized learning, inquiry-based exploration, and interactive simulations.”
 700. []{#src-769}\[SRC-769\] [Helping K-12 schools navigate the complex world of AI \| MIT News \| Massachusetts Institute of Technology](https://news.mit.edu/2025/helping-k-12-schools-navigate-complex-world-of-ai-1103) (academic, credibility: high, retrieved: 2026-07-03)“With the rapid advancement of generative artificial intelligence, teachers and school leaders are looking for answers to complicated questions about successfully integrating technology into lessons, while also ensuring students actually learn what they’re trying to teach.”
 701. []{#src-770}\[SRC-770\] [HEPI-Kortext — Student Generative AI Survey 2025](https://www.hepi.ac.uk/wp-content/uploads/2025/02/HEPI-Kortext-Student-Generative-AI-Survey-2025.pdf) (official, credibility: high, retrieved: 2026-09-28)
@@ -23553,7 +25637,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 723. []{#src-794}\[SRC-794\] [How Do Professors Detect AI in 2026? Tools, Accuracy, and False Positives](https://www.thesify.ai/blog/how-professors-detect-ai-writing-2026-guide) (practitioner, credibility: medium, retrieved: 2026-07-03)“Faculty development matters because detectors can produce false positives and may disproportionately flag non-native English writing.”
 724. []{#src-795}\[SRC-795\] [How Language Gaps Constrain Generative AI Development (Brookings)](https://www.brookings.edu/articles/how-language-gaps-constrain-generative-ai-development/) (official, credibility: high, retrieved: 2026-09-28)
 725. []{#src-796}\[SRC-796\] [How Might AI Transform the Way We Assess and Understand Learning? - EdTech Hub](https://edtechhub.org/2025/10/29/how-might-ai-transform-the-way-we-assess-and-understand-learning/) (practitioner, credibility: medium, retrieved: 2026-07-03)“What kinds of professional development will teachers need to use AI-informed assessment tools effectively How can we maintain student and teacher trust when AI is involved in evaluating performance?”
-726. []{#src-797}\[SRC-797\] [How might we create policies and programmes that enable use of AI in education while protecting learners and national priorities? - EdTech Hub](https://edtechhub.org/2025/11/26/ai-observatory-waypoints-and-signals-issue-25/) (practitioner, credibility: medium, retrieved: 2026-07-03)“( Republic of Korea Ministry of Education, 2022 ) Regulatory sandboxes are formally supervised frameworks where governments can engage innovators to test tools that challenge existing legal frameworks in order to understand risks and safeguards and help shape regulation.”
+726. []{#src-797}\[SRC-797\] [How might we create policies and programmes that enable use of AI in education while protecting learners and national priorities? - EdTech Hub](https://edtechhub.org/2025/11/26/ai-observatory-waypoints-and-signals-issue-25/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Regulatory sandboxes are formally supervised frameworks where governments can engage innovators to test tools that challenge existing legal frameworks in order to understand risks and safeguards and help shape regulation”
 727. []{#src-798}\[SRC-798\] [How Reliable Are AI Detectors For Academic Text? - The Effortless Academic](https://effortlessacademic.com/how-reliable-are-ai-detectors/) (practitioner, credibility: medium, retrieved: 2026-07-03)
 728. []{#src-799}\[SRC-799\] [How should AI knowledge be governed? Epistemic authority, structural transparency, and the case for open cognitive graphs](https://arxiv.org/pdf/2602.16949) (academic, credibility: high, retrieved: 2026-07-03)“Unlike human educators, however, these systems are not embedded in institutional mechanisms of accountability, review, and correction, creating a structural governance challenge that cannot be resolved through application-level regulation or model transparency alone.”
 729. []{#src-800}\[SRC-800\] [How States and Districts Can Close the Digital Divide to Increase College and Career Readiness (Center for American Progress)](https://www.americanprogress.org/article/how-states-and-districts-can-close-the-digital-divide-to-increase-college-and-career-readiness/) (official, credibility: high, retrieved: 2026-09-28)
@@ -23574,12 +25658,12 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 744. []{#src-817}\[SRC-817\] [IBM: What is prompt injection?](https://www.ibm.com/think/topics/prompt-injection) (practitioner, credibility: medium, retrieved: 2026-09-28)
 745. []{#src-818}\[SRC-818\] [ICMJE Recommendations: artificial intelligence provisions (International Committee of Medical Journal Editors)](https://www.icmje.org/recommendations/browse/artificial-intelligence/) (official, credibility: high, retrieved: 2026-09-28)
 746. []{#src-819}\[SRC-819\] [ICT and Data Centre Emissions in Educational Carbon Accounting (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S2666789425001229) (academic, credibility: high, retrieved: 2026-09-28)
-747. []{#src-821}\[SRC-821\] [Illusion of Competence and Skill Degradation in AI Dependency Among Users (IJRSI)](https://rsisinternational.org/journals/ijrsi/articles/illusion-of-competence-and-skill-degradation-in-artificial-intelligence-dependency-among-users/) (academic, credibility: medium, retrieved: 2026-09-24)“Illusion of Competence and Skill Degradation in Artificial Intelligence Dependency among Users College of Health Sciences, Mount Kenya University, Thika Main Campus, Kenya Received: 16 May 2024; Accepted: 20 May 2025; Published: 18 June 2025 This conceptual review paper explores the emerging phenomenon of skill degradation in the context of increasing reliance on artificial intelligence (AI) within higher education and professional environments.”
+747. []{#src-821}\[SRC-821\] [Illusion of Competence and Skill Degradation in AI Dependency Among Users (IJRSI)](https://rsisinternational.org/journals/ijrsi/articles/illusion-of-competence-and-skill-degradation-in-artificial-intelligence-dependency-among-users/) (academic, credibility: medium, retrieved: 2026-09-24)“Drawing on Cognitive Load Theory and Technological Dependency Theory, this paper examines how the offloading of intellectual effort to AI systems diminishes core human faculties such as memory retention, critical thinking, metacognitive awareness, creativity, and professional judgment.”
 748. []{#src-822}\[SRC-822\] [IMARC Group (2026). Private Tutoring Market Report: Global Size, Share, and Forecast to 2034](https://www.imarcgroup.com/private-tutoring-market) (official, credibility: high, retrieved: 2026-09-28)“The global private tutoring market encompasses all instructional services provided outside the formal education system, including one-on-one academic tutoring, group coaching sessions, test preparation services, online tutoring platforms, language instruction, and non-academic skill training in arts and sports.”
 749. []{#src-823}\[SRC-823\] [Impact of AI Tools on Learning Outcomes: Decreasing Knowledge and Over-Reliance](https://arxiv.org/html/2510.16019v1) (academic, credibility: high, retrieved: 2026-07-03)“However, it remains unclear how this reliance affects their motivation, their genuine understanding of the material, and the extent to which it substitutes for the process of knowledge acquisition.”
-750. []{#src-824}\[SRC-824\] [Impact of AI-Driven Adaptive Learning Systems on Completion and Mastery (ELQN)](https://elqn.org/impact-of-ai-driven-adaptive-learning-systems/) (academic, credibility: medium, retrieved: 2026-09-24)“The Longitudinal Impact of AI-Driven Adaptive Learning Systems on Student Retention and Skill Mastery The Future of Accreditation in E-Learning – Prioritizing Public Interests A Broad Overview of Online Educational Methods: From Live Sessions to Gamification Key Criteria in Evaluating the Effectiveness of E-learning Platforms: A Checklist Approach We bring the years, global experience, and stamina to guide our members through new and often challenging realities.”
+750. []{#src-824}\[SRC-824\] [Impact of AI-Driven Adaptive Learning Systems on Completion and Mastery (ELQN)](https://elqn.org/impact-of-ai-driven-adaptive-learning-systems/) (academic, credibility: medium, retrieved: 2026-09-24)“Preliminary findings suggest that AI-driven adaptive systems significantly improve both retention and measurable skill mastery, particularly among students from lower-income backgrounds and underrepresented groups.”
 751. []{#src-825}\[SRC-825\] [Improving Hybrid Human-AI Tutoring by Differentiating Human Tutor Roles Based on Student Needs](https://arxiv.org/pdf/2605.11155) (academic, credibility: high, retrieved: 2026-07-03)“Using data around the cutoff (Imbens-Kalyanaraman criterion), we find significant overall improvements from human-AI tutoring compared to AI-only baseline: 25% increase in time on task, 36% in skill proficiency, and 61% in academic growth (standardized MAP test).”
-752. []{#src-826}\[SRC-826\] [In China, AI is no longer optional for some kids. It’s part of the curriculum : NPR](https://www.npr.org/2026/01/27/nx-s1-5683821/china-ai-schools-curriculum) (practitioner, credibility: medium, retrieved: 2026-07-03)“And another thing: "It's about enhancing the country's competitiveness by securing a future pool of skilled professionals." " Keji xingguo ," she said.”
+752. []{#src-826}\[SRC-826\] [In China, AI is no longer optional for some kids. It’s part of the curriculum : NPR](https://www.npr.org/2026/01/27/nx-s1-5683821/china-ai-schools-curriculum) (practitioner, credibility: medium, retrieved: 2026-07-03)“And another thing: "It's about enhancing the country's competitiveness by securing a future pool of skilled professionals”
 753. []{#src-827}\[SRC-827\] [Incident response planning for schools](https://preyproject.com/blog/incident-response-planning-for-schools) (practitioner, credibility: medium, retrieved: 2026-09-28)
 754. []{#src-828}\[SRC-828\] [India makes AI curriculum mandatory for primary schools](https://techwireasia.com/2025/11/india-ai-curriculum-schools-2026/) (practitioner, credibility: medium, retrieved: 2026-07-03)
 755. []{#src-829}\[SRC-829\] [Indigenous Data Sovereignty and AI Governance (AI & Society, Springer)](https://link.springer.com/article/10.1007/s00146-026-03091-w) (academic, credibility: high, retrieved: 2026-09-28)“Applying a theoretical framework grounded in data colonialism and Indigenous data sovereignty, the article examines the key achievements in different regional endeavors, as well as investigate how government-led projects and Big Tech collaborations across these diverse contexts navigate (or fail to navigate) issues of data extraction, community consent, cultural representation, and ownership.”
@@ -23619,7 +25703,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 789. []{#src-881}\[SRC-881\] [Language teacher AI literacy: insights from collaborations with ChatGPT](https://www.degruyterbrill.com/document/doi/10.1515/jccall-2024-0030/html) (practitioner, credibility: medium, retrieved: 2026-07-03)“The transformative potential of generative artificial intelligence (GenAI) in language education highlights the importance of AI literacy among teachers to ensure its ethical and effective integration into teaching practices.”
 790. []{#src-883}\[SRC-883\] [Large Language Models Should Learn Personalized Rather Than Aggregated Human Preferences](https://arxiv.org/pdf/2606.07629) (academic, credibility: high, retrieved: 2026-07-03)“This position paper argues that LLMs should learn personalized, individual preferences rather than aggregated ones.”
 791. []{#src-884}\[SRC-884\] [Latent Profiles of Generative AI Use: Adaptive and Dysregulated Users (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13538084/) (academic, credibility: high, retrieved: 2026-09-28)“Objective Generative artificial intelligence (GenAI) has become a routine academic tool for university students, but dysregulated use may co-occur with anxiety, sleep problems, psychological distress, and impaired academic functioning.”
-792. []{#src-885}\[SRC-885\] [Latest AI in Education News: Policies and Innovations \| 2026](https://www.pursuit.us/news/ai-in-education-news-policies-innovations) (news, credibility: medium, retrieved: 2026-07-03)“OpenAI and Anthropic are negotiating similar pacts with the AFT, while Google has not committed, which raises pressure on every vendor. edweek News summary: New York City Public Schools announced a one-year moratorium banning student-facing generative AI tools for grades Pre-K through 8, affecting roughly 600,000 students, the most expansive AI restriction among major U.S. districts.”
+792. []{#src-885}\[SRC-885\] [Latest AI in Education News: Policies and Innovations \| 2026](https://www.pursuit.us/news/ai-in-education-news-policies-innovations) (news, credibility: medium, retrieved: 2026-07-03)“New York City Public Schools announced a one-year moratorium banning student-facing generative AI tools for grades Pre-K through 8, affecting roughly 600,000 students, the most expansive AI restriction among major U.S. districts”
 793. []{#src-886}\[SRC-886\] [Leading from the classroom in the age of AI: distributed teacher leadership (Phi Delta Kappan)](https://kappanonline.org/leading-from-the-classroom-in-the-age-of-ai/) (academic, credibility: high, retrieved: 2026-09-28)
 794. []{#src-887}\[SRC-887\] [Learners' AI dependence and critical thinking: The psychological mechanism of fatigue and the social buffering role of AI literacy - ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0001691825010388) (academic, credibility: high, retrieved: 2026-07-03)
 795. []{#src-888}\[SRC-888\] [Learning Analytics and Student Evaluation: Ethical and Validity Considerations (Assessment in Education)](https://www.tandfonline.com/doi/full/10.1080/0969594X.2025.2453138) (academic, credibility: high, retrieved: 2026-09-24)“Digital assessment facilitates use of several types of data including log files that record examinees’ digital traces, or process data that, for instance, showcase how test-takers reach an answer.”
@@ -23633,7 +25717,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 803. []{#src-896}\[SRC-896\] [Legal Risks and Obligations for Schools Using AI Tutors](https://askatechteacher.com/legal-risks-and-obligations-for-schools-using-ai-tutors/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Schools need clear agreements outlining liability with AI vendors to avoid future conflicts.”
 804. []{#src-897}\[SRC-897\] [Legislative Tracker: 2026 State AI in Education Bills - FutureEd](https://www.future-ed.org/legislative-tracker-2026-state-ai-in-education-bills/) (practitioner, credibility: medium, retrieved: 2026-07-03)“During the 2026 legislative session, FutureEd is tracking 87 bills across 28 states that address artificial intelligence in classroom instruction.”
 805. []{#src-899}\[SRC-899\] [Lessons from past trade adjustment policies to support displaced workers in the era of artificial intelligence - Equitable Growth](https://equitablegrowth.org/research-paper/lessons-from-past-trade-adjustment-policies-to-support-displaced-workers-in-the-era-of-artificial-intelligence/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Past efforts to respond to economic displacement, including through Trade Adjustment Assistance, have not lived up to the hopes of those who devised them—reflecting failures of both design and implementation, with major consequences for workers and our broader political landscape.”
-806. []{#src-900}\[SRC-900\] [Liberal education — Grokipedia](https://grokipedia.com/page/Liberal_education) (practitioner, credibility: medium, retrieved: 2026-07-03)“I Found Self-Censorship Instead. nytimes.com 124 ↑ Self-Censorship Leads to Extremism on American College Campuses cpreview.org 125 ↑ College Student Views on Free Expression and Campus Speech 2024 knightfoundation.org 126 ↑ The Academic Mind in 2022: What Faculty Think About Free ... - FIRE thefire.org 128 ↑ The State of the Humanities circa 2022 \| Daedalus - MIT Press Direct direct.mit.edu 129 ↑ Give & Take Discussion: An Existential Crisis for the Liberal Arts? retirees.uw.edu 131 ↑ PROOF”
+806. []{#src-900}\[SRC-900\] [Liberal education — Grokipedia](https://grokipedia.com/page/Liberal_education) (practitioner, credibility: medium, retrieved: 2026-07-03)“This framework, articulated in ancient Greco-Roman thought, posits education as a means to liberate the mind through disciplined inquiry into fundamental truths about nature , human affairs, and the cosmos , fostering autonomy rather than dependence on rote skills.”
 807. []{#src-901}\[SRC-901\] [Liberal Education as Civic Education - Civics Magazine - Jack Miller Center](https://www.jackmillercenter.org/article/liberal-education-as-civic-education) (practitioner, credibility: medium, retrieved: 2026-07-03)“In this process of seeking to know what is good, we are cultivating minds that will help us to lead flourishing lives of purpose and meaning, and to be better participants in our shared political life together.”
 808. []{#src-902}\[SRC-902\] [Lifelong learning with AI as an ally: a personal journey - EPALE - European Commission](https://epale.ec.europa.eu/en/blog/lifelong-learning-ai-ally-personal-journey) (official, credibility: high, retrieved: 2026-07-03)
 809. []{#src-903}\[SRC-903\] [Lightspeed Systems (2026). State of EdTech Leadership Report: 10 Questions to Ask Your EdTech Vendor](https://www.lightspeedsystems.com/blog/10-questions-to-ask-your-edtech-vendor/) (official, credibility: high, retrieved: 2026-09-28)“86% now have a documented technology-vetting process, and 65% require IT review before anything gets signed (CoSN, 2026 State of EdTech Leadership Report) — numbers that have climbed as budget scrutiny and public attention have both increased.”
@@ -23689,7 +25773,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 859. []{#src-960}\[SRC-960\] [Navigating AI Vendor Contracts: A Guide for Legal Tech Innovators (Stanford Law School)](https://law.stanford.edu/2025/03/21/navigating-ai-vendor-contracts-and-the-future-of-law-a-guide-for-legal-tech-innovators/) (academic, credibility: high, retrieved: 2026-09-24)“Vendors that prioritize transparency, offer clear contract terms, and commit to stronger compliance measures could gain a competitive edge, driving demand for legal tech solutions that enhance AI accountability and enforce vendor commitments.”
 860. []{#src-961}\[SRC-961\] [Navigating AI’s \$7 Billion Surge in Classrooms: Academic Integrity and Equity in 2025](https://medium.com/@NewsBang/navigating-ais-7-billion-surge-in-classrooms-academic-integrity-and-equity-in-2025-a866ae0a05d5) (news, credibility: medium, retrieved: 2026-07-03)
 861. []{#src-962}\[SRC-962\] [Navigating the Turbulent Future of AI and Work](https://www.nationalacademies.org/news/navigating-the-turbulent-future-of-ai-and-work) (news, credibility: medium, retrieved: 2026-07-03)
-862. []{#src-963}\[SRC-963\] [NEA Policy Statement on Artificial Intelligence in Education](https://www.nea.org/resource-library/artificial-intelligence-education) (official, credibility: high, retrieved: 2026-10-01)“Our report and statement cover ideas that are essential to the question of AI in education, namely: Students and educators must remain at the center of education Evidence-based AI technology must enhance the educational experience Ethical development/use of AI technology and strong data protection practices At the heart of all our recommendations is the principle that humans must always be the center of the teaching and learning experience and play a significant role in every consequential”
+862. []{#src-963}\[SRC-963\] [NEA Policy Statement on Artificial Intelligence in Education](https://www.nea.org/resource-library/artificial-intelligence-education) (official, credibility: high, retrieved: 2026-10-01)“Our report and statement cover ideas that are essential to the question of AI in education, namely: Students and educators must remain at the center of education Evidence-based AI technology must enhance the educational experience Ethical development/use of AI technology and strong data protection practices”
 863. []{#src-964}\[SRC-964\] [Needs-First EdTech Procurement: Evidence and Practice](https://digitalpromise.org/initiative/edtech-procurement/needs-first) (official, credibility: medium, retrieved: 2026-10-01)
 864. []{#src-965}\[SRC-965\] [New AI Infrastructure Program Aims to Lower Barriers—and Raise Standards—for K-12 Vendors](https://marketbrief.edweek.org/product-development/new-ai-infrastructure-program-aims-to-lower-barriers-and-raise-standards-for-k-12-vendors/2026/02) (practitioner, credibility: medium, retrieved: 2026-07-03)“Digital Promise , a group that works to make learning accessible and equitable for all, has launched its K-12 AI Infrastructure Program, a \$26 million, multi-year effort to create openly shared and freely available models, datasets, and benchmarks designed for education.”
 865. []{#src-966}\[SRC-966\] [New book examines how educational reforms have attempted to fix past problems instead of inventing the future](https://phys.org/news/2025-12-reforms-problems-future.html) (news, credibility: medium, retrieved: 2026-07-03)“Full profile → Efforts to reform American education have largely failed because they focus on fixing past problems with uniform solutions rather than addressing individual student needs.”
@@ -23820,7 +25904,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 990. []{#src-1111}\[SRC-1111\] [Skill Decay and Cognitive Offloading in AI-Assisted Work and Learning (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11239631/) (academic, credibility: high, retrieved: 2026-09-24)“We conclude that multidisciplinary research from use-inspired basic cognitive research, domain-specific applied research, and technical research (e.g., human factors research, computer science research) is needed to (a) understand these potential consequences, (b) design artificial intelligence systems to mitigate these impacts, and (c) develop training and use protocols to prevent negative impacts on users' cognitive skills.”
 991. []{#src-1112}\[SRC-1112\] [Skill-based hiring in 2026: the 85% vs 0.14% paradox \| Sertifier](https://sertifier.com/blog/skill-based-hiring-2026/) (practitioner, credibility: medium, retrieved: 2026-07-03)“In the same year, Harvard Business School and the Burning Glass Institute studied actual hiring data at the firms that had publicly removed degree requirements.”
 992. []{#src-1113}\[SRC-1113\] [Skills-Based Hiring Is Catching On. Outdated Laws Are Holding It Back.](https://www.governing.com/workforce/skills-based-hiring-is-catching-on-outdated-laws-are-holding-it-back) (practitioner, credibility: medium, retrieved: 2026-07-03)“15, 2023 Workforce Skills-Based Hiring Is Hot, but Dropping Degree Requirements Is Just the First Step OPINION \| June 10, 2024 Workforce One Smart Way to Win Over Working-Class Voters — and Help the Economy OPINION \| Feb.”
-993. []{#src-1114}\[SRC-1114\] [Smarter Reskilling for Automation and Workforce Transformation](https://blog.getaura.ai/reskilling-for-automation) (practitioner, credibility: medium, retrieved: 2026-07-03)“But when done right, with the help of essential tools like Aura’s data-driven workforce intelligence platform , reskilling and upskilling can: Help employers understand their own workforce and their competitors' Help employers understand their own workforce and their competitors' Empower workers to pursue meaningful, secure careers, even as new technologies change the playing field Empower workers to pursue meaningful, secure careers, even as new technologies change the playing field As AI”
+993. []{#src-1114}\[SRC-1114\] [Smarter Reskilling for Automation and Workforce Transformation](https://blog.getaura.ai/reskilling-for-automation) (practitioner, credibility: medium, retrieved: 2026-07-03)“But when done right, with the help of essential tools like Aura’s data-driven workforce intelligence platform , reskilling and upskilling can: Help employers understand their own workforce and their competitors' Open doors to new types of work Make organizations more resilient and adaptive Empower workers to pursue meaningful, secure careers, even as new technologies change the playing field As AI advances, the need to remain relevant will only intensify.”
 994. []{#src-1115}\[SRC-1115\] [Social Isolation and Adolescent Mental Health: A Systematic Review](https://doi.org/10.1016/j.jadohealth.2020.06.009) (academic, credibility: high, retrieved: 2026-10-01)“Conclusions There is substantial opportunity for improved public health responses to COVID-19 among college students, including for testing and contact tracing.”
 995. []{#src-1116}\[SRC-1116\] [Social Robots in Cognitive Skill Training: A Meta-Analysis (Frontiers in Robotics and AI)](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1735198/xml) (academic, credibility: high, retrieved: 2026-09-28)“This variability was explained by the robot’s role: robots in a co-teaching capacity showed a strong positive effect ( d = 0.88), while robots replacing the teacher showed no benefit ( d = −0.06).”
 996. []{#src-1118}\[SRC-1118\] [Socioeconomic Status and the Quality of AI Engagement Among Students (SAGE Journals)](https://journals.sagepub.com/doi/10.1177/00472395251347304) (academic, credibility: high, retrieved: 2026-09-28)“We follow an explanatory mixed-methods approach: an online survey (269 students and staff) capturing self-reported AI use, attitudes, and literacy, and 24 semi-structured online interviews exploring barriers to acceptance in higher education and research.”
@@ -23880,16 +25964,16 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 1050. []{#src-1178}\[SRC-1178\] [Teaching AI awareness in middle school classrooms: Design, implementation and evaluation of two education modules on algorithmic bias and filter bubbles - ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2666920X25000657) (academic, credibility: high, retrieved: 2026-07-03)
 1051. []{#src-1179}\[SRC-1179\] [Teaching AI Ethics 2026: Power](https://leonfurze.com/2026/02/02/teaching-ai-ethics-2026-power/) (practitioner, credibility: medium, retrieved: 2026-07-03)“In July 2025, OpenAI released an “Economic Blueprint” for Australia , a 15-page document containing “recommendations” and “advice” for Australian government policy across multiple sectors, including education.”
 1052. []{#src-1180}\[SRC-1180\] [Teaching Climate Change in the Age of ChatGPT (AAUP)](https://www.aaup.org/issue/spring-2026/teaching-climate-change-age-chatgpt) (official, credibility: high, retrieved: 2026-09-28)
-1053. []{#src-1181}\[SRC-1181\] [Teaching is a human activity, not for AI - Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/07/02/2003860080) (news, credibility: medium, retrieved: 2026-07-03)“All Front Page Taiwan News Business Editorial & Opinion Sports World News Features Bilingual Pages Teaching is a human activity, not for AI By Daniel Eyrich Add TT as Preferred Source The article on the purpose of education by Toshiaki Sasao (“Does real education begin where AI \[artificial intelligence\] finishes?” June 29, page 8) reminded me of The Education of Henry Adams.”
+1053. []{#src-1181}\[SRC-1181\] [Teaching is a human activity, not for AI - Taipei Times](https://www.taipeitimes.com/News/editorials/archives/2026/07/02/2003860080) (news, credibility: medium, retrieved: 2026-07-03)“They discover that communication is rarely perfect, that misunderstandings require patience and that genuine learning often begins when someone challenges an assumption or asks an unexpected question.”
 1054. []{#src-1182}\[SRC-1182\] [Teaching What AI Can’t Touch: A Humanist’s Reflections on AI in the Classroom - Duke Learning Innovation & Lifetime Education](https://lile.duke.edu/blog/2025/06/teaching-what-ai-cant-touch-a-humanists-reflections-on-ai-in-the-classroom/) (academic, credibility: high, retrieved: 2026-07-03)“Her trust in close reading, her insistence on cultural nuance, and her students’ encounters with flattened, soulless machine translations all echo the same belief: yearning is a human act .”
-1055. []{#src-1183}\[SRC-1183\] [Teaching with AI in Higher Education (2025): Curriculum, Assessment, and Faculty Literacy](https://www.thesify.ai/blog/teaching-with-ai-in-higher-education-2025) (practitioner, credibility: medium, retrieved: 2026-07-03)“Policy Development and Guidance: Beyond Bans towards Balanced AI Use Conclusion: Embracing AI to Enhance Teaching (Not Replace It) In just one year, teaching with AI in higher education has become essential, with generative AI usage among UK university students surging dramatically—from 66% to 92%, according to the 2025 HEPI Student AI Survey .”
+1055. []{#src-1183}\[SRC-1183\] [Teaching with AI in Higher Education (2025): Curriculum, Assessment, and Faculty Literacy](https://www.thesify.ai/blog/teaching-with-ai-in-higher-education-2025) (practitioner, credibility: medium, retrieved: 2026-07-03)“To improve faculty training for AI in higher education and close this literacy gap, consider: Attending faculty-led or institution-sponsored AI workshops Forming collaborative learning groups with colleagues Experimenting with AI tools for generating lesson plans, rubrics, or formative feedback Publishing or presenting case studies from your teaching practice at university teaching and learning conferences contributes directly to a growing body of academic knowledge on AI in education.”
 1056. []{#src-1184}\[SRC-1184\] [TEAS: Trusted Educational AI Standard: A Framework for Verifiable, Stable, Auditable, and Pedagogically Sound Learning Systems](https://arxiv.org/pdf/2601.06066) (academic, credibility: high, retrieved: 2026-07-03)“This paper introduces TEAS (Trusted Educational AI Standard), an integrated framework built on four interdependent pillars: (1) Verifiability, grounding content in authoritative sources; (2) Stability, ensuring deterministic core knowledge; (3) Auditability, enabling independent institutional validation; and (4) Pedagogical Soundness, enforcing principles of active learning.”
 1057. []{#src-1185}\[SRC-1185\] [Tech-Enhanced Learning in Rural Areas: How Digital Access Drives Education (WCET)](https://wcet.wiche.edu/frontiers/2024/12/05/tech-enhanced-learning-in-rural-areas-how-digital-access-drives-education/) (official, credibility: high, retrieved: 2026-09-28)
 1058. []{#src-1186}\[SRC-1186\] [Technavio (2025). Private Tutoring Market in the US to Grow by USD 28.85 Billion from 2025-2029, with AI Driving Market Evolution](https://www.prnewswire.com/news-releases/private-tutoring-market-in-the-us-is-set-to-grow-by-usd-28-85-billion-from-2025-2029---fueled-by-the-growing-emphasis-on-stem-education-with-ai-driving-market-evolution---technavio-302366345.html) (news, credibility: medium, retrieved: 2026-09-28)“3, 2025 /PRNewswire/ -- Report on how AI is driving market transformation - The private tutoring market in us size is estimated to grow by USD 28.85 billion from 2025-2029, according to Technavio.”
 1059. []{#src-1188}\[SRC-1188\] [Technology Policy Implementation in Schools: The Policy-Practice Gap](https://doi.org/10.1016/j.compedu.2024.105000) (academic, credibility: high, retrieved: 2026-10-01)“Additionally, twenty-three game elements were found in this review study, among which reward was the most often used.”
 1060. []{#src-1189}\[SRC-1189\] [Technology-Based Embodied Learning: A Meta-Analysis (Interactive Learning Environments, Taylor & Francis)](https://www.tandfonline.com/doi/full/10.1080/10494820.2025.2479176) (academic, credibility: high, retrieved: 2026-09-28)“The study found that TBEL has a statistically significant positive effect on learning outcomes (SMD = 0.41, p \< .01).”
 1061. []{#src-1190}\[SRC-1190\] [Teen AI Chatbot Use and Harm: National Study (Cyberbullying Research Center)](https://cyberbullying.org/teen-ai-chatbot-harm-national-study) (official, credibility: high, retrieved: 2026-09-28)
-1062. []{#src-1191}\[SRC-1191\] [Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms](https://www.socialscienceregistry.org/trials/18079) (practitioner, credibility: medium, retrieved: 2026-07-03)“The American Economic Association's registry for randomized controlled trials It corresponds to when the registration was submitted to the Registry to be reviewed for publication.”
+1062. []{#src-1191}\[SRC-1191\] [Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms](https://www.socialscienceregistry.org/trials/18079) (practitioner, credibility: medium, retrieved: 2026-07-03)“In that trial, an AI tutor integrated into the Eedi mathematics platform and supervised by human tutors produced a 5.5 percentage-point increase in students’ likelihood of correctly answering novel questions relative to expert human tutoring alone.”
 1063. []{#src-1192}\[SRC-1192\] [Text Watermarking for Large Language Models: A Survey](https://doi.org/10.18653/v1/2024.acl-long.234) (academic, credibility: high, retrieved: 2026-10-01)“Second, we devise two methods for this task: end-to-end prompting of open-source and commercial language models, and a natural language inference pipeline.”
 1064. []{#src-1193}\[SRC-1193\] [The \$380 Billion Retraining Industry Has 90 Years of Evidence. Almost None of It Works. — Live in the Future](https://liveinthefuture.org/stories/retraining-industry-failure) (practitioner, credibility: medium, retrieved: 2026-07-03)“Elisabeth Jacobs at Brookings put it more bluntly in her 2026 review: "The evidence base for large-scale workforce retraining as an effective response to technological displacement is, at best, weak." She traced the entire history — nine decades of programs, thousands of evaluations, billions of dollars — and found the same pattern repeating.”
 1065. []{#src-1194}\[SRC-1194\] [The 5Rights AI Code (5Rights Foundation)](https://5rightsfoundation.com/wp-content/uploads/2025/03/5rights_AI_CODE_DIGITAL.pdf) (official, credibility: high, retrieved: 2026-09-28)
@@ -23911,7 +25995,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 1081. []{#src-1210}\[SRC-1210\] [The Curse of Recursion: Training on Generated Data Makes Models Forget (arXiv)](https://arxiv.org/pdf/2211.04325) (academic, credibility: high, retrieved: 2026-09-28)“Our findings indicate that if current LLM development trends continue, models will be trained on datasets roughly equal in size to the available stock of public human text data between 2026 and 2032, or slightly earlier if models are overtrained.”
 1082. []{#src-1211}\[SRC-1211\] [The Dark Side of AI: How It’s Impacting Human Cognitive Skills](https://www.forbes.com/sites/chriswestfall/2024/12/18/the-dark-side-of-ai-tracking-the-decline-of-human-cognitive-skills/) (news, credibility: medium, retrieved: 2026-07-03)
 1083. []{#src-1212}\[SRC-1212\] [The Death of Deep Reading: How Screens Are Reshaping Our Brains \| by Riaz Laghari \| Medium](https://medium.com/@riazleghari/the-death-of-deep-reading-how-screens-are-reshaping-our-brains-0fd005d13b05) (practitioner, credibility: medium, retrieved: 2026-07-03)
-1084. []{#src-1213}\[SRC-1213\] [The Debate Over Standardized Curriculum — 2025 Perspective - PublicSchoolReview.com](https://www.publicschoolreview.com/blog/the-debate-over-standardized-curriculum-2025-perspective) (practitioner, credibility: medium, retrieved: 2026-07-03)“The ProCon summary of standardized tests notes that “we cannot fix what we cannot measure.” Overemphasis on assessment and narrowing of instruction: Critics argue standardized curriculum often becomes shorthand for “test preparation,” limiting opportunity for real inquiry, creativity, collaboration and problem‐solving.”
+1084. []{#src-1213}\[SRC-1213\] [The Debate Over Standardized Curriculum — 2025 Perspective - PublicSchoolReview.com](https://www.publicschoolreview.com/blog/the-debate-over-standardized-curriculum-2025-perspective) (practitioner, credibility: medium, retrieved: 2026-07-03)“Overemphasis on assessment and narrowing of instruction: Critics argue standardized curriculum often becomes shorthand for “test preparation,” limiting opportunity for real inquiry, creativity, collaboration and problem‐solving”
 1085. []{#src-1214}\[SRC-1214\] [The Decline of Deep Reading in the Digital Age - The Daily Reader](https://www.thedailyreader.org/deep-reading/) (practitioner, credibility: medium, retrieved: 2026-07-03)
 1086. []{#src-1215}\[SRC-1215\] [The Development of AI and Protecting Student Data Privacy \| ArentFox Schiff](https://www.afslaw.com/perspectives/ai-law-blog/the-development-ai-and-protecting-student-data-privacy) (practitioner, credibility: medium, retrieved: 2026-07-03)“The law ensures that student data remains under the control of the local educational agency, and the AI provider must agree not to use the data for any purposes other than those specified in the agreement.”
 1087. []{#src-1216}\[SRC-1216\] [Digital Divide In AI Education: Creating Equal Opportunities](https://aicompetence.org/digital-divide-in-ai-education/) (academic, credibility: medium, retrieved: 2026-09-28)“Bridging the digital divide starts with making AI tools and resources more accessible: Governments and NGOs can provide subsidized devices and free or affordable internet access.”
@@ -23940,7 +26024,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 1110. []{#src-1240}\[SRC-1240\] [The Hechinger Report. Community Colleges Are Uniquely Positioned to Train the Nation's AI Workforce](https://hechingerreport.org/opinion-community-colleges-are-uniquely-positioned-to-train-the-nations-ai-workforce/) (news, credibility: medium, retrieved: 2026-09-28)
 1111. []{#src-1241}\[SRC-1241\] [The hidden AI in your school: what principals need to know about shadow AI](https://www.educationalinnovation360.com/blogs/the-hidden-ai-in-your-school-what-principals-need-to-know-about-shadow-ai) (practitioner, credibility: medium, retrieved: 2026-09-28)
 1112. []{#src-1242}\[SRC-1242\] [The Hidden Costs of AI Suicide Monitoring in Schools (TIME)](https://time.com/6694425/ai-monitoring-school-suicide-cost-essay/) (academic, credibility: high, retrieved: 2026-09-28)
-1113. []{#src-1243}\[SRC-1243\] [The Homework Help Crisis: How 73% of K-12 Parents Are Turning to AI Tools After School Hours (Evelyn Learning)](https://www.evelynlearning.com/blog/the-homework-help-crisis-how-73-of-k-12-parents-are-turning-to-ai-tools-after-school-hours-and-what-it-means-for-student-learning) (official, credibility: high, retrieved: 2026-09-28)
+1113. []{#src-1243}\[SRC-1243\] [The Homework Help Crisis: How 73% of K-12 Parents Are Turning to AI Tools After School Hours (Evelyn Learning)](https://www.evelynlearning.com/blog/the-homework-help-crisis-how-73-of-k-12-parents-are-turning-to-ai-tools-after-school-hours-and-what-it-means-for-student-learning) (practitioner, credibility: low, retrieved: 2026-09-28)
 1114. []{#src-1244}\[SRC-1244\] [The Homogenizing Effect of Large Language Models on Human Expression and Thought (arXiv)](https://arxiv.org/html/2508.01491v2) (academic, credibility: high, retrieved: 2026-09-28)“We examine how their design and widespread use contribute to this effect by mirroring patterns in their training data and amplifying convergence as all people increasingly rely on the same models across contexts.”
 1115. []{#src-1246}\[SRC-1246\] [The Impact of 1:1 Device Programs in K-12 Educational Settings (Bluum)](https://www.bluum.com/resources/impact-of-1-on-1-device-programs-in-k-12-educational-settings) (official, credibility: high, retrieved: 2026-09-28)
 1116. []{#src-1247}\[SRC-1247\] [The Impact of AI on Children's Development (Harvard Graduate School of Education)](https://www.gse.harvard.edu/ideas/edcast/24/10/impact-ai-childrens-development) (official, credibility: high, retrieved: 2026-09-28)
@@ -23974,7 +26058,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 1144. []{#src-1275}\[SRC-1275\] [The teacher retention crisis: how AI can help (Frontline Education)](https://www.frontlineeducation.com/blog/the-teacher-retention-crisis-how-ai-can-help/) (official, credibility: medium, retrieved: 2026-09-28)
 1145. []{#src-1276}\[SRC-1276\] [The True Price of Every ChatGPT Prompt (Earth Day Network)](https://www.earthday.org/the-true-price-of-every-chatgpt-prompt/) (official, credibility: high, retrieved: 2026-09-28)
 1146. []{#src-1277}\[SRC-1277\] [The trust crisis in artificial intelligence: AI hallucinations and human-AI collaboration - ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0160791X26000758) (academic, credibility: high, retrieved: 2026-07-03)
-1147. []{#src-1278}\[SRC-1278\] [The Unfairness of AI-Flagged Academic Misconduct Investigations in UK Universities – Scholarship Insights Newcastle (SI:N)](https://blogs.ncl.ac.uk/sin/2025/08/05/the-unfairness-of-ai-flagged-academic-misconduct-investigations-in-uk-universities/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Keywords: AI Detection, Academic Misconduct Investigations, Unfair Processes, False Positives, Confirmation Bias, Anchoring Bias, Good Practice Framework Originating in U.S. criminal law, the “fruit of the poisoned tree” doctrine holds that evidence derived from tainted sources is inadmissible.”
+1147. []{#src-1278}\[SRC-1278\] [The Unfairness of AI-Flagged Academic Misconduct Investigations in UK Universities – Scholarship Insights Newcastle (SI:N)](https://blogs.ncl.ac.uk/sin/2025/08/05/the-unfairness-of-ai-flagged-academic-misconduct-investigations-in-uk-universities/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Using the Office of the Independent Adjudicator’s (OIA) Good Practice Framework as a benchmark, this article examines how an initial AI suspicion can taint investigations (“fruit of the poisoned tree”), the high rate of false positives that undermines “just cause,” cognitive biases introduced when investigators know about AI flags, and the legal and procedural standards demanding evidence-based, impartial processes.”
 1148. []{#src-1279}\[SRC-1279\] [The University Degree Is No Longer Enough: Digital Credentials](https://www.pok.tech/blog/posts/university-degree-digital-credentials) (practitioner, credibility: medium, retrieved: 2026-07-03)“Direct answer: A university degree is no longer enough because the labor market evolves faster than 4–5 year curricula and employers now demand concrete, verifiable proof of skills.”
 1149. []{#src-1280}\[SRC-1280\] [The Use of Retrieval Practice in the Health Professions: A State-of-the-Art Review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12292765/) (official, credibility: high, retrieved: 2026-07-03)“Retrieval practice, or the active recall of information from memory, is a highly effective learning strategy that strengthens memory and comprehension.”
 1150. []{#src-1281}\[SRC-1281\] [The Value of Knowledge (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/knowledge-value/) (academic, credibility: high, retrieved: 2026-07-03)“As noted above, the main conclusion that Kvanvig (2003) draws from his reflections on the value problem is that the real focus in epistemology should not be on knowledge at all but on understanding, an epistemic standing that Kvanvig does think is especially valuable but which, he argues, is distinct from knowing—i.e., one can have knowledge without the corresponding understanding, and one can have understanding without the corresponding knowledge.”
@@ -23998,7 +26082,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 1168. []{#src-1299}\[SRC-1299\] [Toward Responsible and Epistemically Grounded Multilingual LLMs for Computational Social Science and Humanities](https://arxiv.org/pdf/2606.00596) (academic, credibility: high, retrieved: 2026-07-03)“Drawing on hermeneutics, philosophy of technology, science and technology studies, multilingual NLP research, and computational social science methodology, we develop a theoretically grounded framework for evaluating multilingual reasoning in Social Sciences and Humanities (SSH) research.”
 1169. []{#src-1300}\[SRC-1300\] [Towards an AI Buddy for every University Student? Exploring Students' Experiences, Attitudes and Motivations towards AI and AI-based Study Companions](https://arxiv.org/pdf/2603.20909) (academic, credibility: high, retrieved: 2026-07-03)“To address this gap, this study investigates three key questions: (RQ1) What are students' prior experiences with AI tools, their perceived digital and AI-related competences, and their interest in emerging technologies?; (RQ2) How do students perceive a hypothetical "AI Buddy" (a digital companion designed to support students throughout their academic journey) including adoption, benefits, and concerns?; (RQ3) How does students' willingness to adopt an AI Buddy relate to motivations for”
 1170. []{#src-1301}\[SRC-1301\] [Towards an Ethical AI Curriculum: A Pan-African, Culturally Contextualized Framework for Primary and Secondary Education](https://arxiv.org/pdf/2604.27708) (academic, credibility: high, retrieved: 2026-07-03)“This paper proposes a Pan-African, culturally contextualised, and ethically grounded framework for integrating AI education into African primary and secondary schools.”
-1171. []{#src-1302}\[SRC-1302\] [Towards responsible artificial intelligence in education: a systematic review on identifying and mitigating ethical risks \| Humanities and Social Sciences Communications](https://www.nature.com/articles/s41599-025-05252-6) (academic, credibility: high, retrieved: 2026-07-03)“AI Ethics 2(3):431–440. https://doi.org/10.1007/s43681-021-00096-7 Anagnostou M, Karvounidou O, Katritzidaki C, Kechagia C, Melidou K, Mpeza E, Peristeras V (2022) Characteristics and challenges in the industries towards responsible AI: a systematic literature review.”
+1171. []{#src-1302}\[SRC-1302\] [Towards responsible artificial intelligence in education: a systematic review on identifying and mitigating ethical risks \| Humanities and Social Sciences Communications](https://www.nature.com/articles/s41599-025-05252-6) (academic, credibility: high, retrieved: 2026-07-03)“UNESCO ( 2021 ) AI and education: Guidance for policymakers pointed out that there are issues centered on data and algorithms, pedagogical choices, inclusion, the ‘digital divide’, children’s right to privacy, liberty, and unhindered development, and on equity in terms of gender, disability, social and economic status, ethnic and cultural background, and geographic location.”
 1172. []{#src-1303}\[SRC-1303\] [TRAINING AND EMPLOYMENT NOTICE NO. 07-25 DATE February 13, 2026](https://www.dol.gov/sites/dolgov/files/ETA/advisories/TEN/2025/TEN%2007-25/TEN%2007-25%20(complete%20document).pdf) (official, credibility: high, retrieved: 2026-07-03)“Department of Education (ED) took two actions prioritizing AI education in July 2025, releasing a Dear Colleague Letter with guidance on using AI to improve education outcomes and announcing a Secretary’s supplemental grantmaking priority of advancing AI in education.”
 1173. []{#src-1304}\[SRC-1304\] [Training for Obsolescence? The AI-Driven Education Trap](https://arxiv.org/pdf/2508.19625) (academic, credibility: high, retrieved: 2026-07-03)“We study an educational planner who observes AI's immediate productivity benefits in teaching specific skills but fails to fully internalize the technology's future wage-suppressing effects on those same skills.”
 1174. []{#src-1305}\[SRC-1305\] [Training metacognitive skills to foster curiosity-driven questioning in primary school (arXiv, 2024)](https://arxiv.org/html/2403.08397v1) (academic, credibility: high, retrieved: 2026-09-28)“To address this challenge, we propose an 8-session workshop that aims to enhance children's curiosity through training a set of specific metacognitive skills we hypothesize are involved in its process.”
@@ -24034,7 +26118,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 1204. []{#src-1335}\[SRC-1335\] [UNESCO Guidance on AI in Education: Classroom Implementation](https://unesdoc.unesco.org/ark:/48223/pf0000389890) (official, credibility: high, retrieved: 2026-10-01)
 1205. []{#src-1336}\[SRC-1336\] [UNESCO Guidance on AI in Education: Community Engagement](https://unesdoc.unesco.org/ark:/48223/pf0000389456) (official, credibility: high, retrieved: 2026-10-01)
 1206. []{#src-1337}\[SRC-1337\] [UNESCO Launches Global Roadmap on Multilingualism in the Digital Era](https://www.unesco.org/en/articles/unesco-launches-global-roadmap-multilingualism-digital-era) (official, credibility: high, retrieved: 2026-09-28)
-1207. []{#src-1338}\[SRC-1338\] [UNESCO paper says teachers are not replaceable in AI age of education \| ETIH EdTech News — EdTech Innovation Hub](https://www.edtechinnovationhub.com/news/teachers-are-not-replaceable-unesco-paper-argues-in-new-guidance-on-ai-in-education) (official, credibility: high, retrieved: 2026-07-03)“This isn’t a slogan; it should be a governance principle.” The UNESCO Teacher Task Force paper sets out a clear position that teachers must remain central to education systems, even as AI tools become more prevalent.”
+1207. []{#src-1338}\[SRC-1338\] [UNESCO paper says teachers are not replaceable in AI age of education \| ETIH EdTech News — EdTech Innovation Hub](https://www.edtechinnovationhub.com/news/teachers-are-not-replaceable-unesco-paper-argues-in-new-guidance-on-ai-in-education) (official, credibility: high, retrieved: 2026-07-03)“The UNESCO Teacher Task Force paper sets out a clear position that teachers must remain central to education systems, even as AI tools become more prevalent”
 1208. []{#src-1339}\[SRC-1339\] [UNESCO Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) (official, credibility: high, retrieved: 2026-10-01)
 1209. []{#src-1340}\[SRC-1340\] [UNESCO Report on AI and Language Diversity in Education](https://unesdoc.unesco.org/ark:/48223/pf0000389789) (official, credibility: high, retrieved: 2026-10-01)
 1210. []{#src-1341}\[SRC-1341\] [UNESCO Report on Informal Learning and Digital Technologies](https://unesdoc.unesco.org/ark:/48223/pf0000389567) (official, credibility: high, retrieved: 2026-10-01)
@@ -24097,7 +26181,7 @@ Deduplicated from all claim sources across included questions (3608 unique sourc
 1267. []{#src-1402}\[SRC-1402\] [With AI, children risk learning to be human from machines and shaping human development \| World Economic Forum](https://www.weforum.org/stories/2026/03/our-children-risk-learning-to-be-human-from-a-machine/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Learning to navigate relationships can be tricky, largely because most children under five believe others see, think and feel the same as they do.”
 1268. []{#src-1403}\[SRC-1403\] [Workforce capacity development and occupational transitions with dignity \| Brookings](https://www.brookings.edu/articles/workforce-capacity-development-and-occupational-transitions-with-dignity/) (academic, credibility: high, retrieved: 2026-07-03)“Designed for an era where work was synonymous with employment, the few hundred dollars that states pay out for 16 to 26 weeks as one is “looking for a job” are largely unavailable to independent workers.”
 1269. []{#src-1404}\[SRC-1404\] [Working Memory in the Age of Artificial Intelligence](https://www.ijmcer.com/wp-content/uploads/2025/09/IJMCER_A0750110.pdf) (practitioner, credibility: medium, retrieved: 2026-07-03)
-1270. []{#src-1405}\[SRC-1405\] [World Economic Forum (2025). AI and Beyond: How Every Career Can Navigate the New Tech Landscape](https://www.weforum.org/stories/2025/01/ai-and-beyond-how-every-career-can-navigate-the-new-tech-landscape/) (official, credibility: high, retrieved: 2026-09-28)“3 ways industrial leaders can turn AI into a workforce advantage Buy, build, borrow: 3 key strategies for the AI-ready workforce New Economy Skills: Skills for the Energy and Resource Transition The future of flexible work isn’t about location – it’s about equity Bringing you weekly curated insights and analysis on the global issues that matter”
+1270. []{#src-1405}\[SRC-1405\] [World Economic Forum (2025). AI and Beyond: How Every Career Can Navigate the New Tech Landscape](https://www.weforum.org/stories/2025/01/ai-and-beyond-how-every-career-can-navigate-the-new-tech-landscape/) (official, credibility: high, retrieved: 2026-09-28)“This global effort led by AWS aims to modernize technology education programmes, enrich curricula and build new talent pipelines that address the growing tech and soft skills gaps.”
 1271. []{#src-1407}\[SRC-1407\] [Yale Experts Explain Scope 3 Emissions (Yale Sustainability)](https://sustainability.yale.edu/explainers/yale-experts-explain-scope-3-emissions) (official, credibility: high, retrieved: 2026-09-28)
 1272. []{#src-1408}\[SRC-1408\] [Young people and teachers’ use of generative AI to support literacy in 2025 \| National Literacy Trust](https://literacytrust.org.uk/research-services/research-reports/young-people-and-teachers-use-of-generative-ai-to-support-literacy-in-2025/) (practitioner, credibility: medium, retrieved: 2026-07-03)“Fewer young people reported using generative AI to support reading, although this increased with age: A higher percentage of older (16 to 18) than younger teens (13 to 16) used AI to summarise texts (45.5% vs 31.5%) or to provide different interpretations of a text (19.1% vs 10.1%).”
 1273. []{#src-1409}\[SRC-1409\] [Nicomachean Ethics (trans. W. D. Ross)](http://classics.mit.edu/Aristotle/nicomachaen.html) (academic, credibility: high, retrieved: 2026-10-04)
@@ -26607,14 +28691,14 @@ Each claim section has a credibility-weighted confidence score from 0 to 1. The 
   122   [Q237](#q237), [Q249](#q249)   not-a-contradiction   opposing polarity on shared source (HEPI 2025, Kestin 2025) — Not-a-contradiction: q237-s02 discusses adoption patterns in higher education broadly; q249-s04 examines differential effects on first-generation students specifically. The shared sources report different aspects of the same studies.
   122   [Q237](#q237), [Q251](#q251)   not-a-contradiction   opposing polarity on shared source (Kestin 2025) — Not-a-contradiction: q237-s02 cites Kestin 2025 for adoption data in higher education; q251-s03 cites the same study to note the educational-outcome evidence gap for small local models. These are complementary uses of the same source, not opposing claims.
   122   [Q251](#q251), [Q263](#q263)   not-a-contradiction   opposing polarity on strongly overlapping topic (AI educational outcomes) — Not-a-contradiction: q251-s03 notes a specific evidence gap for small local models in education; q263-s04 reports that large-scale RCTs of earlier AI systems show effect shrinkage. These are compatible observations about different evidence bases.
-  121   [Q096](#q096), [Q319](#q319)   not-a-contradiction   Both claims cite Chakraborty (2026) for the same finding: AI tutoring raised self-reported motivation without improving examination performance. Q096 uses it to argue that proxy agents could decouple felt progress from demonstrated learning; Q319 uses it to show a split between perceived and demonstrated programming competence. The two readings agree; the detector read the positive motivation result and the null performance result as opposite polarities.
-  117   [Q212](#q212), [Q268](#q268)   not-a-contradiction   Different outcomes, not opposing findings: Q268 reports the Danish administrative-records null on earnings and recorded hours (Humlum and Vestergaard), while Q212 reports the EEF trial's reduction in teacher planning time. A time saving inside a task is compatible with no change in pay or total hours.
+  121   [Q096](#q096), [Q319](#q319)   not-a-contradiction   Both claims cite Chakraborty (2026) for the same finding: AI tutoring raised self-reported motivation without improving examination performance. [Q096](#q096) uses it to argue that proxy agents could decouple felt progress from demonstrated learning; [Q319](#q319) uses it to show a split between perceived and demonstrated programming competence. The two readings agree; the detector read the positive motivation result and the null performance result as opposite polarities.
+  117   [Q212](#q212), [Q268](#q268)   not-a-contradiction   Different outcomes, not opposing findings: [Q268](#q268) reports the Danish administrative-records null on earnings and recorded hours (Humlum and Vestergaard), while [Q212](#q212) reports the EEF trial's reduction in teacher planning time. A time saving inside a task is compatible with no change in pay or total hours.
   117   [Q212](#q212), [Q269](#q269)   not-a-contradiction   Both sentences describe the same EEF ChatGPT lesson-planning trial and agree: planning time fell by about 31 per cent and an expert panel found no measurable difference in lesson quality. The null concerns quality, the positive result concerns time.
   117   [Q237](#q237), [Q263](#q263)   not-a-contradiction   Two candidate sentence pairs, neither a contradiction. Deng et al.'s meta-analysis found no effect on self-efficacy specifically while reporting positive performance effects, and Bastani et al. (PNAS) concerns practice versus exam performance, a different outcome. The Cognitive Tutor algebra result (null in year one, about 0.2 SD in year two) and VanLehn's 2011 tutoring review address different studies and timeframes and are consistent.
-  117   [Q245](#q245), [Q261](#q261)   not-a-contradiction   Same pattern as Q237/Q263: Deng et al.'s self-efficacy null sits beside positive performance effects, and Bastani et al. report a practice-versus-exam difference. Different outcomes, so complementary rather than conflicting.
-  117   [Q254](#q254), [Q255](#q255)   not-a-contradiction   Agreement, not conflict: Q254 reports the EEF panel finding no quality difference in AI-assisted lesson materials, and Q255 reports DfE guidance encouraging AI for workload while keeping teachers responsible for quality.
+  117   [Q245](#q245), [Q261](#q261)   not-a-contradiction   Same pattern as [Q237](#q237)/[Q263](#q263): Deng et al.'s self-efficacy null sits beside positive performance effects, and Bastani et al. report a practice-versus-exam difference. Different outcomes, so complementary rather than conflicting.
+  117   [Q254](#q254), [Q255](#q255)   not-a-contradiction   Agreement, not conflict: [Q254](#q254) reports the EEF panel finding no quality difference in AI-assisted lesson materials, and [Q255](#q255) reports DfE guidance encouraging AI for workload while keeping teachers responsible for quality.
   117   [Q254](#q254), [Q269](#q269)   not-a-contradiction   Both sentences describe the EEF lesson-planning trial and agree: time saved without a measurable loss of material quality.
-  117   [Q212](#q212), [Q215](#q215)   not-a-contradiction   The two claims agree rather than oppose: Q212 reports expert panels finding no quality difference between AI-assisted and standard lesson materials, and Q215 reports a 31 percent planning-time saving with no loss of quality. Both state that quality was unchanged; the detector read the null finding and the time saving as opposite polarities.
+  117   [Q212](#q212), [Q215](#q215)   not-a-contradiction   The two claims agree rather than oppose: [Q212](#q212) reports expert panels finding no quality difference between AI-assisted and standard lesson materials, and [Q215](#q215) reports a 31 percent planning-time saving with no loss of quality. Both state that quality was unchanged; the detector read the null finding and the time saving as opposite polarities.
 
 ### Disputes between claims (2; 2 open)
 
