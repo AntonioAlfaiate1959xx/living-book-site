@@ -2,7 +2,7 @@
 author: António Alfaiate
 description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 127: 31 chapters and 379 research questions, drawn from 3,789 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
 lang: en
-living-book-data-fingerprint: "sha256:1f7c69d7f890ae51e4eefdc131e2122344f7153ba68345a0d1fa92255c0d146d"
+living-book-data-fingerprint: "sha256:6ab312e0590d40096e35408b43f2bb092d52ef28cab2d502c5c04bdd74b6471b"
 title: "AI in Education: A Living Book — Edition 127"
 twitter:card: summary_large_image
 twitter:description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 127: 31 chapters and 379 research questions, drawn from 3,789 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
@@ -15,11 +15,11 @@ viewport: width=device-width, initial-scale=1
 
 # Living Book — Monograph
 
-Generated 2026-12-13T21:16:57.865Z · Latest edition 127 (2026-12-13T18:03:23Z) · Total editions 127 · Questions in monograph 379
+Generated 2026-12-14T00:53:57.526Z · Latest edition 127 (2026-12-13T18:03:23Z) · Total editions 127 · Questions in monograph 379
 
-Edition 127 · 31 chapters · 379 questions · 379 answers · 3,850 print pages (full-text PDF)
+Edition 127 · 31 chapters · 379 questions · 379 answers · 4,162 print pages (full-text PDF)
 
-**Number of pages:** 3,850 (full-text PDF of Edition 127, US Letter, measured from the printed file)
+**Number of pages:** 4,162 (full-text PDF of Edition 127, US Letter, measured from the printed file)
 
 31 chapters · 379 questions · 6127 citations · 3789 unique sources · 1759 cross-references
 
@@ -37,7 +37,7 @@ Conventional scholarly publishing faces a structural dilemma in rapidly advancin
 
 #### II. Scale and Epistemic Foundation: A Scientific Approach to Knowledge
 
-Spanning 31 thematic chapters, 379 active research investigations, 6,127 inline citations, 3,789 unique verified sources, and 1,759 cross-references across 3,850 pages in Edition 127, this work stands among the largest and most comprehensive scholarly syntheses ever assembled on artificial intelligence in human learning.
+Spanning 31 thematic chapters, 379 active research investigations, 6,127 inline citations, 3,789 unique verified sources, and 1,759 cross-references across 4,162 pages in Edition 127, this work stands among the largest and most comprehensive scholarly syntheses ever assembled on artificial intelligence in human learning.
 
 Volume alone, however, is secondary to epistemic care. Every answer in this book is constructed through a strictly scientific approach to evidence curation and synthesis, drawing selectively from the highest tiers of global knowledge production across nine languages:
 
@@ -32006,7 +32006,7 @@ How this edition grounds its claims, where it abstains, and every recorded corre
 
 ### Verbatim evidence and abstention
 
-From Edition 127, a bibliography entry carries a short verbatim quotation from the source when one could be retrieved (abstract, publisher page or open full text) and checked character for character against the retrieved text. 6749 of 8513 section-level citations carry such a snippet. For 1764 citations no snippet is shown: the text could not be retrieved (paywalls, publishers blocking automated access) or no retrieved sentence matched the claim closely enough. In those cases the book abstains from quoting rather than paraphrasing. 0 sections abstain from a definitive conclusion.
+From Edition 127, a bibliography entry carries a short verbatim quotation from the source when one could be retrieved (abstract, publisher page or open full text) and checked character for character against the retrieved text. 6882 of 9224 section-level citations carry such a snippet. For 1764 citations no snippet is shown: the text could not be retrieved (paywalls, publishers blocking automated access) or no retrieved sentence matched the claim closely enough. In those cases the book abstains from quoting rather than paraphrasing. 16 sections abstain from a definitive conclusion.
 
 ### How confidence is computed
 
@@ -32028,6 +32028,9 @@ Ratings are seeded by a URL/publisher heuristic (scripts/lib.js classifySource) 
 
   Edition       Answers revised
   ------------- -----------------
+  Edition 127   67
+  Edition 126   15
+  Edition 125   1
   Edition 124   113
   Edition 123   87
   Edition 122   12
@@ -32036,10 +32039,16 @@ Ratings are seeded by a URL/publisher heuristic (scripts/lib.js classifySource) 
   Edition 118   22
   Edition 117   183
 
-### Contradictions examined (25)
+### Contradictions examined (31)
 
   Ed.   Questions                      Decision              Finding and rationale
   ----- ------------------------------ --------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  127   [Q319](#q319), [Q418](#q418)   not-a-contradiction   opposing polarity on a shared source (Bastani et al. 2025, doi:10.1073/pnas.2422633122) — Not-a-contradiction: the flagged sentences are q319's report of Chakraborty (AI-as-tutor raised motivation but not exam performance) and q418's statement that short-term gains in performance or motivation are not evidence of retention; they make the same point. q418-s03's Bastani passage was reworded in Edition 127 to report the study's figures (GPT Base +48% practice grades, -17% once access was removed; GPT Tutor largely mitigated the harm), consistent with q319-s02's summary that generative AI without guardrails can harm learning.
+  127   [Q416](#q416), [Q418](#q418)   not-a-contradiction   opposing polarity on a shared source (Bastani et al. 2025, doi:10.1073/pnas.2422633122) — Not-a-contradiction: the flagged sentences are a q416 'contextual pivot' task example and q418's call to evaluate Preparation for Future Learning; neither reports a finding that opposes the other. q416-s05's Bastani sentence was corrected in Edition 127 (it had attributed the harm to confident answers on insufficient data, which the study does not report) and now matches q319-s02 and q418-s03.
+  127   [Q096](#q096), [Q319](#q319)   not-a-contradiction   opposing polarity on a shared source (Chakraborty 2026, doi:10.1002/cae.70223) — Not-a-contradiction: both sentences report the same Chakraborty finding: AI-as-tutor raised self-reported motivation and self-efficacy without improving examination performance.
+  127   [Q096](#q096), [Q319](#q319)   not-a-contradiction   opposing polarity on a shared source (Chakraborty 2026, doi:10.1002/cae.70223) — Not-a-contradiction: both sentences report the same Chakraborty finding (higher self-efficacy, no gain in examination scores); q096-s06 draws an implication from it.
+  127   [Q212](#q212), [Q215](#q215)   not-a-contradiction   opposing polarity on a shared source (openeducat.org teacher-burnout article) — Not-a-contradiction: 'no measurable difference in quality' and 'reduced planning time by 31 percent with no loss of quality' describe the same result (time saved, quality unchanged).
+  127   [Q254](#q254), [Q255](#q255)   not-a-contradiction   opposing polarity on a shared source (EEF ChatGPT KS3 science lesson-preparation trial) — Not-a-contradiction: 'no significant difference in the quality of lesson materials' and 'detected no reduction in the quality of their resources' describe the same EEF result.
   124   [Q015](#q015), [Q263](#q263)   not-a-contradiction   opposing polarity on a strongly overlapping topic (lexical) — Not-a-contradiction: q263-s02 reports the Deng et al. ChatGPT meta-analysis: positive effects on performance, affective-motivational outcomes and higher-order thinking, null only for self-efficacy. q015-s02 reports a different study of student attitudes toward AI (mostly positive, with integrity concerns). Different studies and different outcomes; same adjudication as the Edition 123 Deng et al. candidates.
   124   [Q051](#q051), [Q263](#q263)   not-a-contradiction   opposing polarity on a strongly overlapping topic (lexical) — Not-a-contradiction: q263-s02 reports the Deng et al. ChatGPT meta-analysis: positive effects on performance, affective-motivational outcomes and higher-order thinking, null only for self-efficacy. q051-s05 says effects on learning and performance are generally positive, which agrees with the performance finding in q263-s02.
   124   [Q053](#q053), [Q263](#q263)   not-a-contradiction   opposing polarity on a strongly overlapping topic (lexical) — Not-a-contradiction: q263-s02 reports the Deng et al. ChatGPT meta-analysis: positive effects on performance, affective-motivational outcomes and higher-order thinking, null only for self-efficacy. q053-s04 reports a large positive effect on learning performance from a different meta-analysis of 51 experiments; both claims agree that performance effects are positive.
@@ -32066,19 +32075,20 @@ Ratings are seeded by a URL/publisher heuristic (scripts/lib.js classifySource) 
   117   [Q254](#q254), [Q269](#q269)   not-a-contradiction   Both sentences describe the EEF lesson-planning trial and agree: time saved without a measurable loss of material quality.
   117   [Q212](#q212), [Q215](#q215)   not-a-contradiction   The two claims agree rather than oppose: [Q212](#q212 "What measured effect does AI have on teacher workload and burnout?") reports expert panels finding no quality difference between AI-assisted and standard lesson materials, and [Q215 — Is AI affecting teacher recruitment and retention, and in which…](#q215 "Is AI affecting teacher recruitment and retention, and in which direction?") reports a 31 percent planning-time saving with no loss of quality. Both state that quality was unchanged; the detector read the null finding and the time saving as opposite polarities.
 
-### Disputes between claims (2; 2 open)
+### Disputes between claims (2; 0 open)
 
-  Ed.   Questions       Decision   Finding and rationale
-  ----- --------------- ---------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-        [Q269](#q269)   open       negation: A negated, B affirmed — “Science teachers who used ChatGPT alongside a guide reduced their weekly lesson-planning time by about 31 per cent, with no apparent loss of quality in the …” vs “The strongest evidence shows bounded, task-specific time savings, most clearly in lesson planning .”
-        [Q361](#q361)   open       antonym: positive / negative — “They also analysed positive relationships and achievement (61 studies, 52,718 students) and negative relationships and achievement (28 studies, 18,944 …” vs “They analysed positive relationships and engagement (61 studies, 88,417 students) separately from negative relationships and engagement (18 studies, 5,847 …”
+  Ed.   Questions       Decision         Finding and rationale
+  ----- --------------- ---------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        [Q269](#q269)   not_a_conflict   negation: A negated, B affirmed — “Science teachers who used ChatGPT alongside a guide reduced their weekly lesson-planning time by about 31 per cent, with no apparent loss of quality in the …” vs “The strongest evidence shows bounded, task-specific time savings, most clearly in lesson planning .” — Resolution: False positive (negation heuristic). Both claims report the same EEF trial finding: the synthesis sentence (bounded, task-specific time savings, most clearly in lesson planning) restates the trial result (about 31% less weekly lesson-planning time with no apparent loss of quality). The "negation" flag comes from the phrase "no apparent loss of quality", not from opposing claims. No text change.
+        [Q361](#q361)   not_a_conflict   antonym: positive / negative — “They also analysed positive relationships and achievement (61 studies, 52,718 students) and negative relationships and achievement (28 studies, 18,944 …” vs “They analysed positive relationships and engagement (61 studies, 88,417 students) separately from negative relationships and engagement (18 studies, 5,847 …” — Resolution: False positive (antonym heuristic). The claims report different sub-analyses of the same meta-analysis, Roorda, Koomen, Spilt & Oort (2011), Review of Educational Research, doi:10.3102/0034654311421793 (99 studies, 129,423 students): one covers achievement, the other engagement. "Positive/negative" names the type of teacher-student relationship, not opposing findings. All four figures (61/52,718 and 28/18,944 for achievement; 61/88,417 and 18/5,847 for engagement) checked against the paper. No text change.
 
-### Revisions refused by the quality gate (27)
+### Revisions refused by the quality gate (28)
 
 Candidate revisions that failed validation were quarantined instead of published.
 
   Ed.   Questions       Decision   Finding and rationale
   ----- --------------- ---------- -----------------------------------------------------------------------------------------------
+  126   [Q053](#q053)              Candidate revision refused by the gate:
   122   [Q234](#q234)              Candidate revision refused by the gate:
   122   [Q237](#q237)              Candidate revision refused by the gate:
   122   [Q238](#q238)              Candidate revision refused by the gate:
