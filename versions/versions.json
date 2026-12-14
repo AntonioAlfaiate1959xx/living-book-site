@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-01T05:31:45.165Z",
+  "generated_at": "2026-12-14T00:27:40.679Z",
   "current": {
-    "edition": 126,
-    "edition_date": "2026-12-01",
-    "question_count": 362
+    "edition": 127,
+    "edition_date": "2026-12-13",
+    "question_count": 379
   },
   "versions": [
+    {
+      "version": "2026-12-e126",
+      "label": "December 2026 · Edition 126",
+      "edition": 126,
+      "edition_date": "2026-12-01",
+      "archived_at": "2026-12-14T00:27:40Z",
+      "source": "git-backfill",
+      "source_commit": "d1b433f8b12e987b181722ea1c98afbc9fb1dc94",
+      "source_commit_date": "2026-12-02T17:53:05Z",
+      "page": "index.html",
+      "page_kind": "monograph",
+      "page_source": "docs/monograph.html",
+      "page_sha256": "9f17c13b03bc5df3d60c2fd91a00afb75c092221d391eecbcfbec331c8838f29",
+      "question_count": 362,
+      "word_count": 1182267,
+      "external_links": 3787,
+      "data_files": 365,
+      "questions_added": [
+        "q402",
+        "q403",
+        "q404"
+      ],
+      "questions_removed": []
+    },
     {
       "version": "2026-12",
       "label": "December 2026",

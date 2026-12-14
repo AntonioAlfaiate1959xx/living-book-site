@@ -1,20 +1,20 @@
 {
-  "version": "2026-10-e118",
-  "label": "October 2026 · Edition 118",
-  "edition": 118,
-  "edition_date": "2026-10-19",
-  "archived_at": "2026-10-19T17:40:23Z",
+  "version": "2026-12-e126",
+  "label": "December 2026 · Edition 126",
+  "edition": 126,
+  "edition_date": "2026-12-01",
+  "archived_at": "2026-12-14T00:27:40Z",
   "source": "git-backfill",
-  "source_commit": "c0b460d6c7a6298115acdffad88d9006705ad2bb",
-  "source_commit_date": "2026-10-19T13:44:05+00:00",
+  "source_commit": "d1b433f8b12e987b181722ea1c98afbc9fb1dc94",
+  "source_commit_date": "2026-12-02T17:53:05Z",
   "page": "index.html",
   "page_kind": "monograph",
   "page_source": "docs/monograph.html",
-  "page_sha256": "de7f9798cc609fbaa84ba0bbc1c89032394612703bbd06331ea998ee4bd5c927",
-  "question_count": 238,
-  "word_count": 571592,
-  "external_links": 2539,
-  "data_files": 241,
+  "page_sha256": "9f17c13b03bc5df3d60c2fd91a00afb75c092221d391eecbcfbec331c8838f29",
+  "question_count": 362,
+  "word_count": 1182267,
+  "external_links": 3787,
+  "data_files": 365,
   "questions": [
     {
       "id": "q001",
@@ -254,7 +254,7 @@
     {
       "id": "q049",
       "question": "What shared human culture and values should education transmit when AI fragments information into personalized realities?",
-      "chapter": 6
+      "chapter": 13
     },
     {
       "id": "q050",
@@ -479,7 +479,7 @@
     {
       "id": "q095",
       "question": "How are multimodal and voice-based AI changing learning beyond text — in languages, arts, sciences, and physical skills?",
-      "chapter": 12
+      "chapter": 27
     },
     {
       "id": "q096",
@@ -649,7 +649,7 @@
     {
       "id": "q159",
       "question": "What is the realistic near-term prospect for AI in embodied, laboratory, and practical subjects?",
-      "chapter": 12
+      "chapter": 25
     },
     {
       "id": "q160",
@@ -939,7 +939,7 @@
     {
       "id": "q226",
       "question": "How should AI-mediated laboratory simulation and coding assistants be designed and evaluated in STEM education?",
-      "chapter": 12
+      "chapter": 25
     },
     {
       "id": "q227",
@@ -969,7 +969,7 @@
     {
       "id": "q232",
       "question": "How is AI transforming physical education and sports science pedagogy in schools and universities?",
-      "chapter": 12
+      "chapter": 25
     },
     {
       "id": "q233",
@@ -1205,6 +1205,626 @@
       "id": "q279",
       "question": "How are leading universities building institution-wide AI strategies — including campus-wide generative-AI licences — that balance innovation, governance, and academic freedom?",
       "chapter": 5
+    },
+    {
+      "id": "q280",
+      "question": "How does generative AI challenge traditional definitions of authorship, originality, and \"artistic intent\" in student creative work?",
+      "chapter": 22
+    },
+    {
+      "id": "q281",
+      "question": "How does reliance on text-to-image diffusion models during the ideation phase affect visual arts students' divergent thinking and \"visual fixation\"?",
+      "chapter": 22
+    },
+    {
+      "id": "q282",
+      "question": "What ethical and copyright frameworks should art and design educators teach regarding training-data provenance, style mimicry, and artists' rights?",
+      "chapter": 22
+    },
+    {
+      "id": "q283",
+      "question": "How can performing arts and theatre programs use AI for dramaturgy, script analysis, and stage design without undermining embodied rehearsal and human ensemble presence?",
+      "chapter": 22
+    },
+    {
+      "id": "q284",
+      "question": "What is the pedagogical role of AI in music composition, sound design, and audio production courses, and where must acoustic/instrumental mastery be protected?",
+      "chapter": 22
+    },
+    {
+      "id": "q285",
+      "question": "Why do \"process-over-product\" studio portfolios and physical sketchbooks become the primary assessment anchor in AI-era arts education?",
+      "chapter": 22
+    },
+    {
+      "id": "q286",
+      "question": "How should studio art and design critiques evolve when students present hybrid human-AI workflows?",
+      "chapter": 22
+    },
+    {
+      "id": "q287",
+      "question": "How can film and media studies courses use synthetic video and AI storyboarding tools to teach critical visual literacy and genre analysis?",
+      "chapter": 22
+    },
+    {
+      "id": "q288",
+      "question": "How do international frameworks (such as IB Visual Arts, IB Theatre, IB Film, and AP 2-D Art and Design) govern the use and disclosure of generative AI in externally assessed portfolios?",
+      "chapter": 22
+    },
+    {
+      "id": "q289",
+      "question": "How can creative arts curricula cultivate uniquely human aesthetic capacities—embodied vulnerability, biographical specificity, material resistance, and site-specific awareness—that statistical models cannot replicate?",
+      "chapter": 22
+    },
+    {
+      "id": "q290",
+      "question": "How does the transition from optical capture (light hitting a physical sensor or film) to latent-space synthesis redefine the ontology of the photograph in photography education?",
+      "chapter": 22
+    },
+    {
+      "id": "q291",
+      "question": "In introductory digital photography courses, why must manual exposure control (aperture, shutter speed, ISO), optical focal length, and physical lighting mastery precede any introduction of AI-assisted editing?",
+      "chapter": 22
+    },
+    {
+      "id": "q292",
+      "question": "Where is the pedagogical boundary between non-destructive parametric editing (exposure, tone curves, color grading, local masking in Lightroom/Camera Raw) and generative pixel synthesis (Generative Fill, object removal, sky replacement in Photoshop)?",
+      "chapter": 22
+    },
+    {
+      "id": "q293",
+      "question": "How should digital imaging courses structure creative compositing projects so that Adobe Firefly and generative layers serve student conceptual vision rather than replacing foundational selection, masking, blending, and typography skills?",
+      "chapter": 22
+    },
+    {
+      "id": "q294",
+      "question": "How can photography educators use RAW file inspection, EXIF/camera metadata, contact sheets, and Content Authenticity Initiative (C2PA) cryptographic credentials to verify authentic optical capture?",
+      "chapter": 22
+    },
+    {
+      "id": "q295",
+      "question": "What ethical rules govern generative manipulation in documentary photography, photojournalism, and campus media versus conceptual digital illustration?",
+      "chapter": 22
+    },
+    {
+      "id": "q296",
+      "question": "How do algorithmic beauty filters, automated skin-retouching, and racially biased auto-exposure/color-science pipelines affect adolescent self-image and equity in portrait photography classes?",
+      "chapter": 22
+    },
+    {
+      "id": "q297",
+      "question": "How can location-based photo hunts and physical field assignments (such as campus architectural and environmental observation walks) anchor students in direct visual perception and counter screen-bound synthetic habits?",
+      "chapter": 22
+    },
+    {
+      "id": "q298",
+      "question": "In graphic design and magazine cover design projects, how should rubrics evaluate the integration of original student photography, typographic hierarchy, grid systems, and disclosed AI-assisted assets?",
+      "chapter": 22
+    },
+    {
+      "id": "q299",
+      "question": "How can historical darkroom and alternative photographic processes (cyanotype, pinhole, silver gelatin, photograms) be integrated into digital curricula to teach the physical materiality of light and indexical truth?",
+      "chapter": 22
+    },
+    {
+      "id": "q300",
+      "question": "How can AI-powered culling, keyword tagging, and smart-collection tools be taught as professional DAM (Digital Asset Management) workflows without surrendering critical editorial judgment?",
+      "chapter": 22
+    },
+    {
+      "id": "q301",
+      "question": "How should photography and digital imaging teachers structure an \"Artist Statement & Workflow Disclosure Log\" so students articulate every optical, parametric, and generative decision in a final portfolio?",
+      "chapter": 22
+    },
+    {
+      "id": "q302",
+      "question": "How do student-curated physical exhibitions and printed zines alter the way learners value photographic resolution, paper surface, color calibration, and human authorship in an era of ephemeral screen images?",
+      "chapter": 22
+    },
+    {
+      "id": "q303",
+      "question": "Why has the traditional unsupervised take-home essay or problem set collapsed as a reliable proxy for individual cognitive mastery, and what replaces it?",
+      "chapter": 23
+    },
+    {
+      "id": "q304",
+      "question": "How does the \"Two-Lane Assessment Architecture\" (Assessment Education Working Group, Sydney / TEQSA) operationalize secure assurance of learning alongside open human-AI collaboration?",
+      "chapter": 23
+    },
+    {
+      "id": "q305",
+      "question": "How can interactive oral assessments (viva voce, Socratic defense, and two-stage collaborative exams) be scaled fairly across secondary and higher education?",
+      "chapter": 23
+    },
+    {
+      "id": "q306",
+      "question": "How do educators protect neurodivergent, anxious, and multilingual learners from unfair penalties during oral and in-person synchronous assessments?",
+      "chapter": 23
+    },
+    {
+      "id": "q307",
+      "question": "What is the \"Assessment AI Traffic-Light / 5-Level AI Assessment Scale (AIAS)\" (Perkins, Furze, Roe, & MacVaugh, 2024), and how should instructors map specific assignments to each level?",
+      "chapter": 23
+    },
+    {
+      "id": "q308",
+      "question": "How do version-history telemetry, keystroke/revision replay, and reflective \"Process & Prompt Portfolios\" function as formative evidence of authentic student cognition?",
+      "chapter": 23
+    },
+    {
+      "id": "q309",
+      "question": "How must analytical rubrics shift their weighting when routine prose fluency and syntactic polish can be generated at zero marginal cost?",
+      "chapter": 23
+    },
+    {
+      "id": "q310",
+      "question": "How can assessment policies distinguish legitimate assistive translation and grammar scaffolding for multilingual/EAL learners from substantive cognitive offloading?",
+      "chapter": 23
+    },
+    {
+      "id": "q311",
+      "question": "How do programmatic and longitudinal portfolio assessments prevent single-exam high-stakes distortion while verifying cumulative competency?",
+      "chapter": 23
+    },
+    {
+      "id": "q312",
+      "question": "What due-process protocol should institutions follow when an instructor suspects undisclosed AI use in the absence of reliable automated detectors?",
+      "chapter": 23
+    },
+    {
+      "id": "q313",
+      "question": "How does generative AI advance Universal Design for Learning (UDL 3.0) across multiple means of engagement, representation, and action/expression?",
+      "chapter": 24
+    },
+    {
+      "id": "q314",
+      "question": "How can AI tools support executive functioning, working memory, and task initiation for students with ADHD and autism—and where is the line between empowering accommodation and skill atrophy?",
+      "chapter": 24
+    },
+    {
+      "id": "q315",
+      "question": "How are multimodal AI systems transforming access for learners with dyslexia, dysgraphia, visual impairments, and D/deaf or hard-of-hearing profiles?",
+      "chapter": 24
+    },
+    {
+      "id": "q316",
+      "question": "What legal, privacy, and professional boundaries govern the use of generative AI by special educators when drafting Individualized Education Programs (IEPs) and 504 plans?",
+      "chapter": 24
+    },
+    {
+      "id": "q317",
+      "question": "How do speech-recognition and generative models exhibit bias against non-standard speech patterns, AAC users, and neurodivergent communication styles, and how can schools mitigate these harms?",
+      "chapter": 24
+    },
+    {
+      "id": "q319",
+      "question": "In K–16 Computer Science education, how must introductory programming shift from syntax-writing to code reading, architectural specification, testing, and debugging when AI coding assistants generate boilerplate code?",
+      "chapter": 25
+    },
+    {
+      "id": "q320",
+      "question": "In Mathematics education, how do neuro-symbolic solvers and step-by-step tutoring models affect conceptual number sense, proof construction, and productive struggle?",
+      "chapter": 25
+    },
+    {
+      "id": "q321",
+      "question": "In the Natural Sciences (Biology, Chemistry, Physics), how can AI simulations and data-analysis tools augment—without replacing—wet-lab experimentation, sensory observation, and messy empirical measurement?",
+      "chapter": 25
+    },
+    {
+      "id": "q322",
+      "question": "In History and Social Studies, how can students use LLMs to interrogate archival bias, historiography, and competing primary sources while avoiding anachronistic \"historical role-play\" hallucinations?",
+      "chapter": 25
+    },
+    {
+      "id": "q323",
+      "question": "In Literature and Rhetoric, how does close reading, stylistic voice development, and hermeneutic interpretation survive when commercial tools offer instant text summarization?",
+      "chapter": 25
+    },
+    {
+      "id": "q324",
+      "question": "In Civic Education and Media Literacy, how should curricula prepare students to navigate synthetic deepfakes, astroturfed public comment campaigns, and algorithmic polarization?",
+      "chapter": 25
+    },
+    {
+      "id": "q325",
+      "question": "In World Language and Second-Language Acquisition (SLA), why does instant neural translation threaten communicative fluency, and how can conversational AI serve as a low-anxiety Zone of Proximal Development (ZPD) partner?",
+      "chapter": 25
+    },
+    {
+      "id": "q326",
+      "question": "In Physical Education, Kinesiology, and Youth Athletics, what are the pedagogical benefits and biometric privacy risks of computer-vision movement analysis and wearable load tracking?",
+      "chapter": 25
+    },
+    {
+      "id": "q327",
+      "question": "In Career and Technical Education (CTE) and vocational trades, how are AI diagnostics and augmented-reality guidance reshaping skilled manual and technical apprenticeships?",
+      "chapter": 25
+    },
+    {
+      "id": "q328",
+      "question": "In Project-Based Learning (PBL) and interdisciplinary inquiry, how do educators prevent AI from short-circuiting the messy collaborative inquiry phase?",
+      "chapter": 25
+    },
+    {
+      "id": "q329",
+      "question": "How do Western-centric foundation models distort Indigenous knowledge systems, oral traditions, and local ecological wisdom—and how do the CARE Principles for Indigenous Data Governance protect community sovereignty?",
+      "chapter": 25
+    },
+    {
+      "id": "q330",
+      "question": "Why should early childhood education (ages 0–8) remain overwhelmingly tactile, play-based, and human-relational—and what are the neurodevelopmental risks of voice assistants and AI toys during language and Theory-of-Mind acquisition?",
+      "chapter": 26
+    },
+    {
+      "id": "q331",
+      "question": "What is a developmentally sequenced framework for introducing AI across K–12 (Ages 5–8 Unplugged Foundations; Ages 9–11 Guided Co-Exploration; Ages 12–14 Critical Apprenticeship; Ages 15–18 Autonomous & Disciplinary Mastery)?",
+      "chapter": 26
+    },
+    {
+      "id": "q332",
+      "question": "Why is early adolescence (ages 11–14) a neurobiologically sensitive window for algorithmic social comparison, parasocial AI companions, and identity formation?",
+      "chapter": 26
+    },
+    {
+      "id": "q333",
+      "question": "How can schools equip parents and caregivers—across varying levels of technical literacy and home language backgrounds—to guide children's homework and AI use at home?",
+      "chapter": 26
+    },
+    {
+      "id": "q334",
+      "question": "How does unequal home access to paid frontier AI models and parental mediation create a \"Homework & Coaching Divide,\" and how can schools level the playing field?",
+      "chapter": 26
+    },
+    {
+      "id": "q335",
+      "question": "How can schools establish transparent \"Home-School AI Covenants\" so teachers and parents share consistent expectations around homework authenticity and tutor bots?",
+      "chapter": 26
+    },
+    {
+      "id": "q336",
+      "question": "What urgent safety education and victim-support protocols must schools and families implement regarding non-consensual synthetic intimate imagery (deepfake bullying) and voice-cloning scams targeting youth?",
+      "chapter": 26
+    },
+    {
+      "id": "q337",
+      "question": "How do updated child-protection statutes (such as COPPA 2.0, the UK Age Appropriate Design Code, and EU AI Act protections for minors) regulate smart toys, edtech profiling, and youth data harvesting?",
+      "chapter": 26
+    },
+    {
+      "id": "q338",
+      "question": "Why do standard autoregressive language models default to giving direct answers rather than Socratic guidance, and how do system-prompt engineering, Chain-of-Thought hiding, and pedagogical RLHF enforce instructional restraint?",
+      "chapter": 27
+    },
+    {
+      "id": "q339",
+      "question": "How does Retrieval-Augmented Generation (RAG) ground an educational AI in a teacher's specific syllabus and textbook—and what are its five primary failure modes (chunking fractures, retrieval misses, context-window dilution, unfaithful synthesis, and poisoned sources)?",
+      "chapter": 27
+    },
+    {
+      "id": "q340",
+      "question": "What is the technical and pedagogical hierarchy between In-Context Prompt Engineering, RAG, Parameter-Efficient Fine-Tuning (LoRA/QLoRA), and Reinforcement Learning from Pedagogical Feedback (RLPF), and when should an institution use each?",
+      "chapter": 27
+    },
+    {
+      "id": "q341",
+      "question": "How can neuro-symbolic architectures combine Bayesian or Deep Knowledge Tracing (BKT/DKT) and formal domain graphs with LLM natural-language interfaces to build verifiable Intelligent Tutoring Systems (ITS)?",
+      "chapter": 27
+    },
+    {
+      "id": "q342",
+      "question": "How do native multimodal foundation models process handwritten math equations, student lab diagrams, spoken reading fluency, and classroom video—and what are their spatial-reasoning failure modes?",
+      "chapter": 27
+    },
+    {
+      "id": "q343",
+      "question": "What are the pedagogical affordances and compounding-error risks of multi-agent educational workflows (e.g., orchestrating a Socratic Tutor Agent, a Peer-Simulator Agent, a Rubric-Critic Agent, and a Safety-Monitor Agent)?",
+      "chapter": 27
+    },
+    {
+      "id": "q344",
+      "question": "How do quantized Small Language Models (SLMs, 1B–8B parameters) running locally on school hardware or edge servers solve student data-privacy, recurring API cost, and offline equity challenges?",
+      "chapter": 27
+    },
+    {
+      "id": "q345",
+      "question": "How does automated rubric scoring via LLMs compare with traditional psychometric Automated Essay Scoring (AES), and why is human calibration required to prevent construct-irrelevant length and vocabulary bias?",
+      "chapter": 27
+    },
+    {
+      "id": "q346",
+      "question": "Why do high scores on static academic benchmarks (MMLU, GSM8K, MATH) fail to predict whether a model is an effective teacher—and how do pedagogical benchmarks (like MathDial, Bridge, and Pedagogical Content Knowledge evaluations) measure actual student learning transfer?",
+      "chapter": 27
+    },
+    {
+      "id": "q347",
+      "question": "How does neuro-symbolic tool-calling (delegating calculations and formal verification to Python, SymPy, Lean 4, or Wolfram Alpha) eliminate arithmetic and symbolic hallucinations in STEM education?",
+      "chapter": 27
+    },
+    {
+      "id": "q348",
+      "question": "What is the measurable carbon, electricity, and freshwater footprint of scaling generative AI across millions of daily student queries, and how can schools adopt \"right-sized compute\" policies?",
+      "chapter": 28
+    },
+    {
+      "id": "q349",
+      "question": "Who performs the hidden human labor behind \"autonomous\" educational AI—from Global South data annotators and RLHF raters to teachers whose unpaid pedagogical artifacts are scraped for training?",
+      "chapter": 28
+    },
+    {
+      "id": "q350",
+      "question": "How does the concentration of frontier AI compute among a handful of hyperscale technology corporations create structural dependency risks for public education systems—and what is the case for sovereign or public-option academic AI infrastructure?",
+      "chapter": 28
+    },
+    {
+      "id": "q351",
+      "question": "What is \"model collapse\" (the degradation of future AI systems trained on recursively generated synthetic text and imagery), and why does it make the preservation of authentic, human-created educational and scholarly archives an urgent civilization-scale priority?",
+      "chapter": 28
+    },
+    {
+      "id": "q352",
+      "question": "Looking across a 10-year horizon (2026–2036), what structural scenarios—from ubiquitous ambient wearables and agentic swarms to a potential \"Neo-Classical / Unplugged\" schooling bifurcation—should long-term educational planners prepare for?",
+      "chapter": 28
+    },
+    {
+      "id": "q353",
+      "question": "How does cognitive offloading to generative AI produce metacognitive laziness, and how can desirable difficulties protect the deep encoding and transfer on which durable learning depends?",
+      "chapter": 30
+    },
+    {
+      "id": "q354",
+      "question": "Why do students form anthropomorphic and parasocial attachments to AI systems, how does sycophancy induced by reinforcement learning from human feedback intensify them, and what safeguards should education adopt?",
+      "chapter": 15
+    },
+    {
+      "id": "q355",
+      "question": "Why are post-hoc AI text detectors unreliable and biased against multilingual and neurodivergent writers, and why should they never serve as the basis for academic-misconduct findings?",
+      "chapter": 3
+    },
+    {
+      "id": "q356",
+      "question": "How can teachers reclaim professional agency in the AI era by shifting effort from administrative grading toward backward design and mentorship?",
+      "chapter": 4
+    },
+    {
+      "id": "q357",
+      "question": "How does generative AI threaten the entry-level cognitive apprenticeship through which novices become experts, what does the 'jagged technological frontier' reveal about it, and how should workforce-oriented curricula be redesigned?",
+      "chapter": 8
+    },
+    {
+      "id": "q358",
+      "question": "What epistemic and ethical rules should govern the use of AI in academic research and peer review, including reviewer confidentiality and ICMJE and COPE authorship standards?",
+      "chapter": 9
+    },
+    {
+      "id": "q359",
+      "question": "How can education systems prevent AI from compounding global digital divides across bandwidth, language, and Indigenous data sovereignty?",
+      "chapter": 10
+    },
+    {
+      "id": "q360",
+      "question": "How do the EU AI Act's high-risk classification of educational AI (Annex III) and its prohibition of emotion recognition in education (Article 5(1)(f)) interact with FERPA, COPPA and the GDPR in governing student data and AI systems?",
+      "chapter": 12
+    },
+    {
+      "id": "q361",
+      "question": "Which dimensions of teaching remain irreducibly human (relational care in Noddings's sense, subjectification in Biesta's sense, and the formation of community), and what follows for the design of AI in classrooms?",
+      "chapter": 14
+    },
+    {
+      "id": "q362",
+      "question": "What should a seven-gate institutional procurement checklist for educational AI require: evidence of learning transfer, privacy, accessibility and Universal Design for Learning, interoperability and exit, environmental and labour impact, total cost of ownership, and accountable governance?",
+      "chapter": 9
+    },
+    {
+      "id": "q363",
+      "question": "How should adult reskilling and lifelong civic education for the AI era draw on Knowles's andragogy and Mezirow's transformative learning theory?",
+      "chapter": 18
+    },
+    {
+      "id": "q364",
+      "question": "When a student's or a school's AI agent acts on their behalf (enrolling, negotiating, appealing, or being graded by another agent), who is the educational actor, and who is accountable?",
+      "chapter": 31
+    },
+    {
+      "id": "q365",
+      "question": "Who owns, and who may erase, a learner's decades-long AI-held memory of them?",
+      "chapter": 2
+    },
+    {
+      "id": "q366",
+      "question": "If AI matches or exceeds human experts across most knowledge domains, which educational purposes remain, which become ceremonial, and which new ones appear?",
+      "chapter": 31
+    },
+    {
+      "id": "q367",
+      "question": "How should educators and policymakers decide what to do when evidence about AI in education goes out of date faster than studies can be completed?",
+      "chapter": 31
+    },
+    {
+      "id": "q368",
+      "question": "Which parts of learning depend on sleep, forgetting and spaced return, and what happens to them when AI makes information permanently available and conversation endless?",
+      "chapter": 30
+    },
+    {
+      "id": "q369",
+      "question": "How does expert intuition form in novices, and what must students learn without AI so that they can later supervise it?",
+      "chapter": 30
+    },
+    {
+      "id": "q370",
+      "question": "If AI becomes part of how students think, what exactly is being assessed, taught and protected when we speak of \"the student's own mind\"?",
+      "chapter": 30
+    },
+    {
+      "id": "q371",
+      "question": "How should education systems respond to learners whose schooling happens outside schools (homeschooled children, micro-school pupils and children in AI-first schools), and how should such models be evaluated?",
+      "chapter": 29
+    },
+    {
+      "id": "q372",
+      "question": "What does AI-supported education look like, and what does it fail to deliver, in prisons, refugee camps, conflict zones, military training and workplace training programmes?",
+      "chapter": 29
+    },
+    {
+      "id": "q373",
+      "question": "How can students hold formal power over AI decisions in their school or university, and what would genuine co-governance require beyond consultation?",
+      "chapter": 2
+    },
+    {
+      "id": "q374",
+      "question": "Should a student be able to refuse AI-generated feedback or grading, and what appeal process would make that right real?",
+      "chapter": 2
+    },
+    {
+      "id": "q375",
+      "question": "Which pedagogical philosophies outside the European Enlightenment tradition, such as Ubuntu, Confucian, Islamic and Buddhist traditions, would redesign an AI tutor differently?",
+      "chapter": 1
+    },
+    {
+      "id": "q376",
+      "question": "Whose classrooms does the evidence on AI in education come from, and what changes if evidence from the Global South and non-English research systems is weighted fairly?",
+      "chapter": 7
+    },
+    {
+      "id": "q377",
+      "question": "Why might instant answers weaken curiosity, and what would a learning environment designed around information gaps and prediction errors look like?",
+      "chapter": 30
+    },
+    {
+      "id": "q378",
+      "question": "How can learning be designed so that it transfers to situations where AI is absent, and how would we know?",
+      "chapter": 30
+    },
+    {
+      "id": "q379",
+      "question": "What happens to handwriting, note-taking, dictation and deep reading when voice interfaces and AI summaries become the default?",
+      "chapter": 30
+    },
+    {
+      "id": "q380",
+      "question": "How do educators distinguish credible neuroscience from neuromyth when AI systems generate or sell brain-based claims?",
+      "chapter": 30
+    },
+    {
+      "id": "q381",
+      "question": "What should be protected as neural and biometric data in learning, and what are the limits of cognitive liberty in education?",
+      "chapter": 31
+    },
+    {
+      "id": "q382",
+      "question": "How should schools teach students about the possibility, or impossibility, that AI systems have moral status?",
+      "chapter": 31
+    },
+    {
+      "id": "q383",
+      "question": "As AI contributes to scientific discovery, what should universities teach as \"the frontier of knowledge\", and how should students be trained to evaluate AI-generated findings?",
+      "chapter": 31
+    },
+    {
+      "id": "q384",
+      "question": "What are the educational duties of a society whose written record is increasingly machine-generated, and what should schools preserve and produce?",
+      "chapter": 13
+    },
+    {
+      "id": "q385",
+      "question": "Who decides how AI tutors behave on contested topics, and how should schools, not only vendors, govern model behaviour?",
+      "chapter": 2
+    },
+    {
+      "id": "q386",
+      "question": "What explanation is a learner owed by an AI system whose reasoning no one can fully inspect, and can education rely on such systems?",
+      "chapter": 31
+    },
+    {
+      "id": "q387",
+      "question": "How should social robots, wearables and augmented-reality tutors change the classroom as a social and physical space?",
+      "chapter": 31
+    },
+    {
+      "id": "q388",
+      "question": "How are older adults and cognitively ageing learners affected by AI as tutor, memory aid and companion?",
+      "chapter": 29
+    },
+    {
+      "id": "q389",
+      "question": "Which sign languages and translanguaging practices can AI serve, and where does it mistranslate or erase them?",
+      "chapter": 24
+    },
+    {
+      "id": "q390",
+      "question": "What happens to the non-instructional roles of schools, such as meals, safeguarding, childcare and belonging, when instruction becomes cheaper and more automated?",
+      "chapter": 5
+    },
+    {
+      "id": "q391",
+      "question": "What infrastructure would make evidence on AI in education trustworthy: preregistration, trial registries, replication, data access and independent funding?",
+      "chapter": 11
+    },
+    {
+      "id": "q392",
+      "question": "What is the role of technical and vocational education systems in countries where most work is informal, and how does AI change it?",
+      "chapter": 29
+    },
+    {
+      "id": "q393",
+      "question": "How should religious, ethics and values education treat AI, both as content and as a teaching tool?",
+      "chapter": 25
+    },
+    {
+      "id": "q394",
+      "question": "How can self-determination theory (autonomy, competence and relatedness) guide AI feedback so that it motivates without making students dependent on constant reward?",
+      "chapter": 30
+    },
+    {
+      "id": "q395",
+      "question": "How does learning with AI peers change shared regulation and group cognition in collaborative work?",
+      "chapter": 30
+    },
+    {
+      "id": "q396",
+      "question": "How do credentials earned in non-school settings, including by displaced and informal learners, gain recognition when AI supports the learning?",
+      "chapter": 29
+    },
+    {
+      "id": "q397",
+      "question": "What consent and data-protection problems arise when AI is provided to learners who cannot easily refuse it, such as prisoners, recruits or employees in mandatory training?",
+      "chapter": 29
+    },
+    {
+      "id": "q398",
+      "question": "How should AI-supported learning be delivered with intermittent power and connectivity, and what is lost when it is?",
+      "chapter": 29
+    },
+    {
+      "id": "q399",
+      "question": "What do employers and workplace trainers learn about AI-assisted learning that schools do not?",
+      "chapter": 29
+    },
+    {
+      "id": "q400",
+      "question": "How should education prepare people to live in a society where some AI systems may be owed moral consideration, and some are only believed to be?",
+      "chapter": 31
+    },
+    {
+      "id": "q401",
+      "question": "How should dance and music performance education, where learning is embodied and rehearsed, use AI for practice, feedback and choreography without displacing the body and the ensemble?",
+      "chapter": 22
+    },
+    {
+      "id": "q402",
+      "question": "What standards and interoperability frameworks are needed for AI tools to work together across different educational platforms and institutions?",
+      "chapter": 5
+    },
+    {
+      "id": "q403",
+      "question": "How can teachers and students be genuinely involved in co-designing and co-creating AI tools for their own classrooms and schools?",
+      "chapter": 8
+    },
+    {
+      "id": "q404",
+      "question": "How does teaching computational thinking change when generative AI can write and debug code for learners?",
+      "chapter": 25
     }
   ]
 }

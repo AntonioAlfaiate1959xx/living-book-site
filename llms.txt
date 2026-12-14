@@ -1,6 +1,6 @@
 # AI in Education — The State of the Art (A Living Book)
 
-> A self-writing, continuously updated scholarly reference on artificial intelligence in education, by António Alfaiate. Edition 125: 31 chapters, 359 research questions, 3,611 verified publications across nine languages, with per-answer reliability ratings and verbatim source checks.
+> A self-writing, continuously updated scholarly reference on artificial intelligence in education, by António Alfaiate. Edition 127: 31 chapters, 379 research questions (379 answered), 3,789 verified publications across nine languages, with per-answer reliability ratings and verbatim source checks.
 
 This is a "Living Book": a continuously audited, self-renewing reference that is rebuilt weekly. Every monthly edition is frozen and archived before the book rewrites itself, so citations stay stable. Each answer is an essay-length synthesis with explicit sources, credibility ratings, a separate peer-review marker, and a confidence score. Licence: CC BY-NC-SA 4.0 (Attribution–NonCommercial–ShareAlike). Contact: antonio.alfaiate@yahoo.com.
 
@@ -10,11 +10,13 @@ AI agents: for retrieval, prefer the clean full-text markdown of the current edi
 
 - [Reader (single-page web edition)](https://livingbook.abacusai.cloud/): the live book with search, chapter navigation, glossary and per-question evidence panels.
 - [Monograph (full single-page book)](https://livingbook.abacusai.cloud/monograph.html): the complete book as one continuous document with full bibliography and cross-references.
-- [Current edition full text (markdown)](https://livingbook.abacusai.cloud/full-text/living-book-edition-125.md): clean plain-text markdown of the entire current edition — the best source for AI retrieval.
+- [Current edition full text (markdown)](https://livingbook.abacusai.cloud/full-text/living-book-edition-127.md): clean plain-text markdown of the entire current edition — the best source for AI retrieval.
 
 ## Full text & archives
 
-- [Current edition full text (PDF)](https://livingbook.abacusai.cloud/full-text/living-book-edition-125.pdf): print-ready PDF of the current edition.
+- [Current edition full text (PDF)](https://livingbook.abacusai.cloud/full-text/living-book-edition-127.pdf): print-ready PDF of the current edition.
+- [Edition 126 full text (markdown)](https://livingbook.abacusai.cloud/full-text/living-book-edition-126.md)
+- [Edition 125 full text (markdown)](https://livingbook.abacusai.cloud/full-text/living-book-edition-125.md)
 - [Edition 124 full text (markdown)](https://livingbook.abacusai.cloud/full-text/living-book-edition-124.md)
 - [Edition 123 full text (markdown)](https://livingbook.abacusai.cloud/full-text/living-book-edition-123.md)
 - [Edition 122 full text (markdown)](https://livingbook.abacusai.cloud/full-text/living-book-edition-122.md)
