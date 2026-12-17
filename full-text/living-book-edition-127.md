@@ -15,11 +15,11 @@ viewport: width=device-width, initial-scale=1
 
 # Living Book — Monograph
 
-Generated 2026-12-17T21:52:35.536Z · Latest edition 127 (2026-12-13T18:03:23Z) · Total editions 127 · Questions in monograph 379
+Generated 2026-12-17T21:54:05.800Z · Latest edition 127 (2026-12-13T18:03:23Z) · Total editions 127 · Questions in monograph 379
 
-Edition 127 · 31 chapters · 379 questions · 379 answers · 3,837 print pages (full-text PDF)
+Edition 127 · 31 chapters · 379 questions · 379 answers · 3,835 print pages (full-text PDF)
 
-**Number of pages:** 3,837 (full-text PDF of Edition 127, US Letter, measured from the printed file)
+**Number of pages:** 3,835 (full-text PDF of Edition 127, US Letter, measured from the printed file)
 
 31 chapters · 379 questions · 6127 citations · 3789 unique sources · 1759 cross-references
 
@@ -37,7 +37,7 @@ Conventional scholarly publishing faces a structural dilemma in rapidly advancin
 
 #### II. Scale and Epistemic Foundation: A Scientific Approach to Knowledge
 
-Spanning 31 thematic chapters, 379 active research investigations, 6,127 inline citations, 3,789 unique verified sources, and 1,759 cross-references across 3,837 pages in Edition 127, this work stands among the largest and most comprehensive scholarly syntheses ever assembled on artificial intelligence in human learning.
+Spanning 31 thematic chapters, 379 active research investigations, 6,127 inline citations, 3,789 unique verified sources, and 1,759 cross-references across 3,835 pages in Edition 127, this work stands among the largest and most comprehensive scholarly syntheses ever assembled on artificial intelligence in human learning.
 
 Volume alone, however, is secondary to epistemic care. Every answer in this book is constructed through a strictly scientific approach to evidence curation and synthesis, drawing selectively from the highest tiers of global knowledge production across nine languages:
 
@@ -39575,10 +39575,10 @@ Ratings are seeded by a URL/publisher heuristic (scripts/lib.js classifySource) 
 
 ### Disputes between claims (2; 0 open)
 
-  Ed.   Questions       Decision          Finding and rationale
-  ----- --------------- ----------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-        [Q269](#q269)   not_a\_conflict   negation: A negated, B affirmed — “Science teachers who used ChatGPT alongside a guide reduced their weekly lesson-planning time by about 31 per cent, with no apparent loss of quality in the …” vs “The strongest evidence shows bounded, task-specific time savings, most clearly in lesson planning .” — Resolution: False positive (negation heuristic). Both claims report the same EEF trial finding: the synthesis sentence (bounded, task-specific time savings, most clearly in lesson planning) restates the trial result (about 31% less weekly lesson-planning time with no apparent loss of quality). The "negation" flag comes from the phrase "no apparent loss of quality", not from opposing claims. No text change.
-        [Q361](#q361)   not_a\_conflict   antonym: positive / negative — “They also analysed positive relationships and achievement (61 studies, 52,718 students) and negative relationships and achievement (28 studies, 18,944 …” vs “They analysed positive relationships and engagement (61 studies, 88,417 students) separately from negative relationships and engagement (18 studies, 5,847 …” — Resolution: False positive (antonym heuristic). The claims report different sub-analyses of the same meta-analysis, Roorda, Koomen, Spilt & Oort (2011), Review of Educational Research, doi:10.3102/0034654311421793 (99 studies, 129,423 students): one covers achievement, the other engagement. "Positive/negative" names the type of teacher-student relationship, not opposing findings. All four figures (61/52,718 and 28/18,944 for achievement; 61/88,417 and 18/5,847 for engagement) checked against the paper. No text change.
+  Ed.   Questions       Decision         Finding and rationale
+  ----- --------------- ---------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        [Q269](#q269)   not_a_conflict   negation: A negated, B affirmed — “Science teachers who used ChatGPT alongside a guide reduced their weekly lesson-planning time by about 31 per cent, with no apparent loss of quality in the …” vs “The strongest evidence shows bounded, task-specific time savings, most clearly in lesson planning .” — Resolution: False positive (negation heuristic). Both claims report the same EEF trial finding: the synthesis sentence (bounded, task-specific time savings, most clearly in lesson planning) restates the trial result (about 31% less weekly lesson-planning time with no apparent loss of quality). The "negation" flag comes from the phrase "no apparent loss of quality", not from opposing claims. No text change.
+        [Q361](#q361)   not_a_conflict   antonym: positive / negative — “They also analysed positive relationships and achievement (61 studies, 52,718 students) and negative relationships and achievement (28 studies, 18,944 …” vs “They analysed positive relationships and engagement (61 studies, 88,417 students) separately from negative relationships and engagement (18 studies, 5,847 …” — Resolution: False positive (antonym heuristic). The claims report different sub-analyses of the same meta-analysis, Roorda, Koomen, Spilt & Oort (2011), Review of Educational Research, doi:10.3102/0034654311421793 (99 studies, 129,423 students): one covers achievement, the other engagement. "Positive/negative" names the type of teacher-student relationship, not opposing findings. All four figures (61/52,718 and 28/18,944 for achievement; 61/88,417 and 18/5,847 for engagement) checked against the paper. No text change.
 
 ### Revisions refused by the quality gate (28)
 
