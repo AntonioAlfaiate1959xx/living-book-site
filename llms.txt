@@ -1,6 +1,6 @@
 # AI in Education — The State of the Art (A Living Book)
 
-> A self-writing, continuously updated scholarly reference on artificial intelligence in education, by António Alfaiate. Edition 127: 31 chapters, 379 research questions (379 answered), 3,794 verified publications across nine languages, with per-answer reliability ratings and verbatim source checks.
+> A self-writing, continuously updated scholarly reference on artificial intelligence in education, by António Alfaiate. Edition 127: 31 chapters, 379 research questions (379 answered), 3,801 verified publications across nine languages, with per-answer reliability ratings and verbatim source checks.
 
 This is a "Living Book": a continuously audited, self-renewing reference that is reviewed weekly. The process is self-driven, under strict guardrails and human supervision. Every published edition is frozen and archived before the book rewrites itself, so citations stay stable. Each answer is an essay-length synthesis with explicit sources, credibility ratings, a separate peer-review marker, and a confidence score. Licence: CC BY-NC-SA 4.0 (Attribution–NonCommercial–ShareAlike). Contact: antonio.alfaiate@yahoo.com.
 
