@@ -185,8 +185,8 @@
   *{box-sizing:border-box}
   body{max-width:72rem;margin:0 auto;padding:0 1.25rem 4rem;
     font-family:Georgia,'Times New Roman',serif;line-height:1.65;color:var(--ink);
-    background:#fff}
-  h1{font-size:2.1rem;margin:1.5rem 0 .4rem}
+    background:#fff;overflow-wrap:break-word}
+  h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:1.5rem 0 .4rem;text-wrap:balance}
   h2{margin-top:0;font-size:1.5rem;color:var(--ink)}
   section.chapter{margin-top:3.5rem;scroll-margin-top:5rem}
   section.chapter>h2{border-bottom:2px solid var(--line);padding-bottom:.35rem}
@@ -198,8 +198,8 @@
   details.disputed{background:#fff3cd;border-left:3px solid #f90;padding:.5rem;color:var(--ink)}
 
   /* Sticky header: chapter navigation + in-reader search (Phase 3.7) */
-  .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);
-    backdrop-filter:saturate(1.2) blur(4px);border-bottom:1px solid var(--line);
+  .site-header{position:sticky;top:0;z-index:20;background:#fff;
+    border-bottom:1px solid var(--line);
     margin:0 -1.25rem 1.5rem;padding:.55rem 1.25rem;
     display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;font-family:var(--ui)}
   .site-header .brand{font-weight:600;font-size:.95rem;margin-right:auto;
@@ -235,7 +235,7 @@
   section.qa{display:grid;grid-template-columns:minmax(240px,300px) 1fr;gap:2rem;
     align-items:start;margin:2.4rem 0;padding-top:1.2rem;border-top:1px solid var(--line)}
   section.qa>.q-col{position:sticky;top:5rem;align-self:start}
-  section.qa>.q-col h3{margin:0;font-size:1.12rem;line-height:1.35}
+  section.qa>.q-col h3{margin:0;font-size:1.12rem;line-height:1.35;text-wrap:balance}
   section.qa>.a-col{min-width:0}
   section.qa>.a-col>:first-child{margin-top:0}
   a.qid{font-family:var(--ui);font-size:.8rem;font-weight:600;color:var(--accent);
@@ -244,7 +244,21 @@
   a.qref:hover{border-bottom-style:solid}
   p.related{font-family:var(--ui);font-size:.9rem;color:var(--muted);
     background:var(--accent-soft);border-radius:8px;padding:.6rem .8rem}
-  .change-note,.maintenance{font-family:var(--ui);font-size:.9rem}
+  /* Answer apparatus: same look as the monograph (label, counts, confidence). */
+  p.ai-label,p.question-stats,p.answer-confidence{font-family:var(--ui);font-size:.85rem;line-height:1.5;
+    color:var(--muted);margin:0 0 .35rem}
+  p.answer-confidence{margin-bottom:1.3rem;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+  .badge{display:inline-block;padding:.1rem .55rem;border-radius:999px;background:var(--accent-soft);
+    color:#244f99;font-size:.78rem;font-weight:600}
+  .badge.conf-high{background:#e3f4e6;color:#1d6b2c}
+  .badge.conf-medium{background:#fff4d6;color:#7a5a00}
+  .badge.conf-low{background:#fde4e1;color:#8f2318}
+  .badge.abstain{background:#eee;color:#333}
+  .maintenance{font-family:var(--ui);font-size:.88rem;margin:.8rem 0;padding:.5rem .8rem;
+    background:#eef4fb;border-left:3px solid #4a7ab8}
+  .change-note{font-family:var(--ui);font-size:.88rem;color:var(--muted);margin-top:.6rem;
+    padding:.5rem .8rem;border-left:3px solid #8a8a8a}
+  .change-note p{margin:0}
 
   /* Glossary (Phase 3.5) */
   section.glossary{margin-top:3.5rem;scroll-margin-top:5rem}
@@ -263,7 +277,11 @@
     section.qa>.q-col{position:static;top:auto}
     .glossary dl{grid-template-columns:1fr}
     .glossary dt{margin-top:.6rem}
-    .site-header select{max-width:100%}
+    /* Chapter menu and search share the phone's width instead of running off it. */
+    .site-header .brand{width:100%}
+    .search-wrap{width:100%;min-width:0}
+    .site-header select{width:100%;max-width:100%;min-width:0}
+    .search-wrap input{flex:1;min-width:0}
     /* The sticky header wraps to ~150px on phones: land targets below it. */
     [id],section.qa,section.chapter,section.glossary{scroll-margin-top:10.5rem}
   }
@@ -281,6 +299,7 @@
 .ev-disputed{background:#fdeef0;border:1px solid #f0c4cb}
 .ev-uncertain{background:#eef2fb;border:1px solid #c4d0ee}
 .evidence-panel .ev-count{font-weight:700;font-size:1.2rem;display:block}
+@media (max-width:48rem){.evidence-panel{grid-template-columns:1fr}}
 .key-studies{margin:1rem 0 1.6rem;overflow-x:auto}
 .key-studies table{border-collapse:collapse;width:100%;font-size:.82rem}
 .key-studies th,.key-studies td{border:1px solid #e0e0e0;padding:.35rem .5rem;text-align:left;vertical-align:top}
@@ -25643,7 +25662,7 @@ appendix records every change it has ever made. Built from Edition 128.</p>
   }
   function go(id) {
     if (!reveal(id)) return;
-    if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    try { if (location.hash !== "#" + id) history.pushState(null, "", "#" + id); } catch (err) { /* preview frame */ }
   }
   document.addEventListener("click", function (e) {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

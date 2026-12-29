@@ -2,7 +2,7 @@
 author: António Alfaiate
 description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 128: 35 chapters and 409 research questions, drawn from 4,147 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
 lang: en
-living-book-data-fingerprint: "sha256:3b47e9de9f87a9e4adecf2e0dd079c0b2dbce1b60a2df73d80f81917cdf15043"
+living-book-data-fingerprint: "sha256:b8777e63e4bfc7a4eb0f35528289c8ce28136828535d6954dc3327f0ffbc098f"
 title: "AI in Education: A Living Book — Edition 128"
 twitter:card: summary_large_image
 twitter:description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 128: 35 chapters and 409 research questions, drawn from 4,147 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
@@ -15,7 +15,7 @@ viewport: width=device-width, initial-scale=1
 
 # Living Book — Monograph
 
-Generated 2026-12-29T13:51:38.841Z · Latest edition 128 (2026-12-29T00:00:00Z) · Total editions 128 · Questions in monograph 409
+Generated 2026-12-29T16:00:09.508Z · Latest edition 128 (2026-12-29T00:00:00Z) · Total editions 128 · Questions in monograph 409
 
 Edition 128 · 35 chapters · 409 questions · 409 answers · 4,403 print pages (full-text PDF)
 
