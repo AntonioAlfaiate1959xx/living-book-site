@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="living-book-data-fingerprint" content="sha256:3b47e9de9f87a9e4adecf2e0dd079c0b2dbce1b60a2df73d80f81917cdf15043">
+<meta name="living-book-data-fingerprint" content="sha256:b8777e63e4bfc7a4eb0f35528289c8ce28136828535d6954dc3327f0ffbc098f">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI in Education — The State of the Art</title>
 <meta name="description" content="A self-writing, continuously updated reference on artificial intelligence in education. Edition 128: 35 chapters and 409 research questions, drawn from 4,147 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0.">
@@ -186,7 +186,7 @@
   body{max-width:72rem;margin:0 auto;padding:0 1.25rem 4rem;
     font-family:Georgia,'Times New Roman',serif;line-height:1.65;color:var(--ink);
     background:#fff}
-  h1{font-size:2.1rem;margin:1.5rem 0 .4rem}
+  h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:1.5rem 0 .4rem;text-wrap:balance}
   h2{margin-top:0;font-size:1.5rem;color:var(--ink)}
   section.chapter{margin-top:3.5rem;scroll-margin-top:5rem}
   section.chapter>h2{border-bottom:2px solid var(--line);padding-bottom:.35rem}
@@ -235,7 +235,7 @@
   section.qa{display:grid;grid-template-columns:minmax(240px,300px) 1fr;gap:2rem;
     align-items:start;margin:2.4rem 0;padding-top:1.2rem;border-top:1px solid var(--line)}
   section.qa>.q-col{position:sticky;top:5rem;align-self:start}
-  section.qa>.q-col h3{margin:0;font-size:1.12rem;line-height:1.35}
+  section.qa>.q-col h3{margin:0;font-size:1.12rem;line-height:1.35;text-wrap:balance}
   section.qa>.a-col{min-width:0}
   section.qa>.a-col>:first-child{margin-top:0}
   a.qid{font-family:var(--ui);font-size:.8rem;font-weight:600;color:var(--accent);
@@ -244,7 +244,21 @@
   a.qref:hover{border-bottom-style:solid}
   p.related{font-family:var(--ui);font-size:.9rem;color:var(--muted);
     background:var(--accent-soft);border-radius:8px;padding:.6rem .8rem}
-  .change-note,.maintenance{font-family:var(--ui);font-size:.9rem}
+  /* Answer apparatus: same look as the monograph (label, counts, confidence). */
+  p.ai-label,p.question-stats,p.answer-confidence{font-family:var(--ui);font-size:.85rem;line-height:1.5;
+    color:var(--muted);margin:0 0 .35rem}
+  p.answer-confidence{margin-bottom:1.3rem;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+  .badge{display:inline-block;padding:.1rem .55rem;border-radius:999px;background:var(--accent-soft);
+    color:#244f99;font-size:.78rem;font-weight:600}
+  .badge.conf-high{background:#e3f4e6;color:#1d6b2c}
+  .badge.conf-medium{background:#fff4d6;color:#7a5a00}
+  .badge.conf-low{background:#fde4e1;color:#8f2318}
+  .badge.abstain{background:#eee;color:#333}
+  .maintenance{font-family:var(--ui);font-size:.88rem;margin:.8rem 0;padding:.5rem .8rem;
+    background:#eef4fb;border-left:3px solid #4a7ab8}
+  .change-note{font-family:var(--ui);font-size:.88rem;color:var(--muted);margin-top:.6rem;
+    padding:.5rem .8rem;border-left:3px solid #8a8a8a}
+  .change-note p{margin:0}
 
   /* Glossary (Phase 3.5) */
   section.glossary{margin-top:3.5rem;scroll-margin-top:5rem}
@@ -263,7 +277,12 @@
     section.qa>.q-col{position:static;top:auto}
     .glossary dl{grid-template-columns:1fr}
     .glossary dt{margin-top:.6rem}
-    .site-header select{max-width:100%}
+    /* Chapter menu and search share the phone's width instead of running off it. */
+    .site-header .brand{width:100%}
+    .search-wrap{width:100%;min-width:0}
+    .site-header select{width:100%;max-width:100%;min-width:0}
+    .search-wrap input{flex:1;min-width:0}
+    .evidence-panel{grid-template-columns:1fr}
     /* The sticky header wraps to ~150px on phones: land targets below it. */
     [id],section.qa,section.chapter,section.glossary{scroll-margin-top:10.5rem}
   }
