@@ -1,11 +1,49 @@
 {
-  "generated_at": "2026-12-14T00:27:40.679Z",
+  "generated_at": "2026-12-29T02:12:27.438Z",
   "current": {
     "edition": 127,
     "edition_date": "2026-12-13",
     "question_count": 379
   },
   "versions": [
+    {
+      "version": "2026-12-e127",
+      "label": "December 2026 · Edition 127",
+      "edition": 127,
+      "edition_date": "2026-12-13",
+      "archived_at": "2026-12-29T02:12:26Z",
+      "source": "live",
+      "source_commit": "7efa35a9f818532496bf7109b7cbaf0fbf8ca50e",
+      "source_commit_date": null,
+      "page": "index.html",
+      "page_kind": "monograph",
+      "page_source": "docs/monograph.html",
+      "page_sha256": "a2f2bb77c56a50f0291bac6e0f3d2cce0e56c5695a9927ae00c84373cfeacbd6",
+      "question_count": 379,
+      "word_count": 1435619,
+      "external_links": 3954,
+      "data_files": 382,
+      "questions_added": [
+        "q405",
+        "q406",
+        "q407",
+        "q408",
+        "q409",
+        "q410",
+        "q411",
+        "q412",
+        "q413",
+        "q414",
+        "q415",
+        "q416",
+        "q417",
+        "q418",
+        "q419",
+        "q420",
+        "q421"
+      ],
+      "questions_removed": []
+    },
     {
       "version": "2026-12-e126",
       "label": "December 2026 · Edition 126",
