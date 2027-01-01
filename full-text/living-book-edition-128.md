@@ -1,12 +1,12 @@
 ---
 author: António Alfaiate
-description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 128: 35 chapters and 409 research questions, drawn from 4,147 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
+description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 128: 35 chapters and 409 research questions, drawn from 4,148 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
 lang: en
-living-book-data-fingerprint: "sha256:b8777e63e4bfc7a4eb0f35528289c8ce28136828535d6954dc3327f0ffbc098f"
+living-book-data-fingerprint: "sha256:8b65239c3cc6fed78fa6b7c927e5f7508d0b1b3851fabb07a4af0fe023f5aaf5"
 title: "AI in Education: A Living Book — Edition 128"
 twitter:card: summary_large_image
-twitter:description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 128: 35 chapters and 409 research questions, drawn from 4,147 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
-twitter:image: "https://livingbook.abacusai.cloud/assets/cover.jpg"
+twitter:description: "A self-writing, continuously updated reference on artificial intelligence in education. Edition 128: 35 chapters and 409 research questions, drawn from 4,148 verified publications across nine languages, each answer reliability-rated with verbatim source checks. By António Alfaiate. Licence CC BY-NC-SA 4.0."
+twitter:image: "https://antonioalfaiate1959xx.github.io/living-book-site/assets/cover.jpg"
 twitter:title: Living Book — Monograph
 viewport: width=device-width, initial-scale=1
 ---
@@ -15,13 +15,13 @@ viewport: width=device-width, initial-scale=1
 
 # Living Book — Monograph
 
-Generated 2026-12-29T16:00:09.508Z · Latest edition 128 (2026-12-29T00:00:00Z) · Total editions 128 · Questions in monograph 409
+Generated 2027-01-01T20:17:24.558Z · Latest edition 128 (2026-12-29T00:00:00Z) · Total editions 128 · Questions in monograph 409
 
-Edition 128 · 35 chapters · 409 questions · 409 answers · 4,403 print pages (full-text PDF)
+Edition 128 · 35 chapters · 409 questions · 409 answers · 4,404 print pages (full-text PDF)
 
-**Number of pages:** 4,403 (full-text PDF of Edition 128, US Letter, measured from the printed file)
+**Number of pages:** 4,404 (full-text PDF of Edition 128, US Letter, measured from the printed file)
 
-35 chapters · 409 questions · 6596 citations · 4147 unique sources · 1928 cross-references
+35 chapters · 409 questions · 6599 citations · 4148 unique sources · 1928 cross-references
 
 ## AI in Education: A Living Book {#front-matter}
 
@@ -37,7 +37,7 @@ Conventional scholarly publishing faces a structural dilemma in rapidly advancin
 
 #### II. Scale and Epistemic Foundation: A Scientific Approach to Knowledge
 
-Spanning 35 thematic chapters, 409 active research investigations, 6,596 inline citations, 4,147 unique verified sources, and 1,928 cross-references across 4,403 pages in Edition 128, this work stands among the largest and most comprehensive scholarly syntheses ever assembled on artificial intelligence in human learning.
+Edition 128 contains 35 thematic chapters, 409 active research investigations, 6,599 inline citations, 4,148 unique verified sources, and 1,928 cross-references across 4,404 pages.
 
 Volume alone, however, is secondary to epistemic care. Every answer in this book is constructed through a strictly scientific approach to evidence curation and synthesis, drawing selectively from the highest tiers of global knowledge production across nine languages:
 
@@ -122,10 +122,10 @@ Permanent identifier
 :   `urn:living-book:ai-in-education:edition-128`
 
 Archived snapshot
-:   [edition-128](versions/index.html)
+:   [2026-12-e128](versions/2026-12-e128/)
 
 Scope
-:   409 active questions · 4147 unique sources
+:   409 active questions · 4148 unique sources
 
 **Whole edition.** António Alfaiate (2026). *AI in Education: A Living Book*, Edition 128 (2026-12-29). urn:living-book:ai-in-education:edition-128. Retrieved from <https://antonioalfaiate1959xx.github.io/living-book-site/>.
 
@@ -36376,7 +36376,7 @@ Last revised: edition 128 · 2026-12-29
 
 ## Chapter 33: Becoming Someone: Identity, Outlook and Conscience {#chapter-33}
 
-9 questions · 116 citations · 110 unique sources · 48 cross-references
+9 questions · 117 citations · 111 unique sources · 48 cross-references
 
 Each answer in this chapter is placed in one of three groups from its recorded signals — whether it carries flagged disputed aspects, and its credibility-weighted confidence score. **Established**: high confidence, nothing flagged. **Disputed**: at least one disputed aspect on record. **Still uncertain**: lower confidence, no dispute flagged.
 
@@ -36434,11 +36434,11 @@ This chapter follows a young person from the question of who I am to the questio
 
 **AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
-14 citations · 14 sources · 5 cross-references
+15 citations · 15 sources · 5 cross-references
 
 answer confidence medium · 0.72 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
 
-How young people come to know who they are is fairly well understood. How that process changes when a growing share of what they read, watch and hear is chosen or made for them by AI is not. No study has followed the same children through years of generated content and measured the self that resulted. What follows is therefore a careful map of an open question: what is known about identity, what is reasonably inferred from research on social media, and what nobody has yet studied.
+How young people come to know who they are is fairly well understood. How that process changes when a growing share of what they read, watch and hear is chosen or made for them by AI is not. No study has followed the same children through years of generated content and measured the self that resulted. What follows is therefore a careful map of an open question: what is known about identity, what is reasonably inferred from research on social media, and what nobody has yet studied. The question itself follows one on the research agenda of the Compass Collaborative at the Harvard Graduate School of Education, which asks how young people develop a sense of self when a growing share of what they read, watch and listen to is shaped and generated by AI (Forshaw and colleagues, 2026) [\[SRC-4302\]](#src-4302).
 
 Identity is the answer a person can give, first to others and then in private, to the question "who am I?". It has a part that is felt, the sense of being the same person today as last year, and a part that is chosen, such as values, work, friendships and beliefs. It is not a hidden object that a young person finds. It is made, out of materials at hand, with others watching and answering.
 
@@ -36485,7 +36485,7 @@ The following claims have conflicting evidence and are flagged for editorial rev
 -   Whether generated conversation widens identity exploration or narrows it to what is agreeable
 -   Whether findings on social media can be applied to content generated for one person
 
-Sources (edition 128, 14 sources)
+Sources (edition 128, 15 sources)
 
 -   [\[SRC-4075\]](#src-4075) Ulrich Orth, Ruth Yasemin Erol, Eva C. Luciano (2018). [Development of self-esteem from age 4 to 94 years: A meta-analysis of longitudinal studies.](https://doi.org/10.1037/bul0000161). Psychological Bulletin. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-4076\]](#src-4076) Jane Kroger (2006). [Identity Development During Adolescence](https://doi.org/10.1002/9780470756607.ch10). Blackwell Handbook of Adolescence. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
@@ -36494,6 +36494,7 @@ Sources (edition 128, 14 sources)
 -   [\[SRC-4079\]](#src-4079) Jeffrey Jensen Arnett (2000). [Emerging adulthood: A theory of development from the late teens through the twenties.](https://doi.org/10.1037/0003-066x.55.5.469). American Psychologist. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-2935\]](#src-2935) Anne J. Maheux, Chelly Maes (2026). [Coming of Age With Generative Artificial Intelligence: The High Stakes of Automating Adolescent Development](https://doi.org/10.1177/17456916261460771). Perspectives on Psychological Science. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-4086\]](#src-4086) Margit Hain, Jörg M. Fegert, Ann-Christin Haag (2026). [Beyond a tool: a topical review of GenAI as a developmental context in adolescence](https://doi.org/10.1186/s13034-026-01200-7). Child and Adolescent Psychiatry and Mental Health. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
+-   [\[SRC-4302\]](#src-4302) Tessa Forshaw, Beth Sapire, Rich Braden, Ambrine Bellou, Maheen Rassell, Jeff Curley (2026). [Exploring the Evidence on AI and Human Development Across the Lifespan (white paper, version 1.0)](https://compass.gse.harvard.edu/wp-content/uploads/2026/12/explore-the-evidence-white-paper.pdf). Compass Collaborative, Harvard Graduate School of Education. *(official)* [\[high credibility\]]{.small}
 -   [\[SRC-4078\]](#src-4078) Guangcan Xiang, Qingqing Li, Xiaobao Li, Hong Chen (2022). [Development of self-concept clarity from ages 11 to 24: Latent growth models of Chinese adolescents](https://doi.org/10.1080/15298868.2022.2041478). Self and Identity. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
 -   [\[SRC-4080\]](#src-4080) Aparajita Bhandari, Sara Bimo (2022). [Why’s Everyone on TikTok Now? The Algorithmized Self and the Future of Self-Making on Social Media](https://doi.org/10.1177/20563051221086241). Social Media + Society. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
 -   [\[SRC-4081\]](#src-4081) Cora Sula, Umama Dewan, Nora McDonald (2026). [Rehearsing the Self with AI: Teens Cross-Domain Use of Chatbots](https://doi.org/10.1145/3772318.3793144). Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
@@ -36512,7 +36513,7 @@ Sources (edition 128, 14 sources)
 
 Last revised: edition 128 · 2026-12-29
 
-**What changed in this edition:** New in this edition: explains how a sense of self forms from childhood to the mid-twenties, and what is new when feeds, images and conversations are produced for one person. The evidence is described as open, with a clear line between what is known, what is inferred from social media research and what nobody has studied. [(0 → 2,000 words · 14 new sources)]{.small}
+**What changed in this edition:** New in this edition: explains how a sense of self forms from childhood to the mid-twenties, and what is new when feeds, images and conversations are produced for one person. The evidence is described as open, with a clear line between what is known, what is inferred from social media research and what nobody has studied. It credits the Compass Collaborative at Harvard, whose research agenda poses the question it follows. [(0 → 2,052 words · 15 new sources)]{.small}
 
 ### [Q428](#q428 "Link to this question") What does comparing their work with a machine's do to learners' self-worth and to their picture of themselves as capable? {#q428}
 
@@ -37188,7 +37189,7 @@ Last revised: edition 128 · 2026-12-29
 
 ## Chapter 34: Learning to Live with Others: Trust, Friendship and Family {#chapter-34}
 
-6 questions · 78 citations · 74 unique sources · 35 cross-references
+6 questions · 79 citations · 75 unique sources · 35 cross-references
 
 Each answer in this chapter is placed in one of three groups from its recorded signals — whether it carries flagged disputed aspects, and its credibility-weighted confidence score. **Established**: high confidence, nothing flagged. **Disputed**: at least one disputed aspect on record. **Still uncertain**: lower confidence, no dispute flagged.
 
@@ -37246,11 +37247,11 @@ This chapter looks at the people around the child, and at how artificial intelli
 
 **AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
-11 citations · 11 sources · 6 cross-references
+12 citations · 12 sources · 6 cross-references
 
 answer confidence high · 0.79 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
 
-Most young people still turn first to family and friends, and a smaller but real number now also turn to a chatbot, a program that replies in ordinary language. The chatbot has not replaced parents and friends in the evidence available. It has, however, reached about the same level of use as professional help in at least one national survey, and much of that use is kept private. Whether it leads young people towards people or away from them is not yet known, because nearly all the studies take a single picture and do not follow anyone over time.
+Most young people still turn first to family and friends, and a smaller but real number now also turn to a chatbot, a program that replies in ordinary language. The chatbot has not replaced parents and friends in the evidence available. It has, however, reached about the same level of use as professional help in at least one national survey, and much of that use is kept private. Whether it leads young people towards people or away from them is not yet known, because nearly all the studies take a single picture and do not follow anyone over time. The question follows one on the research agenda of the Compass Collaborative at the Harvard Graduate School of Education, which asks how regular AI use changes whom children turn to for help over time, and whether it replaces their conversations with teachers, parents and friends or feeds into them (Forshaw and colleagues, 2026) [\[SRC-4302\]](#src-4302).
 
 It helps to separate three kinds of need. A pupil stuck on an equation, a girl who cannot sleep after a quarrel and a boy wondering whether to leave a football team are all looking for help, but not the same help. Rickwood and Thomas (2012), who reviewed how researchers define help-seeking for mental health problems, argue that any study should state which part of the process it examines, the source and type of help, and the kind of concern [\[SRC-4170\]](#src-4170). They also separate informal sources, such as family and friends, from formal ones, such as doctors and counsellors. A chatbot fits neither group well. It is as easy to reach as a friend and may sound like a professional, but it is accountable in the way of neither.
 
@@ -37299,13 +37300,14 @@ The following claims have conflicting evidence and are flagged for editorial rev
 -   Whether a chatbot is a first step towards human help or a replacement for it
 -   Whether high satisfaction with a chatbot's advice says anything about its value
 
-Sources (edition 128, 11 sources)
+Sources (edition 128, 12 sources)
 
 -   [\[SRC-4170\]](#src-4170) Debra Rickwood, Thomas (2012). [Conceptual measurement framework for help-seeking for mental health problems](https://doi.org/10.2147/prbm.s38707). Psychology Research and Behavior Management. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-4171\]](#src-4171) Cristian Martucci, Tabitha Perry Zulkifli-Scott, Olivia Kaufmann, Lilja-Sophie Rhodius, Donja Brunner, David Bürgin, Noortje Vriends, Christina Stadler (2026). [Adolescents’ help-seeking intentions for mental health problems: a mixed-methods study of attitudes and barriers](https://doi.org/10.1186/s13034-026-01179-1). Child and Adolescent Psychiatry and Mental Health. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-4074\]](#src-4074) Amelia Gulliver, Kathleen M Griffiths, Helen Christensen (2010). [Perceived barriers and facilitators to mental health help-seeking in young people: a systematic review](https://doi.org/10.1186/1471-244x-10-113). BMC Psychiatry. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-3973\]](#src-3973) Ryan K. McBain, Jonathan H. Cantor, Joshua Breslau, Melissa Diliberti, Li Ang Zhang, Fang Zhang, Alyssa Burnett, Aaron Kofner, Benjamin Rader, Pat Pataranutaporn, Bradley D. Stein, Ateev Mehrotra, Hao Yu (2026). [AI Chatbot Use and Disclosure for Mental Health Among US Adolescents and Young Adults](https://doi.org/10.1001/jamapediatrics.2026.2015). JAMA Pediatrics. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-2935\]](#src-2935) Anne J. Maheux, Chelly Maes (2026). [Coming of Age With Generative Artificial Intelligence: The High Stakes of Automating Adolescent Development](https://doi.org/10.1177/17456916261460771). Perspectives on Psychological Science. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
+-   [\[SRC-4302\]](#src-4302) Tessa Forshaw, Beth Sapire, Rich Braden, Ambrine Bellou, Maheen Rassell, Jeff Curley (2026). [Exploring the Evidence on AI and Human Development Across the Lifespan (white paper, version 1.0)](https://compass.gse.harvard.edu/wp-content/uploads/2026/12/explore-the-evidence-white-paper.pdf). Compass Collaborative, Harvard Graduate School of Education. *(official)* [\[high credibility\]]{.small}
 -   [\[SRC-4172\]](#src-4172) Rosario Amapola Matute Piedra, Edwin Giovanny Valenzuela Betancourt, Kenneth David Suarez Rivera (2026). [Trayectorias de Búsqueda de Ayuda en Salud Mental Adolescente: Una Revisión Sistemática: Help-Seeking Pathways in Adolescent Mental Health: A Systematic Review](https://doi.org/10.29394/scientific.issn.2542-2987.2026.11.42.25.408-425). Revista Scientific. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
 -   [\[SRC-4173\]](#src-4173) Tamaki Hosoda-Urban, Ben Urban (2026). [Psychosocial Correlates of AI Chatbot Use for Emotional Support Among Young Adults: Cross-Sectional Study](https://doi.org/10.2196/104812). JMIR Mental Health. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
 -   [\[SRC-4081\]](#src-4081) Cora Sula, Umama Dewan, Nora McDonald (2026). [Rehearsing the Self with AI: Teens Cross-Domain Use of Chatbots](https://doi.org/10.1145/3772318.3793144). Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
@@ -37323,7 +37325,7 @@ Sources (edition 128, 11 sources)
 
 Last revised: edition 128 · 2026-12-29
 
-**What changed in this edition:** New in this edition: explains whom young people between ten and twenty-one turn to for schoolwork, comfort and advice, and where chatbots now fit. It sets out what surveys in the United States, Switzerland and Japan show, what they cannot show about cause, and what makes an adult easier to approach. [(0 → 2,197 words · 11 new sources)]{.small}
+**What changed in this edition:** New in this edition: explains whom young people between ten and twenty-one turn to for schoolwork, comfort and advice, and where chatbots now fit. It sets out what surveys in the United States, Switzerland and Japan show, what they cannot show about cause, and what makes an adult easier to approach. It credits the Compass Collaborative at Harvard, whose research agenda poses the question it follows. [(0 → 2,250 words · 12 new sources)]{.small}
 
 ### [Q437](#q437 "Link to this question") How do children decide whether to trust a person, a book or a machine, and how does that judgement develop with age? {#q437}
 
@@ -37768,7 +37770,7 @@ Last revised: edition 128 · 2026-12-29
 
 ## Chapter 35: First Foundations: Reading, Number, Attention and Play {#chapter-35}
 
-6 questions · 86 citations · 85 unique sources · 34 cross-references
+6 questions · 87 citations · 86 unique sources · 34 cross-references
 
 Each answer in this chapter is placed in one of three groups from its recorded signals — whether it carries flagged disputed aspects, and its credibility-weighted confidence score. **Established**: high confidence, nothing flagged. **Disputed**: at least one disputed aspect on record. **Still uncertain**: lower confidence, no dispute flagged.
 
@@ -38184,11 +38186,11 @@ Last revised: edition 128 · 2026-12-29
 
 **AI-generated answer** — drafted and revised by large language models under human editorial governance (see the Preamble).
 
-14 citations · 14 sources · 6 cross-references
+15 citations · 15 sources · 6 cross-references
 
 answer confidence high · 0.84 · verbatim evidence for 100% of cited sources [(how this is computed)](#corrections)
 
-Attention, working memory and self-control grow quickly between three and seven, more slowly through primary school, and in some respects until the end of adolescence. They grow through use, and they suffer when a child is tired, lonely or under strain. What regular use of AI does to them is not known. A few studies have found links with weaker scores among teenagers, but they looked at one moment only, and a teenager who already finds concentration hard may be the very one who turns to AI. For children under twelve there is almost nothing to report.
+Attention, working memory and self-control grow quickly between three and seven, more slowly through primary school, and in some respects until the end of adolescence. They grow through use, and they suffer when a child is tired, lonely or under strain. What regular use of AI does to them is not known. A few studies have found links with weaker scores among teenagers, but they looked at one moment only, and a teenager who already finds concentration hard may be the very one who turns to AI. For children under twelve there is almost nothing to report. The question follows one on the research agenda of the Compass Collaborative at the Harvard Graduate School of Education, which asks how regular AI use affects the development of attention, memory and the ability to manage cognitive load in children and adolescents (Forshaw and colleagues, 2026) [\[SRC-4302\]](#src-4302).
 
 The three skills are easy to recognise in a classroom. Attention keeps the mind on one thing while others call. Working memory holds a few pieces of information and does something with them, as when a child adds two numbers without paper. Self-control stops the first impulse, so that a hand goes up instead of a voice. Psychologists place them among the executive functions, the abilities by which people direct their own thinking. In her review, Diamond (2013) describes these functions as what allows people to think before acting, resist temptation and stay focused, and names stress, lack of sleep, loneliness and lack of exercise as conditions that weaken them [\[SRC-3962\]](#src-3962). The same review holds that they can be trained and improved by practice.
 
@@ -38235,7 +38237,7 @@ The following claims have conflicting evidence and are flagged for editorial rev
 -   Whether AI use weakens executive functions or whether young people with weaker skills turn to it more
 -   Whether adolescence is a sensitive period in the strict sense
 
-Sources (edition 128, 14 sources)
+Sources (edition 128, 15 sources)
 
 -   [\[SRC-3962\]](#src-3962) Adele Diamond (2013). [Executive Functions](https://doi.org/10.1146/annurev-psych-113011-143750). Annual Review of Psychology. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-4281\]](#src-4281) Yuko Munakata, Laura E. Michaelson (2021). [Executive Functions in Social Context: Implications for Conceptualizing, Measuring, and Supporting Developmental Trajectories](https://doi.org/10.1146/annurev-devpsych-121318-085005). Annual Review of Developmental Psychology. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
@@ -38243,6 +38245,7 @@ Sources (edition 128, 14 sources)
 -   [\[SRC-4287\]](#src-4287) Delia Fuhrmann, Lisa J. Knoll, Sarah-Jayne Blakemore (2015). [Adolescence as a Sensitive Period of Brain Development](https://doi.org/10.1016/j.tics.2015.07.008). Trends in Cognitive Sciences. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-4288\]](#src-4288) Jason M. Nagata, Kevin Bao, Hasan Alsamman, Henry Huynh, Kristen E. Kim, Alexander Testa, Ryan K. McBain, Jonathan Cantor, Caroline Figueroa, Claire D. Brindis, Fiona C. Baker (2026). [A​rtificial intelligence chatbot use and cognitive outcomes among adolescents: findings from the Adolescent Brain Cognitive Development Study](https://doi.org/10.1186/s12916-026-05464-w). BMC Medicine. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
 -   [\[SRC-4290\]](#src-4290) Ashley E. Hinten, Damian Scarf, Kana Imuta (2025). [Meta‐Analytic Review of the Short‐Term Effects of Media Exposure on Children's Attention and Executive Functions](https://doi.org/10.1111/desc.70069). Developmental Science. *(academic)* [(peer-reviewed)]{.small} [\[high credibility\]]{.small}
+-   [\[SRC-4302\]](#src-4302) Tessa Forshaw, Beth Sapire, Rich Braden, Ambrine Bellou, Maheen Rassell, Jeff Curley (2026). [Exploring the Evidence on AI and Human Development Across the Lifespan (white paper, version 1.0)](https://compass.gse.harvard.edu/wp-content/uploads/2026/12/explore-the-evidence-white-paper.pdf). Compass Collaborative, Harvard Graduate School of Education. *(official)* [\[high credibility\]]{.small}
 -   [\[SRC-4282\]](#src-4282) Dongqun Zhao, Kaige Ni (2026). [Heterogeneity in preschool executive function development: a latent class growth analysis of trajectory subgroups and family environment predictors](https://doi.org/10.1186/s40359-026-05289-5). BMC Psychology. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
 -   [\[SRC-4283\]](#src-4283) Aleksander Veraksa, Morteza Charkhabi, Margarita Aslanova, Elena Dvorskaya, Vera Yakupova (2025). [Unity or Diversity in Executive Functions: Examining the Three‐Factor Model in Young Children](https://doi.org/10.1002/pchj.70055). PsyCh Journal. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
 -   [\[SRC-4285\]](#src-4285) Efsun Birtwistle, Olga Chernikova, Miriam Wünsch, Frank Niklas (2025). [Training of Executive Functions in Children: A meta-analysis of cognitive training interventions](https://doi.org/10.1177/21582440241311060). Sage Open. *(academic)* [(peer-reviewed)]{.small} [\[medium credibility\]]{.small}
@@ -38262,7 +38265,7 @@ Sources (edition 128, 14 sources)
 
 Last revised: edition 128 · 2026-12-29
 
-**What changed in this edition:** New in this edition: explains how attention, working memory and self-control develop between three and eighteen, and what is known about regular AI use. It shows why the studies so far cannot separate cause from coincidence, and which conditions at school and at home are known to protect concentration. [(0 → 2,031 words · 14 new sources)]{.small}
+**What changed in this edition:** New in this edition: explains how attention, working memory and self-control develop between three and eighteen, and what is known about regular AI use. It shows why the studies so far cannot separate cause from coincidence, and which conditions at school and at home are known to protect concentration. It credits the Compass Collaborative at Harvard, whose research agenda poses the question it follows. [(0 → 2,077 words · 15 new sources)]{.small}
 
 ### [Q447](#q447 "Link to this question") What happens to children's imagination and pretend play when AI can supply the story, the picture and the playmate? {#q447}
 
@@ -38390,14 +38393,14 @@ Questions, citations, unique sources and cross-references per chapter, with tota
   [Chapter 30: The Learning Sciences Core: Memory, Mind and Machine](#chapter-30)                                11          168         149              46
   [Chapter 31: AI Futures and Moral Questions](#chapter-31)                                                      9           118         110              35
   [Chapter 32: Emotional Development with AI](#chapter-32)                                                       5           72          71               28
-  [Chapter 33: Becoming Someone: Identity, Outlook and Conscience](#chapter-33)                                  9           116         110              48
-  [Chapter 34: Learning to Live with Others: Trust, Friendship and Family](#chapter-34)                          6           78          74               35
-  [Chapter 35: First Foundations: Reading, Number, Attention and Play](#chapter-35)                              6           86          85               34
-  Whole publication (35 chapters)                                                                                409         6596        4147             1928
+  [Chapter 33: Becoming Someone: Identity, Outlook and Conscience](#chapter-33)                                  9           117         111              48
+  [Chapter 34: Learning to Live with Others: Trust, Friendship and Family](#chapter-34)                          6           79          75               35
+  [Chapter 35: First Foundations: Reading, Number, Attention and Play](#chapter-35)                              6           87          86               34
+  Whole publication (35 chapters)                                                                                409         6599        4148             1928
 
 ## Unified Bibliography {#bibliography}
 
-Deduplicated from all claim sources across included questions (4147 unique sources).
+Deduplicated from all claim sources across included questions (4148 unique sources).
 
 1.  []{#src-001}\[SRC-001\] [‘High-Risk’ by Algorithm: AI Bias Threatens Student Equity](https://www.vktr.com/ai-ethics-law-risk/higher-educations-ai-dilemma-powerful-tools-dangerous-tradeoffs/). (practitioner, credibility: medium, retrieved: 2026-07-03)“This systematic bias skews academic support interventions and creates a risk of self-fulfilling prophecies, where students flagged as "high-risk" receive fewer opportunities, reduced resources or increased scrutiny.”
 2.  []{#src-002}\[SRC-002\] [“Everyone’s using it, but no one is allowed to talk about it”: College Students’ Experiences Navigating the Higher Education Environment in a Generative AI World](https://arxiv.org/html/2602.17720v1). (academic, credibility: high, retrieved: 2026-07-03)“Findings show that institutional pressure factors like deadlines, exam cycles, and grading lead students to engage with AI even when they think it undermines their learning.”
@@ -42546,6 +42549,7 @@ Deduplicated from all claim sources across included questions (4147 unique sourc
 4145. []{#src-4299}\[SRC-4299\] Zhiqing Wang, Haoxiang Fan, Shiwei Wu, Qiaoyi Chen, Yongqi Liang, Zhenhui Peng (2025). [Exploring the Usage of Generative AI for Group Project-Based Offline Art Courses in Elementary Schools](https://doi.org/10.1145/3757476). Proceedings of the ACM on Human-Computer Interaction. (academic, peer-reviewed, credibility: high, retrieved: 2026-12-29)“Moreover, students employed varied collaboration strategies, and teachers noted increased engagement alongside concerns regarding misuse and interface suitability.”
 4146. []{#src-4300}\[SRC-4300\] Tianyue Niu, Huiying Liu, Patrick Pang, Yiming Taclis Luo, Ting Liu (2026). [The role of generative AI in facilitating children's creative thinking and cognitive development: a systematic scoping review](https://doi.org/10.3389/fpsyg.2026.1880052). Frontiers in Psychology. (academic, peer-reviewed, credibility: high, retrieved: 2026-12-29)“The primary studies reported possible benefits for divergent thinking, narrative creativity, and creative self-efficacy, but the heterogeneous designs, absence of formal critical appraisal, and inclusion of preprints preclude conclusions about confirmed efficacy.”
 4147. []{#src-4301}\[SRC-4301\] Sungho Oh, Mohammad Namvarpour, Maxi Heitmayer, Minahil Khalid, Afsaneh Razi (2026). [Understanding Parents' Complex Views of AI for Children's Pretend Play](https://doi.org/10.48550/arxiv.2609.39906). arXiv. (academic, credibility: medium, retrieved: 2026-12-29)“Parents worried about children's loss of imagination and creativity, emotional attachment to AI, reduced human interaction, inappropriate behavior by AI and/or children, and their inability to manage children's AI use.”
+4148. []{#src-4302}\[SRC-4302\] Tessa Forshaw, Beth Sapire, Rich Braden, Ambrine Bellou, Maheen Rassell, Jeff Curley (2026). [Exploring the Evidence on AI and Human Development Across the Lifespan (white paper, version 1.0)](https://compass.gse.harvard.edu/wp-content/uploads/2026/12/explore-the-evidence-white-paper.pdf). Compass Collaborative, Harvard Graduate School of Education. (official, credibility: high, retrieved: 2027-01-01)“How do young people develop a sense of self when a growing share of what they read, watch, and listen to is shaped and generated by AI?”
 
 ## Cross-Reference Index
 
@@ -42921,10 +42925,10 @@ Ratings are seeded by a URL/publisher heuristic (scripts/lib.js classifySource) 
 
 ### Disputes between claims (2; 0 open)
 
-  Ed.   Questions       Decision         Finding and rationale
-  ----- --------------- ---------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-        [Q269](#q269)   not_a_conflict   negation: A negated, B affirmed — “Science teachers who used ChatGPT alongside a guide reduced their weekly lesson-planning time by about 31 per cent, with no apparent loss of quality in the …” vs “The strongest evidence shows bounded, task-specific time savings, most clearly in lesson planning .” — Resolution: False positive (negation heuristic). Both claims report the same EEF trial finding: the synthesis sentence (bounded, task-specific time savings, most clearly in lesson planning) restates the trial result (about 31% less weekly lesson-planning time with no apparent loss of quality). The "negation" flag comes from the phrase "no apparent loss of quality", not from opposing claims. No text change.
-        [Q361](#q361)   not_a_conflict   antonym: positive / negative — “They also analysed positive relationships and achievement (61 studies, 52,718 students) and negative relationships and achievement (28 studies, 18,944 …” vs “They analysed positive relationships and engagement (61 studies, 88,417 students) separately from negative relationships and engagement (18 studies, 5,847 …” — Resolution: False positive (antonym heuristic). The claims report different sub-analyses of the same meta-analysis, Roorda, Koomen, Spilt & Oort (2011), Review of Educational Research, doi:10.3102/0034654311421793 (99 studies, 129,423 students): one covers achievement, the other engagement. "Positive/negative" names the type of teacher-student relationship, not opposing findings. All four figures (61/52,718 and 28/18,944 for achievement; 61/88,417 and 18/5,847 for engagement) checked against the paper. No text change.
+  Ed.   Questions       Decision          Finding and rationale
+  ----- --------------- ----------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        [Q269](#q269)   not_a\_conflict   negation: A negated, B affirmed — “Science teachers who used ChatGPT alongside a guide reduced their weekly lesson-planning time by about 31 per cent, with no apparent loss of quality in the …” vs “The strongest evidence shows bounded, task-specific time savings, most clearly in lesson planning .” — Resolution: False positive (negation heuristic). Both claims report the same EEF trial finding: the synthesis sentence (bounded, task-specific time savings, most clearly in lesson planning) restates the trial result (about 31% less weekly lesson-planning time with no apparent loss of quality). The "negation" flag comes from the phrase "no apparent loss of quality", not from opposing claims. No text change.
+        [Q361](#q361)   not_a\_conflict   antonym: positive / negative — “They also analysed positive relationships and achievement (61 studies, 52,718 students) and negative relationships and achievement (28 studies, 18,944 …” vs “They analysed positive relationships and engagement (61 studies, 88,417 students) separately from negative relationships and engagement (18 studies, 5,847 …” — Resolution: False positive (antonym heuristic). The claims report different sub-analyses of the same meta-analysis, Roorda, Koomen, Spilt & Oort (2011), Review of Educational Research, doi:10.3102/0034654311421793 (99 studies, 129,423 students): one covers achievement, the other engagement. "Positive/negative" names the type of teacher-student relationship, not opposing findings. All four figures (61/52,718 and 28/18,944 for achievement; 61/88,417 and 18/5,847 for engagement) checked against the paper. No text change.
 
 ### Revisions refused by the quality gate (28)
 
